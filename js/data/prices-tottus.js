@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-05T19:15:55.002Z",
+  "updatedAt": "2026-12-06T19:17:36.470Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -161,11 +161,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/119493054/yogurt-gloria-fresa-botella-180-g"
     },
     "23": {
-      "price": 35.2,
-      "normalPrice": null,
-      "name": "Queso Fresco Bonlé x Kg",
-      "presentation": "Empaque 400 g Aprox.",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116971589/queso-fresco-bonle-x-kg"
+      "price": 36.2,
+      "normalPrice": 38,
+      "name": "Queso Fresco Laive Sbelt x Kg",
+      "presentation": "Empaque 300 g Aprox.",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115845013/queso-fresco-laive-sbelt-x-kg"
     },
     "24": {
       "price": 11.9,

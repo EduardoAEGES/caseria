@@ -1,8 +1,8 @@
 {
   "store": "tottus",
-  "updatedAt": "2026-12-05T19:15:55.002Z",
+  "updatedAt": "2026-12-06T19:17:36.470Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
-  "count": 1290,
+  "count": 1300,
   "products": [
     {
       "productId": "113707164",
@@ -590,6 +590,21 @@
       "query": "aceite vegetal primor"
     },
     {
+      "productId": "129434311",
+      "name": "Aceite de Palta Olivos del Sur con Ají Envase 250 mL",
+      "brand": "OLIVOS DEL SUR",
+      "presentation": "Envase 250 mL",
+      "unit": "UN",
+      "price": 48.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129434311/aceite-de-palta-olivos-del-sur-con-aji-envase-250-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/43280430_1/public",
+      "query": "aceite vegetal primor"
+    },
+    {
       "productId": "123542033",
       "name": "Aceite de Oliva Extra Virgen Huerto Alamein Botella 1 L",
       "brand": "HUERTO ALAMEIN",
@@ -617,21 +632,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115937949/pack-olivos-del-sur-aceite-de-oliva-500-ml-vinagre-de-manzana-220-ml",
       "image": "https://media.tottus.com.pe/tottusPE/10453688_01/public",
-      "query": "aceite vegetal primor"
-    },
-    {
-      "productId": "113710322",
-      "name": "Aceite de Oliva Virgen Olivos del Sur Botella 1 L",
-      "brand": "OLIVOS DEL SUR",
-      "presentation": "Botella 1 L",
-      "unit": "UN",
-      "price": 65.5,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113710322/aceite-de-oliva-virgen-olivos-del-sur-botella-1-l",
-      "image": "https://media.tottus.com.pe/tottusPE/40546533_1/public",
       "query": "aceite vegetal primor"
     },
     {
@@ -770,21 +770,6 @@
       "query": "agua san luis 2.5 l"
     },
     {
-      "productId": "113370542",
-      "name": "Agua Socosani Frutos Rojos Botella 500 mL",
-      "brand": "SOCOSANI",
-      "presentation": "Botella 500 ml",
-      "unit": "UN",
-      "price": 1.8,
-      "normalPrice": 2,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113370542/agua-socosani-frutos-rojos-500-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/41231971_2/public",
-      "query": "agua san luis 2.5 l"
-    },
-    {
       "productId": "113376637",
       "name": "Agua San Luis Con Gas Botella 625 mL",
       "brand": "SAN LUIS",
@@ -860,21 +845,6 @@
       "query": "agua san luis 2.5 l"
     },
     {
-      "productId": "113369124",
-      "name": "Agua San Luis Sin Gas Botella 1 L",
-      "brand": "SAN LUIS",
-      "presentation": "Botella 1 L",
-      "unit": "UN",
-      "price": 2,
-      "normalPrice": 2.3,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113369124/agua-san-luis-sin-gas-botella-1-l",
-      "image": "https://media.tottus.com.pe/tottusPE/42281093_1/public",
-      "query": "agua san luis 2.5 l"
-    },
-    {
       "productId": "117197784",
       "name": "Bebida San Luis Sabor Limón Botella 625 mL",
       "brand": "SAN LUIS",
@@ -935,6 +905,21 @@
       "query": "agua san luis 2.5 l"
     },
     {
+      "productId": "113380062",
+      "name": "Agua Cielo Sin Gas Botella 1 L",
+      "brand": "CIELO",
+      "presentation": "Botella 1 L",
+      "unit": "UN",
+      "price": 2.39,
+      "normalPrice": 2.4,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113380062/agua-cielo-sin-gas-botella-1-l",
+      "image": "https://media.tottus.com.pe/tottusPE/40351376_1/public",
+      "query": "agua san luis 2.5 l"
+    },
+    {
       "productId": "121640827",
       "name": "Agua Loa Sin Gas Botella 2.5 L",
       "brand": "LOA",
@@ -977,6 +962,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113380024/agua-cielo-sin-gas-botella-2-5-l",
       "image": "https://media.tottus.com.pe/tottusPE/10225059_1/public",
+      "query": "agua san luis 2.5 l"
+    },
+    {
+      "productId": "113366525",
+      "name": "Agua San Mateo Con Gas Botella 1.5 L",
+      "brand": "SAN MATEO",
+      "presentation": "Botella 1.5 L",
+      "unit": "UN",
+      "price": 2.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113366525/agua-san-mateo-con-gas-botella-1-5-l",
+      "image": "https://media.tottus.com.pe/tottusPE/40853059_1/public",
       "query": "agua san luis 2.5 l"
     },
     {
@@ -1055,23 +1055,8 @@
       "query": "agua san luis 2.5 l"
     },
     {
-      "productId": "156725111",
-      "name": "Agua con Gas Loa Lata 355 mL",
-      "brand": "LOA",
-      "presentation": "Lata 355 mL",
-      "unit": "UN",
-      "price": 3.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/156725111/agua-con-gas-loa-lata-355-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/43723077_1/public",
-      "query": "agua san luis 2.5 l"
-    },
-    {
-      "productId": "126510362",
-      "name": "Agua San Luis Limón Botella 1.5 L",
+      "productId": "144450416",
+      "name": "Bebida Gasificada San Luis Manzana Botella 1.5 L",
       "brand": "SAN LUIS",
       "presentation": "Botella 1.5 L",
       "unit": "UN",
@@ -1080,8 +1065,8 @@
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/126510362/agua-san-luis-limon-botella-1-5-l",
-      "image": "https://media.tottus.com.pe/tottusPE/43207844_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/144450416/bebida-gasificada-san-luis-manzana-botella-1-5-l",
+      "image": "https://media.tottus.com.pe/tottusPE/43535588_1/public",
       "query": "agua san luis 2.5 l"
     },
     {
@@ -1097,6 +1082,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/117065487/agua-mineral-socosani-con-gas-botella-1-l",
       "image": "https://media.tottus.com.pe/tottusPE/42937607_1/public",
+      "query": "agua san luis 2.5 l"
+    },
+    {
+      "productId": "115813896",
+      "name": "Agua Mineral Socosani Con Gas Botella 1.5 L",
+      "brand": "SOCOSANI",
+      "presentation": "Botella 1.5 L",
+      "unit": "UN",
+      "price": 5.8,
+      "normalPrice": 5.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115813896/agua-mineral-socosani-con-gas-botella-1-5-l",
+      "image": "https://media.tottus.com.pe/tottusPE/41149643_01/public",
       "query": "agua san luis 2.5 l"
     },
     {
@@ -1277,6 +1277,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/135790622/agua-san-luis-con-gas-manzana-sixpack-botella-625-ml",
       "image": "https://media.tottus.com.pe/tottusPE/43392318_2/public",
+      "query": "agua san luis 2.5 l"
+    },
+    {
+      "productId": "129087807",
+      "name": "Agua San Luis Limón Botella 625 mL",
+      "brand": "SAN LUIS",
+      "presentation": "Sixpack Botella 625 mL",
+      "unit": "UN",
+      "price": 10.9,
+      "normalPrice": 11,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087807/agua-san-luis-limon-botella-625-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/43273604_1/public",
       "query": "agua san luis 2.5 l"
     },
     {
@@ -2135,6 +2150,21 @@
       "query": "arroz extra costeño"
     },
     {
+      "productId": "120623062",
+      "name": "Trozos de Atún Tottus en Aceite Lata 140 g",
+      "brand": "TOTTUS",
+      "presentation": "Lata 140 g  ",
+      "unit": "UN",
+      "price": 4,
+      "normalPrice": 4.6,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/120623062/trozos-de-atun-tottus-en-aceite-lata-140-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43092555_1/public",
+      "query": "atun florida 170 g"
+    },
+    {
       "productId": "120622965",
       "name": "Filete de Atún Tottus en Aceite Lata 140 g",
       "brand": "TOTTUS",
@@ -2315,6 +2345,21 @@
       "query": "atun florida 170 g"
     },
     {
+      "productId": "116005089",
+      "name": "Filete de Atún Real en Agua Sin Sal Lata 140 g",
+      "brand": "REAL",
+      "presentation": "Lata 140 g  ",
+      "unit": "UN",
+      "price": 5.5,
+      "normalPrice": 6.4,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116005089/filete-de-atun-real-en-agua-sin-sal-lata-140-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42840489_1/public",
+      "query": "atun florida 170 g"
+    },
+    {
       "productId": "116029481",
       "name": "Trozos de Atún Florida Aceite Vegetal Lata 140 g",
       "brand": "FLORIDA",
@@ -2357,21 +2402,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/139815371/lomo-de-atun-campomar-en-aceite-vegetal-lata-150-g",
       "image": "https://media.tottus.com.pe/tottusPE/43471801_1/public",
-      "query": "atun florida 170 g"
-    },
-    {
-      "productId": "139815381",
-      "name": "Lomo de Atún en Agua Campomar Lata 150 g",
-      "brand": "CAMPOMAR",
-      "presentation": "Lata 150 g",
-      "unit": "UN",
-      "price": 6,
-      "normalPrice": 6.3,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/139815381/lomo-de-atun-en-agua-campomar-lata-150-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43471806_1/public",
       "query": "atun florida 170 g"
     },
     {
@@ -2420,21 +2450,6 @@
       "query": "atun florida 170 g"
     },
     {
-      "productId": "139815403",
-      "name": "Filete de Atún Campomar en Agua y Sal Lata 150 g",
-      "brand": "CAMPOMAR",
-      "presentation": "Lata 150 g",
-      "unit": "UN",
-      "price": 6.3,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/139815403/filete-de-atun-campomar-en-agua-y-sal-lata-150-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43471809_1/public",
-      "query": "atun florida 170 g"
-    },
-    {
       "productId": "121214526",
       "name": "Filete de Atún Florida en Aceite de Girasol Lata 140 g",
       "brand": "FLORIDA",
@@ -2447,6 +2462,36 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/121214526/filete-de-atun-florida-en-aceite-de-girasol-lata-140-g",
       "image": "https://media.tottus.com.pe/tottusPE/43105017_1/public",
+      "query": "atun florida 170 g"
+    },
+    {
+      "productId": "116005263",
+      "name": "Sólido de Atún Real en Aceite Girasol Lata 140 g",
+      "brand": "REAL",
+      "presentation": "Lata 140 g  ",
+      "unit": "UN",
+      "price": 6.8,
+      "normalPrice": 6.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116005263/solido-de-atun-real-en-aceite-girasol-lata-140-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42840491_1/public",
+      "query": "atun florida 170 g"
+    },
+    {
+      "productId": "116005093",
+      "name": "Sólido de Atún Real en Agua Sin Sal Lata 140 g",
+      "brand": "REAL",
+      "presentation": "Lata 140 g  ",
+      "unit": "UN",
+      "price": 6.8,
+      "normalPrice": 6.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116005093/solido-de-atun-real-en-agua-sin-sal-lata-140-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42840492_1/public",
       "query": "atun florida 170 g"
     },
     {
@@ -2570,36 +2615,6 @@
       "query": "atun florida 170 g"
     },
     {
-      "productId": "129573008",
-      "name": "Alimento Húmedo Gatos Origens Atún Manzana Lata 85 g",
-      "brand": "ORIGENS",
-      "presentation": "Lata 85 g",
-      "unit": "UN",
-      "price": 8.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129573008/alimento-humedo-gatos-origens-atun-manzana-lata-85-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43282786_1/public",
-      "query": "atun florida 170 g"
-    },
-    {
-      "productId": "155775229",
-      "name": "Filete de Atún Campomar Aceite de Oliva Caja 120 g",
-      "brand": "CAMPOMAR",
-      "presentation": "Caja 120 g",
-      "unit": "UN",
-      "price": 9.6,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/155775229/filete-de-atun-campomar-aceite-de-oliva-caja-120-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43712785_1/public",
-      "query": "atun florida 170 g"
-    },
-    {
       "productId": "115929943",
       "name": "Bonito Entero Congelado x Kg",
       "brand": "TOTTUS",
@@ -2627,6 +2642,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706434/filete-de-atun-real-en-aceite-girasol-pack-3-latas-80-g",
       "image": "https://media.tottus.com.pe/tottusPE/41488185_1/public",
+      "query": "atun florida 170 g"
+    },
+    {
+      "productId": "113712710",
+      "name": "Filete de Atún Real en Agua Light Pack 3 Latas 80 g",
+      "brand": "REAL",
+      "presentation": "Pack 3 Latas 80 g",
+      "unit": "UN",
+      "price": 11.99,
+      "normalPrice": 12.4,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113712710/filete-de-atun-real-en-agua-light-pack-3-latas-80-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42350862_1/public",
       "query": "atun florida 170 g"
     },
     {
@@ -3080,21 +3110,6 @@
       "query": "avena 900 g"
     },
     {
-      "productId": "122337791",
-      "name": "Avena Santa Catalina Integral con Kiwicha Bolsa 280 g",
-      "brand": "SANTA CATALINA",
-      "presentation": "Bolsa 280 g",
-      "unit": "UN",
-      "price": 6.8,
-      "normalPrice": 6.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/122337791/avena-santa-catalina-integral-con-kiwicha-bolsa-280-g",
-      "image": "https://media.tottus.com.pe/tottusPE/42273038_1/public",
-      "query": "avena 900 g"
-    },
-    {
       "productId": "115878264",
       "name": "Avena Quaker Tradicional Bolsa 500 g",
       "brand": "QUAKER",
@@ -3347,6 +3362,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/123562713/hojuelas-de-avena-precocida-santa-catalina-bolsa-1-kg",
       "image": "https://media.tottus.com.pe/tottusPE/41807530_1/public",
+      "query": "avena 900 g"
+    },
+    {
+      "productId": "130782022",
+      "name": "Pan de Molde con Avena Orno Empaque 600 g",
+      "brand": "ORNO",
+      "presentation": "Empaque 600 g",
+      "unit": "UN",
+      "price": 14.5,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130782022/pan-de-molde-con-avena-orno-empaque-600-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43330838_1/public",
       "query": "avena 900 g"
     },
     {
@@ -3875,6 +3905,21 @@
       "query": "azucar rubia 1 kg"
     },
     {
+      "productId": "119222158",
+      "name": "Endulzante Natural Stevita Caja 50 Sobres",
+      "brand": "STEVITA",
+      "presentation": "Caja 50 Sobres",
+      "unit": "UN",
+      "price": 17.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/119222158/endulzante-naturalstevita-caja-x-50-sobres",
+      "image": "https://media.tottus.com.pe/tottusPE/40048229_1/public",
+      "query": "azucar rubia 1 kg"
+    },
+    {
       "productId": "137217463",
       "name": "Stevia Onza Caja 100 Sobres",
       "brand": "ONZA",
@@ -4082,21 +4127,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/117116464/endulzante-natural-vida-stevia-caja-100-sobres",
       "image": "https://media.tottus.com.pe/tottusPE/40417025_1/public",
-      "query": "azucar rubia 1 kg"
-    },
-    {
-      "productId": "113715071",
-      "name": "Endulzante Zana Blanca Doypack 400 g",
-      "brand": "ZANA",
-      "presentation": "Doypack 400 g  ",
-      "unit": "UN",
-      "price": 33.15,
-      "normalPrice": 39,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113715071/endulzante-zana-blanca-doypack-400-g",
-      "image": "https://media.tottus.com.pe/tottusPE/42694779_1/public",
       "query": "azucar rubia 1 kg"
     },
     {
@@ -4595,6 +4625,21 @@
       "query": "bistec de res"
     },
     {
+      "productId": "148752013",
+      "name": "Hamburguesa Porterhouse USDA Choice x Kg",
+      "brand": "TOTTUS",
+      "presentation": "Empaque 1 Kg Aprox",
+      "unit": "KG",
+      "price": 44.9,
+      "normalPrice": 64.9,
+      "cmrPrice": 39.9,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/148752013/hamburguesa-porterhouse-usda-choice-x-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/43591829_1/public",
+      "query": "bistec de res"
+    },
+    {
       "productId": "115845246",
       "name": "Chapita De Res",
       "brand": "TOTTUS",
@@ -4727,6 +4772,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115851793/bife-ancho-de-res-tottus",
       "image": "https://media.tottus.com.pe/tottusPE/40251816_1/public",
+      "query": "bistec de res"
+    },
+    {
+      "productId": "115845402",
+      "name": "Bisteck Cadera x Kg",
+      "brand": "TOTTUS",
+      "presentation": "Empaque 500 g Aprox",
+      "unit": "KG",
+      "price": 58.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115845402/bisteck-cadera-x-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/42092541_1/public",
       "query": "bistec de res"
     },
     {
@@ -4872,7 +4932,7 @@
       "unit": "KG",
       "price": 104.9,
       "normalPrice": null,
-      "cmrPrice": 83.9,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115848504/entrana-fina-de-res-uruguayo",
@@ -4922,21 +4982,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/116981628/cola-roja-fresh-tottus-500-ml",
       "image": "https://media.tottus.com.pe/tottusPE/42998849_1/public",
-      "query": "cebolla roja"
-    },
-    {
-      "productId": "113714169",
-      "name": "Rocoto Tottus",
-      "brand": "TOTTUS VERDURAS",
-      "presentation": "Unidad",
-      "unit": "UN",
-      "price": 2.99,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113714169/rocoto-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/10163746_1/public",
       "query": "cebolla roja"
     },
     {
@@ -5120,6 +5165,21 @@
       "query": "cebolla roja"
     },
     {
+      "productId": "117135421",
+      "name": "Gaseosa Fresh Cola Roja Botella 3 L",
+      "brand": "TOTTUS",
+      "presentation": "Botella 3 L",
+      "unit": "",
+      "price": 5.5,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/117135421/cola-roja-fresh-tottus-3l",
+      "image": "https://media.tottus.com.pe/tottusPE/42886303_1/public",
+      "query": "cebolla roja"
+    },
+    {
       "productId": "115844969",
       "name": "Frijol Red Kidney Tottus Menestra Bolsa 500 g",
       "brand": "TOTTUS",
@@ -5132,21 +5192,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115844969/frijol-red-kidney-tottus-menestra-bolsa-500-g",
       "image": "https://media.tottus.com.pe/tottusPE/40449198_1/public",
-      "query": "cebolla roja"
-    },
-    {
-      "productId": "115879137",
-      "name": "Papa Nativa Tottus x Kg",
-      "brand": "TOTTUS VERDURAS",
-      "presentation": "1 Kg = 5 Un Aprox",
-      "unit": "KG",
-      "price": 5.99,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115879137/papa-nativa-tottus-x-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/20014196_1/public",
       "query": "cebolla roja"
     },
     {
@@ -5225,6 +5270,21 @@
       "query": "cebolla roja"
     },
     {
+      "productId": "115813015",
+      "name": "Col Morada Mitad Tottus",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "Unidad",
+      "unit": "UN",
+      "price": 6.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115813015/col-morada-mitad-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/10164960_1/public",
+      "query": "cebolla roja"
+    },
+    {
       "productId": "129605787",
       "name": "Papa Canchan Procesada x Kg",
       "brand": "VERDURAS",
@@ -5240,18 +5300,18 @@
       "query": "cebolla roja"
     },
     {
-      "productId": "115894677",
-      "name": "Tomate Italiano Tottus",
-      "brand": "TOTTUS VERDURAS",
-      "presentation": "500 g = 3 Un Aprox",
-      "unit": "KG",
-      "price": 7.79,
+      "productId": "113706900",
+      "name": "Chips Papas Tottus Sabor Crema y Cebolla Lata 134 g",
+      "brand": "TOTTUS",
+      "presentation": "Lata 134 g  ",
+      "unit": "UN",
+      "price": 7.9,
       "normalPrice": null,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115894677/tomate-italiano-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/10162958_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706900/chips-de-papas-sabor-crema-y-cebolla-tottus-134-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42191338_1/public",
       "query": "cebolla roja"
     },
     {
@@ -5285,6 +5345,21 @@
       "query": "cebolla roja"
     },
     {
+      "productId": "113709758",
+      "name": "Tallarines Rojos Con Pollo Tottus",
+      "brand": "TOTTUS",
+      "presentation": "Bandeja",
+      "unit": "UN",
+      "price": 9.9,
+      "normalPrice": 12.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113709758/tallarines-rojos-pollo-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/42067417_2/public",
+      "query": "cebolla roja"
+    },
+    {
       "productId": "129717060",
       "name": "Galletas Red Velvet",
       "brand": "TOTTUS",
@@ -5315,36 +5390,6 @@
       "query": "cebolla roja"
     },
     {
-      "productId": "115848022",
-      "name": "Pimiento Verde Tottus",
-      "brand": "TOTTUS VERDURAS",
-      "presentation": "250 g = 1 Un Aprox",
-      "unit": "KG",
-      "price": 12.39,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115848022/pimiento-verde-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/10163681_1/public",
-      "query": "cebolla roja"
-    },
-    {
-      "productId": "113708045",
-      "name": "Queso Mozzarella Tottus en Bola Empaque 240 g",
-      "brand": "TOTTUS",
-      "presentation": "Bolsa",
-      "unit": "UN",
-      "price": 12.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113708045/queso-mozzarella-tottus-en-bola-empaque-240-g",
-      "image": "https://media.tottus.com.pe/tottusPE/41702600_1/public",
-      "query": "cebolla roja"
-    },
-    {
       "productId": "115812235",
       "name": "Pimiento Morrón Tottus",
       "brand": "TOTTUS VERDURAS",
@@ -5360,6 +5405,21 @@
       "query": "cebolla roja"
     },
     {
+      "productId": "117118806",
+      "name": "Tarta Frutos Rojos Chica",
+      "brand": "TOTTUS",
+      "presentation": "10 Porciones",
+      "unit": "UN",
+      "price": 18.38,
+      "normalPrice": 24.5,
+      "cmrPrice": 17.15,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/117118806/tarta-frutos-rojos-chica",
+      "image": "https://media.tottus.com.pe/tottusPE/42225834_1/public",
+      "query": "cebolla roja"
+    },
+    {
       "productId": "115853637",
       "name": "Ají Limo Tottus",
       "brand": "TOTTUS VERDURAS",
@@ -5372,6 +5432,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115853637/aji-limo-tottus",
       "image": "https://media.tottus.com.pe/tottusPE/10164432_1/public",
+      "query": "cebolla roja"
+    },
+    {
+      "productId": "115853403",
+      "name": "Pimiento Piquillo Tottus",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "250 g = 2 Un Aprox",
+      "unit": "KG",
+      "price": 19.7,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115853403/pimiento-piquillo-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/10488879_2/public",
       "query": "cebolla roja"
     },
     {
@@ -5418,21 +5493,6 @@
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/117118249/torta-red-velvet-fresa-un",
       "image": "https://media.tottus.com.pe/tottusPE/41876775_2/public",
       "query": "cebolla roja"
-    },
-    {
-      "productId": "115915998",
-      "name": "Salame Tottus Nápoli Empaque 50 g",
-      "brand": "TOTTUS",
-      "presentation": "Empaque 50 g",
-      "unit": "UN",
-      "price": 8.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115915998/salame-napoli-tottus-50-g",
-      "image": "https://media.tottus.com.pe/tottusPE/42907366_1/public",
-      "query": "chuleta de cerdo"
     },
     {
       "productId": "115807161",
@@ -5690,6 +5750,21 @@
       "query": "chuleta de cerdo"
     },
     {
+      "productId": "116964237",
+      "name": "Adobo De Cerdo Bolsa 1 Kg x Un",
+      "brand": "TOTTUS",
+      "presentation": "1 Kg Aprox",
+      "unit": "UN",
+      "price": 21.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116964237/adobo-de-cerdo-bolsa-1-kg-x-un",
+      "image": "https://media.tottus.com.pe/tottusPE/41714230_1/public",
+      "query": "chuleta de cerdo"
+    },
+    {
       "productId": "115865352",
       "name": "Pierna De Cerdo Sin Piel Y Sin Hueso Tottus",
       "brand": "TOTTUS",
@@ -5742,7 +5817,7 @@
       "unit": "KG",
       "price": 26.9,
       "normalPrice": 29.9,
-      "cmrPrice": 23.9,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115835950/chuleta-clasica-de-cerdo-duroc",
@@ -5832,7 +5907,7 @@
       "unit": "KG",
       "price": 29.9,
       "normalPrice": null,
-      "cmrPrice": 23.9,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115836060/bondiola-de-cerdo-duroc",
@@ -5847,11 +5922,26 @@
       "unit": "KG",
       "price": 29.9,
       "normalPrice": 33.9,
-      "cmrPrice": 27.1,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115835972/colita-de-cuadril-de-cerdo-duroc",
       "image": "https://media.tottus.com.pe/tottusPE/42588153_22/public",
+      "query": "chuleta de cerdo"
+    },
+    {
+      "productId": "115809140",
+      "name": "Picaña De Cerdo",
+      "brand": "TOTTUS",
+      "presentation": "950 g Aprox",
+      "unit": "KG",
+      "price": 29.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115809140/picana-de-cerdo",
+      "image": "https://media.tottus.com.pe/tottusPE/41238371_22/public",
       "query": "chuleta de cerdo"
     },
     {
@@ -5870,6 +5960,21 @@
       "query": "chuleta de cerdo"
     },
     {
+      "productId": "115810046",
+      "name": "Entraña De Cerdo",
+      "brand": "TOTTUS",
+      "presentation": "500 g Aprox",
+      "unit": "KG",
+      "price": 29.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115810046/entrana-de-cerdo",
+      "image": "https://media.tottus.com.pe/tottusPE/41714252_22/public",
+      "query": "chuleta de cerdo"
+    },
+    {
       "productId": "115862626",
       "name": "Bife De Lomo De Cerdo Duroc x Kg",
       "brand": "TOTTUS",
@@ -5877,7 +5982,7 @@
       "unit": "KG",
       "price": 32.9,
       "normalPrice": 35.9,
-      "cmrPrice": 28.7,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115862626/bife-de-lomo-de-cerdo-duroc-x-kg",
@@ -5930,21 +6035,6 @@
       "query": "chuleta de cerdo"
     },
     {
-      "productId": "115838643",
-      "name": "Panceta Tecla Con Piel De Cerdo Duroc",
-      "brand": "TOTTUS",
-      "presentation": "2 Kg Aprox",
-      "unit": "KG",
-      "price": 34.9,
-      "normalPrice": 38.9,
-      "cmrPrice": 31.1,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115838643/panceta-tecla-con-piel-de-cerdo-duroc",
-      "image": "https://media.tottus.com.pe/tottusPE/42588149_22/public",
-      "query": "chuleta de cerdo"
-    },
-    {
       "productId": "115862434",
       "name": "Tira De Panceta Duroc",
       "brand": "TOTTUS",
@@ -5952,11 +6042,26 @@
       "unit": "KG",
       "price": 34.9,
       "normalPrice": 38.9,
-      "cmrPrice": 31.1,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115862434/tira-de-panceta-duroc",
       "image": "https://media.tottus.com.pe/tottusPE/42828767_22/public",
+      "query": "chuleta de cerdo"
+    },
+    {
+      "productId": "115814336",
+      "name": "Ribs De Cerdo x Kg",
+      "brand": "TOTTUS",
+      "presentation": "1.3 Kg Aprox",
+      "unit": "KG",
+      "price": 34.9,
+      "normalPrice": 35.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115814336/ribs-de-cerdo-x-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/40475172_22/public",
       "query": "chuleta de cerdo"
     },
     {
@@ -5982,7 +6087,7 @@
       "unit": "KG",
       "price": 35.9,
       "normalPrice": 39.9,
-      "cmrPrice": 31.9,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115836004/tira-de-panceta-sin-piel-con-hueso-duroc",
@@ -6057,7 +6162,7 @@
       "unit": "KG",
       "price": 39.9,
       "normalPrice": 45.9,
-      "cmrPrice": 36.7,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115879552/picana-de-cerdo-duroc",
@@ -6077,21 +6182,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115812544/matambre-de-cerdo-x-kg",
       "image": "https://media.tottus.com.pe/tottusPE/41238373_22/public",
-      "query": "chuleta de cerdo"
-    },
-    {
-      "productId": "148752013",
-      "name": "Hamburguesa Porterhouse USDA Choice x Kg",
-      "brand": "TOTTUS",
-      "presentation": "Empaque 1 Kg Aprox",
-      "unit": "KG",
-      "price": 44.9,
-      "normalPrice": 64.9,
-      "cmrPrice": 39.9,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/148752013/hamburguesa-porterhouse-usda-choice-x-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/43591829_1/public",
       "query": "chuleta de cerdo"
     },
     {
@@ -6117,26 +6207,11 @@
       "unit": "KG",
       "price": 54.9,
       "normalPrice": 59.9,
-      "cmrPrice": 47.9,
+      "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/154133327/hamburguesa-boston-butt-cerdo-usa-x-kg",
       "image": "https://media.tottus.com.pe/tottusPE/43686177_1/public",
-      "query": "chuleta de cerdo"
-    },
-    {
-      "productId": "115845402",
-      "name": "Bisteck Cadera x Kg",
-      "brand": "TOTTUS",
-      "presentation": "Empaque 500 g Aprox",
-      "unit": "KG",
-      "price": 58.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115845402/bisteck-cadera-x-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/42092541_1/public",
       "query": "chuleta de cerdo"
     },
     {
@@ -6227,6 +6302,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/137931159/detergente-sapolio-polvo-aros-poder-limon-bolsa-730-g",
       "image": "https://media.tottus.com.pe/tottusPE/43418868_1/public",
+      "query": "detergente bolivar 750 g"
+    },
+    {
+      "productId": "138268395",
+      "name": "Detergente en Polvo Sapolio Bebé Bolsa 730 g",
+      "brand": "SAPOLIO",
+      "presentation": "Bolsa 730 g",
+      "unit": "UN",
+      "price": 6.4,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/138268395/detergente-sapolio-polvo-aros-poder-bebe-bolsa-730-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43425421_1/public",
       "query": "detergente bolivar 750 g"
     },
     {
@@ -6365,36 +6455,6 @@
       "query": "detergente bolivar 750 g"
     },
     {
-      "productId": "116951392",
-      "name": "Lavavajilla Liquido Sapolio Limón Botella 1250 mL",
-      "brand": "SAPOLIO",
-      "presentation": "Botella 1250 mL",
-      "unit": "UN",
-      "price": 11.9,
-      "normalPrice": 13,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116951392/lavavajilla-liquido-sapolio-limon-botella-1250-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/42837174_1/public",
-      "query": "detergente bolivar 750 g"
-    },
-    {
-      "productId": "113710197",
-      "name": "Lavavajilla Líquido Concentrado Cif Limón Botella 750 mL",
-      "brand": "CIF",
-      "presentation": "Botella 750 mL",
-      "unit": "UN",
-      "price": 12.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113710197/lavavajilla-liquido-concentrado-cif-limon-botella-750-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/41682907_1/public",
-      "query": "detergente bolivar 750 g"
-    },
-    {
       "productId": "146924518",
       "name": "Detergente En Polvo Ace Limpieza Completa Bolsa 700 g",
       "brand": "ACE",
@@ -6440,8 +6500,8 @@
       "query": "detergente bolivar 750 g"
     },
     {
-      "productId": "117116796",
-      "name": "Detergente en Polvo Sapolio Bebé Bolsa 2 Kg",
+      "productId": "113707274",
+      "name": "Detergente en Polvo Sapolio Floral Bolsa 2 Kg",
       "brand": "SAPOLIO",
       "presentation": "Bolsa 2 Kg",
       "unit": "UN",
@@ -6450,8 +6510,8 @@
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/117116796/detergente-en-polvo-sapolio-bebe-bolsa-2-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/41119769_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707274/detergente-en-polvo-sapolio-floral-bolsa-2-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/41119771_1/public",
       "query": "detergente bolivar 750 g"
     },
     {
@@ -6467,21 +6527,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/143890133/detergente-en-polvo-marsella-jazmin-y-rosas-bolsa-2-kg",
       "image": "https://media.tottus.com.pe/tottusPE/43529597_1/public",
-      "query": "detergente bolivar 750 g"
-    },
-    {
-      "productId": "147842962",
-      "name": "Detergente en Polvo Marsella Brisas del Norte Bolsa 2 kg",
-      "brand": "MARSELLA",
-      "presentation": "Bolsa 2 kg",
-      "unit": "UN",
-      "price": 17.4,
-      "normalPrice": 19.6,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/147842962/detergente-en-polvo-marsella-brisas-del-norte-bolsa-2-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/43573740_1/public",
       "query": "detergente bolivar 750 g"
     },
     {
@@ -6530,21 +6575,6 @@
       "query": "detergente bolivar 750 g"
     },
     {
-      "productId": "113710155",
-      "name": "Quitamanchas Líquido La Oca Cuellos y Puños Envase 750 mL",
-      "brand": "LA OCA",
-      "presentation": "Envase 750 mL",
-      "unit": "UN",
-      "price": 21.2,
-      "normalPrice": 25.2,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113710155/quitamanchas-la-oca-liquido-para-cuellos-y-punos-disuelve-manchas-botella-750-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/10168668_1/public",
-      "query": "detergente bolivar 750 g"
-    },
-    {
       "productId": "144453022",
       "name": "Detergente En Polvo Ace, Limpieza Completa Bolsa 1.7 Kg",
       "brand": "ACE",
@@ -6572,6 +6602,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/150470438/detergente-liquido-floral-fluye-bolivar-doypack-1-2-l",
       "image": "https://media.tottus.com.pe/tottusPE/43611592_1/public",
+      "query": "detergente bolivar 750 g"
+    },
+    {
+      "productId": "130519775",
+      "name": "Detergente en Polvo Bolívar Cuidado Total Bolsa 2.4 Kg",
+      "brand": "BOLIVAR",
+      "presentation": "Bolsa 2.4 Kg",
+      "unit": "UN",
+      "price": 26.7,
+      "normalPrice": 30.1,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519775/detergente-en-polvo-bolivar-cuidado-total-bolsa-2-4-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/43327223_01/public",
       "query": "detergente bolivar 750 g"
     },
     {
@@ -6680,6 +6725,21 @@
       "query": "detergente bolivar 750 g"
     },
     {
+      "productId": "113714236",
+      "name": "Detergente en Polvo Sapolio Floral Bolsa 4 Kg",
+      "brand": "SAPOLIO",
+      "presentation": "Bolsa 4 Kg",
+      "unit": "UN",
+      "price": 32.6,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113714236/detergente-en-polvo-sapolio-floral-bolsa-4-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/40684113_01/public",
+      "query": "detergente bolivar 750 g"
+    },
+    {
       "productId": "113708020",
       "name": "Detergente en Polvo Sapolio Bebé Bolsa 4 Kg",
       "brand": "SAPOLIO",
@@ -6737,21 +6797,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/145798285/suavizante-bolivar-cuidado-total-floral-envase-4-8-l",
       "image": "https://media.tottus.com.pe/tottusPE/43555047_1/public",
-      "query": "detergente bolivar 750 g"
-    },
-    {
-      "productId": "136375611",
-      "name": "Detergente Líquido Bolivar Cuidado Total Doypack 3 L",
-      "brand": "BOLIVAR",
-      "presentation": "Doypack 3 L",
-      "unit": "UN",
-      "price": 42.5,
-      "normalPrice": 50.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/136375611/detergente-liquido-bolivar-cuidado-total-doypack-3-l",
-      "image": "https://media.tottus.com.pe/tottusPE/43399964_2/public",
       "query": "detergente bolivar 750 g"
     },
     {
@@ -6830,6 +6875,21 @@
       "query": "detergente bolivar 750 g"
     },
     {
+      "productId": "130519783",
+      "name": "Detergente en Polvo Bolívar Cuidado Total Bolsa 5.6 Kg",
+      "brand": "BOLIVAR",
+      "presentation": "Bolsa 5.6 Kg",
+      "unit": "UN",
+      "price": 65.8,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519783/detergente-en-polvo-bolivar-cuidado-total-bolsa-5-6-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/43327232_01/public",
+      "query": "detergente bolivar 750 g"
+    },
+    {
       "productId": "144604965",
       "name": "Detergente en Polvo Ace Bolsa 5.8 Kg",
       "brand": "ACE",
@@ -6842,6 +6902,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/144604965/detergente-en-polvo-ace-bolsa-5-8-kg",
       "image": "https://media.tottus.com.pe/tottusPE/43541327_1/public",
+      "query": "detergente bolivar 750 g"
+    },
+    {
+      "productId": "144453020",
+      "name": "Detergente En Polvo Ace, Limpieza Completa Bolsa 8 Kg",
+      "brand": "ACE",
+      "presentation": "Bolsa 8 Kg",
+      "unit": "UN",
+      "price": 87.9,
+      "normalPrice": 102.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/144453020/detergente-en-polvo-ace-limpieza-completa-bolsa-8-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/43535674_1/public",
       "query": "detergente bolivar 750 g"
     },
     {
@@ -6858,21 +6933,6 @@
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/130907513/detergente-en-polvo-bolivar-cuidado-total-bolsa-9-kg",
       "image": "https://media.tottus.com.pe/tottusPE/43331117_2/public",
       "query": "detergente bolivar 750 g"
-    },
-    {
-      "productId": "128642093",
-      "name": "Bebida Cifrut Fruit Punch Botella 350 mL",
-      "brand": "CIFRUT",
-      "presentation": "Botella 350 mL",
-      "unit": "UN",
-      "price": 1.19,
-      "normalPrice": 1.2,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/128642093/bebida-cifrut-fruit-punch-botella-350-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/43263506_1/public",
-      "query": "frugos 1 l"
     },
     {
       "productId": "113370772",
@@ -6905,6 +6965,21 @@
       "query": "frugos 1 l"
     },
     {
+      "productId": "113367467",
+      "name": "Bebida Frugos Durazno Botella 300 mL",
+      "brand": "FRUGOS",
+      "presentation": "Botella 300 mL",
+      "unit": "UN",
+      "price": 2.19,
+      "normalPrice": 2.5,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113367467/bebida-frugos-durazno-botella-300-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/41738590_1/public",
+      "query": "frugos 1 l"
+    },
+    {
       "productId": "113368023",
       "name": "Bebida Fruvi Mango Botella 300 mL",
       "brand": "FRUVI",
@@ -6920,21 +6995,6 @@
       "query": "frugos 1 l"
     },
     {
-      "productId": "152921229",
-      "name": "Bebida Gaseosa Fanta Uva Botella 500 mL",
-      "brand": "FANTA",
-      "presentation": "Botella 500 mL",
-      "unit": "UN",
-      "price": 2.7,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/152921229/bebida-gaseosa-fanta-uva-botella-500-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/43653190_1/public",
-      "query": "frugos 1 l"
-    },
-    {
       "productId": "146923551",
       "name": "Bebida Aruba Sabor Citrus Punch Botella 1.5 L",
       "brand": "ARUBA",
@@ -6947,6 +7007,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/146923551/bebida-aruba-sabor-citrus-punch-botella-1-5-l",
       "image": "https://media.tottus.com.pe/tottusPE/43565626_1/public",
+      "query": "frugos 1 l"
+    },
+    {
+      "productId": "135790671",
+      "name": "Bebida Frugos Naranja Caja 970 mL",
+      "brand": "FRUGOS",
+      "presentation": "Caja 970 mL",
+      "unit": "UN",
+      "price": 3.5,
+      "normalPrice": 4.7,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/135790671/bebida-frugos-naranja-caja-970-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/43392322_1/public",
       "query": "frugos 1 l"
     },
     {
@@ -7070,6 +7145,21 @@
       "query": "frugos 1 l"
     },
     {
+      "productId": "133453521",
+      "name": "Bebida Tampico Citrus Punch Botella 1.5 L",
+      "brand": "TAMPICO",
+      "presentation": "Botella 1.5 L",
+      "unit": "UN",
+      "price": 4.3,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/133453521/bebida-tampico-citrus-punch-botella-15-l",
+      "image": "https://media.tottus.com.pe/tottusPE/43376531_1/public",
+      "query": "frugos 1 l"
+    },
+    {
       "productId": "113368387",
       "name": "Bebida Frugos Naranja Botella 1 L",
       "brand": "FRUGOS",
@@ -7085,6 +7175,21 @@
       "query": "frugos 1 l"
     },
     {
+      "productId": "113379569",
+      "name": "Bebida Frugos Durazno Botella 1 L",
+      "brand": "FRUGOS",
+      "presentation": "Botella 1 L",
+      "unit": "UN",
+      "price": 4.5,
+      "normalPrice": 5.5,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113379569/bebida-frugos-durazno-botella-1-l",
+      "image": "https://media.tottus.com.pe/tottusPE/41653171_1/public",
+      "query": "frugos 1 l"
+    },
+    {
       "productId": "113376229",
       "name": "Gaseosa Inca Kola Botella 1 L",
       "brand": "INCA KOLA",
@@ -7097,21 +7202,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113376229/gaseosa-inca-kola-botella-1-l",
       "image": "https://media.tottus.com.pe/tottusPE/41223742_1/public",
-      "query": "frugos 1 l"
-    },
-    {
-      "productId": "124105246",
-      "name": "Bebida Pulp Durazno Prisma Caja 1 L",
-      "brand": "PULP",
-      "presentation": "Caja 1 L",
-      "unit": "UN",
-      "price": 4.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/124105246/bebida-pulp-durazno-prisma-caja-1-l",
-      "image": "https://media.tottus.com.pe/tottusPE/43153690_1/public",
       "query": "frugos 1 l"
     },
     {
@@ -7190,6 +7280,21 @@
       "query": "frugos 1 l"
     },
     {
+      "productId": "113371364",
+      "name": "Bebida Sabor Uva Mogu Mogu Botella 320 mL",
+      "brand": "MOGU MOGU",
+      "presentation": "Botella 320 mL",
+      "unit": "UN",
+      "price": 5.4,
+      "normalPrice": 5.5,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113371364/bebida-sabor-uva-mogu-mogu-botella-320-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/41786227_2/public",
+      "query": "frugos 1 l"
+    },
+    {
       "productId": "113366067",
       "name": "Bebida Fruvi Mango Botella 1 L",
       "brand": "FRUVI",
@@ -7235,21 +7340,6 @@
       "query": "frugos 1 l"
     },
     {
-      "productId": "123542984",
-      "name": "Gaseosa Fanta Botella 2.25 L",
-      "brand": "FANTA",
-      "presentation": "Botella 2.25 L",
-      "unit": "UN",
-      "price": 6.1,
-      "normalPrice": 6.2,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/123542984/gaseosa-fanta-botella-2-25-l",
-      "image": "https://media.tottus.com.pe/tottusPE/10453723_1/public",
-      "query": "frugos 1 l"
-    },
-    {
       "productId": "127359942",
       "name": "Bebida Cifrut Fruit Punch Botella 3.03 L",
       "brand": "CIFRUT",
@@ -7277,6 +7367,36 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/126990854/cifrut-citrus-punch-303l",
       "image": "https://media.tottus.com.pe/tottusPE/43220566_1/public",
+      "query": "frugos 1 l"
+    },
+    {
+      "productId": "113366426",
+      "name": "Bebida Frugos Fresh Fruit Punch Botella 3 L",
+      "brand": "FRUGOS",
+      "presentation": "Botella 3 L",
+      "unit": "UN",
+      "price": 7.2,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113366426/bebida-frugos-fresh-fruit-punch-botella-3-l",
+      "image": "https://media.tottus.com.pe/tottusPE/42577235_1/public",
+      "query": "frugos 1 l"
+    },
+    {
+      "productId": "113369811",
+      "name": "Bebida Frugos Fresh Citrus Naranja Botella 3 L",
+      "brand": "FRUGOS",
+      "presentation": "Botella 3 L",
+      "unit": "UN",
+      "price": 7.2,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113369811/bebida-frugos-fresh-citrus-naranja-botella-3-l",
+      "image": "https://media.tottus.com.pe/tottusPE/42577234_1/public",
       "query": "frugos 1 l"
     },
     {
@@ -7397,21 +7517,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/136951491/frugos-del-valle-durazno-970-ml-pack-2-und-naranja-970-ml",
       "image": "https://media.tottus.com.pe/tottusPE/43406330_1/public",
-      "query": "frugos 1 l"
-    },
-    {
-      "productId": "113930190",
-      "name": "Yogurt Frutado Danlac Aguaymanto Botella 900 g",
-      "brand": "DANLAC",
-      "presentation": "Botella 900 g",
-      "unit": "UN",
-      "price": 10.9,
-      "normalPrice": 11.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113930190/yogurt-frutado-danlac-aguaymanto-botella-900-g",
-      "image": "https://media.tottus.com.pe/tottusPE/41058094_1/public",
       "query": "frugos 1 l"
     },
     {
@@ -7547,36 +7652,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/125855712/bebida-mogu-mogu-uva-botella-1-l",
       "image": "https://media.tottus.com.pe/tottusPE/43193599_1/public",
-      "query": "frugos 1 l"
-    },
-    {
-      "productId": "140685603",
-      "name": "Néctar Fresa Naranja 1.8 L",
-      "brand": "ECOFRESH",
-      "presentation": "1.8 L",
-      "unit": "UN",
-      "price": 21.99,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/140685603/nectar-fresa-naranja-1-8-l",
-      "image": "https://media.tottus.com.pe/tottusPE/43485387_1/public",
-      "query": "frugos 1 l"
-    },
-    {
-      "productId": "156804122",
-      "name": "Jugo de Naranja Bluebird 1.42 L",
-      "brand": "BLUEBIRD",
-      "presentation": "Botella 1.42 L",
-      "unit": "UN",
-      "price": 29.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/156804122/jugo-de-naranja-bluebird-1-42-l",
-      "image": "https://media.tottus.com.pe/tottusPE/43723445_1/public",
       "query": "frugos 1 l"
     },
     {
@@ -8315,21 +8390,6 @@
       "query": "inca kola 1.5 l"
     },
     {
-      "productId": "113366266",
-      "name": "Gaseosa Fanta Naranja Botella 500 mL",
-      "brand": "FANTA",
-      "presentation": "Botella 500 mL",
-      "unit": "UN",
-      "price": 2.7,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113366266/gaseosa-fanta-naranja-botella-500-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/10164287_1/public",
-      "query": "inca kola 1.5 l"
-    },
-    {
       "productId": "150187757",
       "name": "Bebida Gaseosa Inca Kola Zero Azúcar Botella 600 mL",
       "brand": "INCA KOLA",
@@ -8405,21 +8465,6 @@
       "query": "inca kola 1.5 l"
     },
     {
-      "productId": "113366298",
-      "name": "Gaseosa Coca Cola Botella 1 L",
-      "brand": "COCA COLA",
-      "presentation": "Botella 1 L",
-      "unit": "UN",
-      "price": 4.9,
-      "normalPrice": 5.2,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113366298/gaseosa-coca-cola-botella-1-l",
-      "image": "https://media.tottus.com.pe/tottusPE/41253855_1/public",
-      "query": "inca kola 1.5 l"
-    },
-    {
       "productId": "132595391",
       "name": "Gaseosa Pepsi Cola Botella 1.5 L",
       "brand": "PEPSI",
@@ -8432,21 +8477,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/132595391/gaseosa-pepsi-cola-15-l",
       "image": "https://media.tottus.com.pe/tottusPE/43354126_1/public",
-      "query": "inca kola 1.5 l"
-    },
-    {
-      "productId": "115813896",
-      "name": "Agua Mineral Socosani Con Gas Botella 1.5 L",
-      "brand": "SOCOSANI",
-      "presentation": "Botella 1.5 L",
-      "unit": "UN",
-      "price": 5.8,
-      "normalPrice": 5.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115813896/agua-mineral-socosani-con-gas-botella-1-5-l",
-      "image": "https://media.tottus.com.pe/tottusPE/41149643_01/public",
       "query": "inca kola 1.5 l"
     },
     {
@@ -8495,18 +8525,33 @@
       "query": "inca kola 1.5 l"
     },
     {
-      "productId": "158693884",
-      "name": "Bebida Hey Fit Hierba Luisa Botella 1.5 L",
-      "brand": "HEY FIT",
+      "productId": "113368431",
+      "name": "Schweppes Ginger Ale Botella 1.5 L",
+      "brand": "SCHWEPPES",
       "presentation": "Botella 1.5 L",
       "unit": "UN",
-      "price": 6,
-      "normalPrice": null,
+      "price": 6.5,
+      "normalPrice": 6.6,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/158693884/bebida-hey-fit-hierba-luisa-botella-1-5-l",
-      "image": "https://media.tottus.com.pe/tottusPE/43744020_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113368431/schweppes-ginger-ale-botella-1-5-l",
+      "image": "https://media.tottus.com.pe/tottusPE/40678085_1/public",
+      "query": "inca kola 1.5 l"
+    },
+    {
+      "productId": "113372179",
+      "name": "Ginger Ale Schweppes Citrus Botella 1.5 L",
+      "brand": "SCHWEPPES",
+      "presentation": "Botella 1.5 L",
+      "unit": "UN",
+      "price": 6.5,
+      "normalPrice": 6.6,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113372179/ginger-ale-schweppes-citrus-botella-1-5-l",
+      "image": "https://media.tottus.com.pe/tottusPE/40784897_1/public",
       "query": "inca kola 1.5 l"
     },
     {
@@ -8552,6 +8597,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/116222038/gaseosa-coca-cola-botella-1-5-l",
       "image": "https://media.tottus.com.pe/tottusPE/10164162_1/public",
+      "query": "inca kola 1.5 l"
+    },
+    {
+      "productId": "117197776",
+      "name": "Inca Kola Botella 1 L Pack 2 Und",
+      "brand": "INCA KOLA",
+      "presentation": "Pack 2 Botellas 1 L ",
+      "unit": "UN",
+      "price": 8.8,
+      "normalPrice": 9.6,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/117197776/inca-kola-botella-1-l-pack-2-und",
+      "image": "https://media.tottus.com.pe/tottusPE/43006536_1/public",
       "query": "inca kola 1.5 l"
     },
     {
@@ -8615,21 +8675,6 @@
       "query": "inca kola 1.5 l"
     },
     {
-      "productId": "115838649",
-      "name": "Carapulcra Con Sopa Seca + Inca Kola 300 mL",
-      "brand": "TOTTUS",
-      "presentation": "Combo",
-      "unit": "UN",
-      "price": 11.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115838649/carapulcra-sopa-seca-inca-kola",
-      "image": "https://media.tottus.com.pe/tottusPE/42686882_1/public",
-      "query": "inca kola 1.5 l"
-    },
-    {
       "productId": "136951785",
       "name": "1/4 Pollo Rostizado + Porción De Papas + Inca Kola Sin Azúcar 300 Ml",
       "brand": "TOTTUS",
@@ -8642,6 +8687,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/136951785/1-4-pollo-rostizado-porcion-de-papas-inca-kola-sin-azucar-300-ml",
       "image": "https://media.tottus.com.pe/tottusPE/43406288_2/public",
+      "query": "inca kola 1.5 l"
+    },
+    {
+      "productId": "113366174",
+      "name": "Gaseosa Inca Kola Original Pack 2 Botellas 1.5 L",
+      "brand": "INCA KOLA",
+      "presentation": "Pack 2 Botellas 1.5 L",
+      "unit": "UN",
+      "price": 12.9,
+      "normalPrice": 14,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113366174/gaseosa-inca-kola-original-pack-2-botellas-1-5-l",
+      "image": "https://media.tottus.com.pe/tottusPE/41844775_1/public",
       "query": "inca kola 1.5 l"
     },
     {
@@ -8705,21 +8765,6 @@
       "query": "inca kola 1.5 l"
     },
     {
-      "productId": "113367317",
-      "name": "Gaseosa Coca Cola Zero Pack 2 Botellas 1.5 L",
-      "brand": "COCA COLA",
-      "presentation": "Pack 2 Botellas 1.5 L",
-      "unit": "UN",
-      "price": 12.9,
-      "normalPrice": 14.2,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113367317/gaseosa-coca-cola-zero-pack-2-botellas-1-5-l",
-      "image": "https://media.tottus.com.pe/tottusPE/30007189_1/public",
-      "query": "inca kola 1.5 l"
-    },
-    {
       "productId": "113369682",
       "name": "Gaseosa Inca Kola Botella 3 L",
       "brand": "INCA KOLA",
@@ -8777,6 +8822,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/150217790/bebida-gaseosa-inca-kola-zero-azucar-sixpack-botella-600-ml",
       "image": "https://media.tottus.com.pe/tottusPE/43603211_1/public",
+      "query": "inca kola 1.5 l"
+    },
+    {
+      "productId": "157269480",
+      "name": "Pack Gaseosas Coca-Cola Zero 2.25 L + Inca Kola Zero 2.25 L",
+      "brand": "COCA COLA",
+      "presentation": "Pack",
+      "unit": "UN",
+      "price": 17.4,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/157269480/pack-gaseosas-coca-cola-zero-2-25-l-inca-kola-zero-2-25-l",
+      "image": "https://media.tottus.com.pe/tottusPE/43725539_1/public",
       "query": "inca kola 1.5 l"
     },
     {
@@ -8855,6 +8915,21 @@
       "query": "inca kola 1.5 l"
     },
     {
+      "productId": "116232314",
+      "name": "Gaseosa Inca Kola Zero Vidrio Sixpack Botella 300 mL",
+      "brand": "INCA KOLA",
+      "presentation": "Sixpack Botella 300 mL",
+      "unit": "UN",
+      "price": 19.7,
+      "normalPrice": 19.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116232314/gaseosa-inca-kola-zero-vidrio-sixpack-botella-300-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/41253854_1/public",
+      "query": "inca kola 1.5 l"
+    },
+    {
       "productId": "153815250",
       "name": "Pack Gaseosas Inca Kola + Coca Cola + Fanta Naranja Pack 3 Botellas 2.25 L",
       "brand": "INCA KOLA",
@@ -8867,6 +8942,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/153815250/pack-gaseosas-inca-kola-coca-cola-fanta-naranja-pack-3-botellas-2-25-l",
       "image": "https://media.tottus.com.pe/tottusPE/43683739_1/public",
+      "query": "inca kola 1.5 l"
+    },
+    {
+      "productId": "157269477",
+      "name": "Pack Gaseosas 2 Coca-Cola 2.25 L + 1 Inca Kola 2.25 L",
+      "brand": "COCA COLA",
+      "presentation": "Pack",
+      "unit": "UN",
+      "price": 23.9,
+      "normalPrice": 26.7,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/157269477/pack-gaseosas-2-coca-cola-2-25-l-1-inca-kola-2-25-l",
+      "image": "https://media.tottus.com.pe/tottusPE/43725540_1/public",
       "query": "inca kola 1.5 l"
     },
     {
@@ -8912,21 +9002,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/136951841/BROASTER%208%20PIEZAS%20+%20PAPAS+%20INCA%201.5L",
       "image": "https://media.tottus.com.pe/tottusPE/43406294_1/public",
-      "query": "inca kola 1.5 l"
-    },
-    {
-      "productId": "113375917",
-      "name": "Pisco Inca Pisco Huacos Surtidos Botella 750 mL",
-      "brand": "INCA PISCO",
-      "presentation": "Botella 750 mL",
-      "unit": "UN",
-      "price": 49.5,
-      "normalPrice": 49.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113375917/pisco-inca-pisco-huacos-surtidos-botella-750-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/40089701_1/public",
       "query": "inca kola 1.5 l"
     },
     {
@@ -9755,6 +9830,21 @@
       "query": "lechuga"
     },
     {
+      "productId": "113708635",
+      "name": "Hierba Buena Tottus",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "Unidad",
+      "unit": "UN",
+      "price": 1.99,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113708635/hierba-buena-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/10162937_1/public",
+      "query": "lechuga"
+    },
+    {
       "productId": "113706536",
       "name": "Albahaca Tottus",
       "brand": "TOTTUS VERDURAS",
@@ -9872,6 +9962,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/128392457/albahaca-manantiales-80-g",
       "image": "https://media.tottus.com.pe/tottusPE/43255965_1/public",
+      "query": "lechuga"
+    },
+    {
+      "productId": "113707740",
+      "name": "Lechuga Seda",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "Bolsa 200 g",
+      "unit": "UN",
+      "price": 3.99,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707740/lechuga-seda",
+      "image": "https://media.tottus.com.pe/tottusPE/42642811_1/public",
       "query": "lechuga"
     },
     {
@@ -9995,8 +10100,8 @@
       "query": "lechuga"
     },
     {
-      "productId": "115808828",
-      "name": "Salvia Tottus",
+      "productId": "115808826",
+      "name": "Orégano Tottus",
       "brand": "TOTTUS VERDURAS",
       "presentation": "Unidad",
       "unit": "UN",
@@ -10005,8 +10110,8 @@
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808828/salvia-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/40953461_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808826/oregano-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/40953459_1/public",
       "query": "lechuga"
     },
     {
@@ -10025,18 +10130,18 @@
       "query": "lechuga"
     },
     {
-      "productId": "113707452",
-      "name": "Acelga Tottus",
+      "productId": "115808828",
+      "name": "Salvia Tottus",
       "brand": "TOTTUS VERDURAS",
-      "presentation": "Envase 300 g",
+      "presentation": "Unidad",
       "unit": "UN",
       "price": 4.9,
       "normalPrice": null,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707452/acelga-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/40354147_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808828/salvia-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/40953461_1/public",
       "query": "lechuga"
     },
     {
@@ -10055,21 +10160,6 @@
       "query": "lechuga"
     },
     {
-      "productId": "115808826",
-      "name": "Orégano Tottus",
-      "brand": "TOTTUS VERDURAS",
-      "presentation": "Unidad",
-      "unit": "UN",
-      "price": 4.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808826/oregano-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/40953459_1/public",
-      "query": "lechuga"
-    },
-    {
       "productId": "115808822",
       "name": "Mejorana Tottus",
       "brand": "TOTTUS VERDURAS",
@@ -10082,6 +10172,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808822/mejorana-tottus",
       "image": "https://media.tottus.com.pe/tottusPE/40953457_1/public",
+      "query": "lechuga"
+    },
+    {
+      "productId": "113707452",
+      "name": "Acelga Tottus",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "Envase 300 g",
+      "unit": "UN",
+      "price": 4.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707452/acelga-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/40354147_1/public",
       "query": "lechuga"
     },
     {
@@ -10112,21 +10217,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/128349148/lechuga-romana-manantiales-200-g",
       "image": "https://media.tottus.com.pe/tottusPE/43255171_1/public",
-      "query": "lechuga"
-    },
-    {
-      "productId": "128392435",
-      "name": "Espinaca Bebe Deshojada Manantiales 150 g",
-      "brand": "MANANTIALES",
-      "presentation": "150 g",
-      "unit": "UN",
-      "price": 4.99,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/128392435/espinaca-bebe-deshojada-manantiales-150-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43255968_1/public",
       "query": "lechuga"
     },
     {
@@ -10355,18 +10445,18 @@
       "query": "lechuga"
     },
     {
-      "productId": "113711780",
-      "name": "Sprouts Mix De Germinados",
+      "productId": "115813548",
+      "name": "Espinaca Tottus KG",
       "brand": "TOTTUS VERDURAS",
-      "presentation": "Empaque 100 g",
-      "unit": "UN",
-      "price": 16.6,
+      "presentation": "Empaque 300 g Aprox.",
+      "unit": "KG",
+      "price": 12.89,
       "normalPrice": null,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113711780/sprouts-mix-de-germinados",
-      "image": "https://media.tottus.com.pe/tottusPE/42642814_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115813548/espinaca-tottus-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/10164401_1/public",
       "query": "lechuga"
     },
     {
@@ -10382,21 +10472,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115832814/sprouts-germinado-de-alfalfa",
       "image": "https://media.tottus.com.pe/tottusPE/42522672_1/public",
-      "query": "lechuga"
-    },
-    {
-      "productId": "116123801",
-      "name": "Desinfectante de alimentos Dioxill Plus x 200 ml",
-      "brand": "TOTTUS VERDURAS",
-      "presentation": "Unidad",
-      "unit": "UN",
-      "price": 18.99,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116123801/desinfectante-de-alimentos-doxill-plus",
-      "image": "https://media.tottus.com.pe/tottusPE/40940136_1/public",
       "query": "lechuga"
     },
     {
@@ -10427,6 +10502,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/157748889/limpiatodo-poett-splash-de-sandia-botella-900-ml",
       "image": "https://media.tottus.com.pe/tottusPE/43729608_1/public",
+      "query": "lejia clorox"
+    },
+    {
+      "productId": "113711165",
+      "name": "Quitamanchas Líquido Clorox Ropa Color Botella 580 mL",
+      "brand": "CLOROX",
+      "presentation": "Botella 580 mL",
+      "unit": "UN",
+      "price": 4.3,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113711165/quitamanchas-clorox-ropa-colores-vivos-sin-lejia-botella-580-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/42006478_1/public",
       "query": "lejia clorox"
     },
     {
@@ -10742,21 +10832,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/143462689/limpiador-multisuperficies-bano-virutex-envase-650-ml",
       "image": "https://media.tottus.com.pe/tottusPE/43527439_1/public",
-      "query": "lejia clorox"
-    },
-    {
-      "productId": "136002706",
-      "name": "Lejía Clorox Tradicional Sixpack Botella 884 g",
-      "brand": "CLOROX",
-      "presentation": "Botella 884 g",
-      "unit": "UN",
-      "price": 12.9,
-      "normalPrice": 13.3,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/136002706/lejia-clorox-tradicional-sixpack-botella-884-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43396804_1/public",
       "query": "lejia clorox"
     },
     {
@@ -11180,6 +11255,21 @@
       "query": "mantequilla 200 g"
     },
     {
+      "productId": "116976422",
+      "name": "Manjarblanco Bonle Bolsa 200 g",
+      "brand": "BONLE",
+      "presentation": "Bolsa 200 g",
+      "unit": "UN",
+      "price": 4.6,
+      "normalPrice": 4.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116976422/manjarblanco-bonle-bolsa-200-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42946516_1/public",
+      "query": "mantequilla 200 g"
+    },
+    {
       "productId": "116234092",
       "name": "Margarina Laive Swiss en Barra Empaque 200 g",
       "brand": "LAIVE",
@@ -11570,6 +11660,21 @@
       "query": "mantequilla 200 g"
     },
     {
+      "productId": "142449224",
+      "name": "Queso Gouda La Matilde Tajado Empaque 200 g",
+      "brand": "LA MATILDE",
+      "presentation": "Empaque 200 g  ",
+      "unit": "UN",
+      "price": 13.5,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/142449224/Queso%20Gouda%20La%20Matilde%20Tajado%20Empaque%20200%20g",
+      "image": "https://media.tottus.com.pe/tottusPE/43499862_1/public",
+      "query": "mantequilla 200 g"
+    },
+    {
       "productId": "115878229",
       "name": "Mantequilla Del Establo Con Sal Empaque 200 g",
       "brand": "DEL ESTABLO",
@@ -11585,21 +11690,6 @@
       "query": "mantequilla 200 g"
     },
     {
-      "productId": "114518751",
-      "name": "Margarina Dorina Light Envase 450 g",
-      "brand": "DORINA",
-      "presentation": "Envase 450 g",
-      "unit": "UN",
-      "price": 14.7,
-      "normalPrice": 14.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/114518751/mantequilla-dorina-esparcible-light-450-g",
-      "image": "https://media.tottus.com.pe/tottusPE/20068726_1/public",
-      "query": "mantequilla 200 g"
-    },
-    {
       "productId": "113929203",
       "name": "Mantequilla con Sal Plusa Empaque 200 g",
       "brand": "PLUSA",
@@ -11612,21 +11702,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113929203/mantequilla-con-sal-plusa-empaque-200-g",
       "image": "https://media.tottus.com.pe/tottusPE/40447513_1/public",
-      "query": "mantequilla 200 g"
-    },
-    {
-      "productId": "137931121",
-      "name": "Mantequilla Sin Sal Plusa Empaque 200 g",
-      "brand": "PLUSA",
-      "presentation": "Empaque 200 g",
-      "unit": "UN",
-      "price": 15.1,
-      "normalPrice": 15.3,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/137931121/mantequilla-sin-sal-plusa-empaque-200-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43418898_1/public",
       "query": "mantequilla 200 g"
     },
     {
@@ -11840,6 +11915,21 @@
       "query": "mantequilla 200 g"
     },
     {
+      "productId": "143884111",
+      "name": "Agua Loa Sabor Manzana Botella 625 mL",
+      "brand": "LOA",
+      "presentation": "Botella 625 mL",
+      "unit": "UN",
+      "price": 1.39,
+      "normalPrice": 1.7,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/143884111/Agua%20Loa%20Sabor%20Manzana%20Botella%20625%20mL",
+      "image": "https://media.tottus.com.pe/tottusPE/43529485_1/public",
+      "query": "manzana"
+    },
+    {
       "productId": "113368881",
       "name": "Agua Socosani Manzana Botella 500 mL",
       "brand": "SOCOSANI",
@@ -11867,21 +11957,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113367137/bebida-rehidratante-gatorade-sabor-manzana-500-ml",
       "image": "https://media.tottus.com.pe/tottusPE/40467073_1/public",
-      "query": "manzana"
-    },
-    {
-      "productId": "113714346",
-      "name": "Compota de Manzana Tottus Bebé Envase 113 g",
-      "brand": "TOTTUS BEBE",
-      "presentation": "Envase 113 g",
-      "unit": "UN",
-      "price": 2.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113714346/compota-de-manzana-tottus-bebe-113-g",
-      "image": "https://media.tottus.com.pe/tottusPE/41619027_1/public",
       "query": "manzana"
     },
     {
@@ -11960,6 +12035,21 @@
       "query": "manzana"
     },
     {
+      "productId": "156518792",
+      "name": "Jugo Ama Time Manzana Caja 200 mL",
+      "brand": "AMA TIME",
+      "presentation": "Caja 200 mL",
+      "unit": "UN",
+      "price": 6.3,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/156518792/jugo-ama-time-manzana-caja-200-ml",
+      "image": "https://media.tottus.com.pe/tottusPE/43721794_1/public",
+      "query": "manzana"
+    },
+    {
       "productId": "139815387",
       "name": "Colado Gerber Manzana Empaque 100 g",
       "brand": "GERBER",
@@ -11972,6 +12062,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/139815387/GERBER%20POUCH%20MANZANA%20100G",
       "image": "https://media.tottus.com.pe/tottusPE/43471818_1/public",
+      "query": "manzana"
+    },
+    {
+      "productId": "148836710",
+      "name": "Melody de Manzana Asolo Dolce Empaque 100 g",
+      "brand": "ASOLO DOLCE",
+      "presentation": "Empaque 100 g",
+      "unit": "UN",
+      "price": 6.5,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/148836710/melody-de-manzana-asolo-dolce-empaque-100-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43592269_10/public",
       "query": "manzana"
     },
     {
@@ -12017,21 +12122,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/118678905/manzana-winter-tottus",
       "image": "https://media.tottus.com.pe/tottusPE/10161831_1/public",
-      "query": "manzana"
-    },
-    {
-      "productId": "115903122",
-      "name": "Mango Edward Tottus",
-      "brand": "TOTTUS FRUTAS",
-      "presentation": "1 Kg = 5 Un Aprox",
-      "unit": "KG",
-      "price": 6.99,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115903122/mango-edward-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/10162406_1/public",
       "query": "manzana"
     },
     {
@@ -12365,21 +12455,6 @@
       "query": "manzana"
     },
     {
-      "productId": "115939330",
-      "name": "Vinagre de Manzana Kemal Kukrer Botella 500 mL",
-      "brand": "KEMAL KUKRER",
-      "presentation": "Botella 500 mL",
-      "unit": "UN",
-      "price": 16.8,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115939330/vinagre-de-manzana-kemal-kukrer-botella-500-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/42573700_1/public",
-      "query": "manzana"
-    },
-    {
       "productId": "138656638",
       "name": "Manzana En Trozos Deshidratada 50 g",
       "brand": "TOTTUS FRUTAS",
@@ -12530,6 +12605,21 @@
       "query": "naranja"
     },
     {
+      "productId": "128828025",
+      "name": "Bolsa Precio Uno Reutilizable Oso Naranjas",
+      "brand": "PRECIO UNO",
+      "presentation": "Unidad",
+      "unit": "UN",
+      "price": 4.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/128828025/bolsa-precio-uno-reutilizable-oso-naranjas",
+      "image": "https://media.tottus.com.pe/tottusPE/43268200_1/public",
+      "query": "naranja"
+    },
+    {
       "productId": "115906857",
       "name": "Mandarina Sin Pepa Tottus",
       "brand": "TOTTUS FRUTAS",
@@ -12572,21 +12662,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/116926133/te-verde-naranja-tottus-caja-x-25-sobres",
       "image": "https://media.tottus.com.pe/tottusPE/42889362_1/public",
-      "query": "naranja"
-    },
-    {
-      "productId": "115838014",
-      "name": "Jugo De Zanahoria y Naranja Epic 380 mL",
-      "brand": "EPIC",
-      "presentation": "Botella 380 mL",
-      "unit": "UN",
-      "price": 6,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115838014/jugo-de-zanahoria-y-naranja-epic-380-ml",
-      "image": "https://media.tottus.com.pe/tottusPE/42625093_1/public",
       "query": "naranja"
     },
     {
@@ -12890,6 +12965,21 @@
       "query": "naranja"
     },
     {
+      "productId": "138135222",
+      "name": "Flor Artificial Naranja 48Cm",
+      "brand": "Casa Joven",
+      "presentation": "",
+      "unit": "UN",
+      "price": 13.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/138135222/flor-artificial-naranja-48cm",
+      "image": "https://media.tottus.com.pe/tottusPE/43421756_1/public",
+      "query": "naranja"
+    },
+    {
       "productId": "140685592",
       "name": "Néctar Naranja Zanahoria 1 L",
       "brand": "ECOFRESH",
@@ -12917,21 +13007,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808246/jugo-cold-pressed-naranja-mango-y-maracuya",
       "image": "https://media.tottus.com.pe/tottusPE/42837147_1/public",
-      "query": "naranja"
-    },
-    {
-      "productId": "115808228",
-      "name": "Jugo Cold Pressed Naranja Y Zanahoria",
-      "brand": "ECOFRESH",
-      "presentation": "Botella 1 L",
-      "unit": "UN",
-      "price": 14.7,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808228/jugo-cold-pressed-naranja-y-zanahoria",
-      "image": "https://media.tottus.com.pe/tottusPE/42837149_1/public",
       "query": "naranja"
     },
     {
@@ -13010,6 +13085,21 @@
       "query": "naranja"
     },
     {
+      "productId": "140685603",
+      "name": "Néctar Fresa Naranja 1.8 L",
+      "brand": "ECOFRESH",
+      "presentation": "1.8 L",
+      "unit": "UN",
+      "price": 21.99,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/140685603/nectar-fresa-naranja-1-8-l",
+      "image": "https://media.tottus.com.pe/tottusPE/43485387_1/public",
+      "query": "naranja"
+    },
+    {
       "productId": "116856826",
       "name": "Carrito de Mercado Naranja",
       "brand": "CASA JOVEN",
@@ -13022,6 +13112,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/116856826/carrito-de-mercado-naranja",
       "image": "https://media.tottus.com.pe/tottusPE/42798444_1/public",
+      "query": "naranja"
+    },
+    {
+      "productId": "156804122",
+      "name": "Jugo de Naranja Bluebird 1.42 L",
+      "brand": "BLUEBIRD",
+      "presentation": "Botella 1.42 L",
+      "unit": "UN",
+      "price": 29.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/156804122/jugo-de-naranja-bluebird-1-42-l",
+      "image": "https://media.tottus.com.pe/tottusPE/43723445_1/public",
       "query": "naranja"
     },
     {
@@ -13070,6 +13175,21 @@
       "query": "naranja"
     },
     {
+      "productId": "114018045",
+      "name": "Silla Vintage A50 Naranja",
+      "brand": "CASA JOVEN",
+      "presentation": "Muebles Sala",
+      "unit": "UN",
+      "price": 1039,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/114018045/silla-vintage-a50-naranja",
+      "image": "https://media.tottus.com.pe/tottusPE/41783173_1/public",
+      "query": "naranja"
+    },
+    {
       "productId": "113705925",
       "name": "Granadilla x Un",
       "brand": "TOTTUS FRUTAS",
@@ -13097,6 +13217,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706546/platano-de-la-isla-tottus-x-un",
       "image": "https://media.tottus.com.pe/tottusPE/10162549_1/public",
+      "query": "palta fuerte"
+    },
+    {
+      "productId": "113707196",
+      "name": "Plátano Palillo Tottus",
+      "brand": "TOTTUS FRUTAS",
+      "presentation": "Unidad",
+      "unit": "UN",
+      "price": 2.29,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707196/platano-palillo-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/10162557_1/public",
       "query": "palta fuerte"
     },
     {
@@ -13142,21 +13277,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115847468/platano-de-seda-extra-tottus-x-kg",
       "image": "https://media.tottus.com.pe/tottusPE/40177649_1/public",
-      "query": "palta fuerte"
-    },
-    {
-      "productId": "152774810",
-      "name": "Semillas de Calabaza Tottus Empaque 80 g",
-      "brand": "TOTTUS",
-      "presentation": "Empaque 80 g",
-      "unit": "UN",
-      "price": 4.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/152774810/semillas-de-calabaza-tottus-empaque-80-g",
-      "image": "https://media.tottus.com.pe/Tottus/defaultImage/public",
       "query": "palta fuerte"
     },
     {
@@ -13790,21 +13910,6 @@
       "query": "palta fuerte"
     },
     {
-      "productId": "113714670",
-      "name": "Ají Panca Molido Tottus Empaque 20 g",
-      "brand": "TOTTUS",
-      "presentation": "Empaque 20 g",
-      "unit": "UN",
-      "price": 2.5,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113714670/aji-panca-molido-tottus-20-g",
-      "image": "https://media.tottus.com.pe/tottusPE/40559411_1/public",
-      "query": "papa canchan"
-    },
-    {
       "productId": "115805580",
       "name": "Papa Blanca Yungay Natural x Kg",
       "brand": "TOTTUS VERDURAS",
@@ -13865,18 +13970,18 @@
       "query": "papa canchan"
     },
     {
-      "productId": "113930722",
-      "name": "Kiwicha Avena Tottus Bolsa 380 g",
-      "brand": "TOTTUS",
-      "presentation": "Bolsa 380 g",
-      "unit": "UN",
-      "price": 4,
+      "productId": "115808553",
+      "name": "Papa Amarilla Cocktail Tottus",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "1 Kg Aprox",
+      "unit": "KG",
+      "price": 4.49,
       "normalPrice": null,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113930722/kiwicha-avena-tottus-380-g",
-      "image": "https://media.tottus.com.pe/tottusPE/40530090_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808553/papa-amarilla-cocktail-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/41588568_1/public",
       "query": "papa canchan"
     },
     {
@@ -13940,6 +14045,21 @@
       "query": "papa canchan"
     },
     {
+      "productId": "115879137",
+      "name": "Papa Nativa Tottus x Kg",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "1 Kg = 5 Un Aprox",
+      "unit": "KG",
+      "price": 5.99,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115879137/papa-nativa-tottus-x-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/20014196_1/public",
+      "query": "papa canchan"
+    },
+    {
       "productId": "120506896",
       "name": "Cancha Chulpi Salada Tottus Envase 150 g",
       "brand": "TOTTUS",
@@ -13967,6 +14087,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/129907582/pan-chancay-x-12-un",
       "image": "https://media.tottus.com.pe/tottusPE/43307904_1/public",
+      "query": "papa canchan"
+    },
+    {
+      "productId": "113709307",
+      "name": "Cancha Chulpi Tottus Bolsa 180 g",
+      "brand": "TOTTUS",
+      "presentation": "Bolsa 180 g",
+      "unit": "UN",
+      "price": 6.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113709307/cancha-chullpi-tottus-180-g",
+      "image": "https://media.tottus.com.pe/tottusPE/40443368_1/public",
       "query": "papa canchan"
     },
     {
@@ -14000,6 +14135,36 @@
       "query": "papa canchan"
     },
     {
+      "productId": "113709379",
+      "name": "Chips Papas Tottus Sabor Original Lata134 g",
+      "brand": "TOTTUS",
+      "presentation": "Lata 134 g  ",
+      "unit": "UN",
+      "price": 7.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113709379/chips-de-papas-sabor-originaltottus-134-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42191336_1/public",
+      "query": "papa canchan"
+    },
+    {
+      "productId": "115479989",
+      "name": "Chips Papas Tottus Sabor Queso Cheddar Lata 134 g",
+      "brand": "TOTTUS",
+      "presentation": "Lata 134 g  ",
+      "unit": "UN",
+      "price": 7.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115479989/chips-de-papas-sabor-queso-cheddar-tottus-134-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42191337_1/public",
+      "query": "papa canchan"
+    },
+    {
       "productId": "156667622",
       "name": "Quinua Tricolor Tottus Bolsa 500 g",
       "brand": "TOTTUS",
@@ -14027,21 +14192,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115844961/quinua-tottus-menestra-500-g",
       "image": "https://media.tottus.com.pe/tottusPE/40449202_1/public",
-      "query": "papa canchan"
-    },
-    {
-      "productId": "113707130",
-      "name": "Ají Panca Molido Tottus 250 Gr",
-      "brand": "TOTTUS",
-      "presentation": "Paquete 250 g",
-      "unit": "UN",
-      "price": 8.7,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707130/aji-panca-molido-tottus-250gr",
-      "image": "https://media.tottus.com.pe/tottusPE/42504177_3/public",
       "query": "papa canchan"
     },
     {
@@ -14120,18 +14270,18 @@
       "query": "papa canchan"
     },
     {
-      "productId": "113706758",
-      "name": "Papas Pre Fritas Rectas Congeladas Tottus Bolsa 1 Kg",
+      "productId": "115838649",
+      "name": "Carapulcra Con Sopa Seca + Inca Kola 300 mL",
       "brand": "TOTTUS",
-      "presentation": "Bolsa 1 Kg",
+      "presentation": "Combo",
       "unit": "UN",
       "price": 11.9,
       "normalPrice": null,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706758/papas-pre-fritas-rectas-tottus",
-      "image": "https://media.tottus.com.pe/tottusPE/42238677_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115838649/carapulcra-sopa-seca-inca-kola",
+      "image": "https://media.tottus.com.pe/tottusPE/42686882_1/public",
       "query": "papa canchan"
     },
     {
@@ -14255,21 +14405,6 @@
       "query": "papa canchan"
     },
     {
-      "productId": "147696496",
-      "name": "Pollo Rostizado + 2 Porciones De Papas + 1 Ají + Coca Cola Sin Azúcar 1.5 L",
-      "brand": "TOTTUS",
-      "presentation": "Combo 5 Und",
-      "unit": "UN",
-      "price": 35.9,
-      "normalPrice": 45.4,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/147696496/pollo-rostizado-2-porciones-de-papas-1-aji-coca-cola-sin-azucar-1-5-l",
-      "image": "https://media.tottus.com.pe/tottusPE/43572768_2/public",
-      "query": "papa canchan"
-    },
-    {
       "productId": "115834618",
       "name": "Pañales para Adulto Tottus Talla M Empaque 22 Und",
       "brand": "TOTTUS",
@@ -14375,48 +14510,33 @@
       "query": "papel higienico 4 rollos"
     },
     {
-      "productId": "126311232",
-      "name": "Papel Higiénico Suave Resiste Max Empaque 4 Und",
-      "brand": "SUAVE",
+      "productId": "149684383",
+      "name": "Papel Higienico Soft Premium 40 metros Empaque 4 Und",
+      "brand": "SOFT",
       "presentation": "Empaque 4 Und",
       "unit": "UN",
-      "price": 7,
-      "normalPrice": 7.5,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/126311232/papel-higienico-suave-resiste-max-empaque-4-und",
-      "image": "https://media.tottus.com.pe/tottusPE/43207266_1/public",
-      "query": "papel higienico 4 rollos"
-    },
-    {
-      "productId": "123559931",
-      "name": "Papel Toalla Doblado Elite Doble Hoja Empaque 120 Und",
-      "brand": "ELITE",
-      "presentation": "Empaque 120 Und",
-      "unit": "UN",
-      "price": 7.6,
+      "price": 6.7,
       "normalPrice": null,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/123559931/papel-toalla-doblado-elite-doble-hoja-empaque-120-und",
-      "image": "https://media.tottus.com.pe/tottusPE/41032380_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/149684383/papel-higienico-soft-premium-40-metros-empaque-4-und",
+      "image": "https://media.tottus.com.pe/tottusPE/43600253_1/public",
       "query": "papel higienico 4 rollos"
     },
     {
-      "productId": "131844540",
-      "name": "Papel Toalla Elite Triple Absorción Empaque 2 Und",
-      "brand": "ELITE",
-      "presentation": "Empaque 2 Und",
+      "productId": "129729777",
+      "name": "Papel Higiénico Paracas Black Empaque 4 Und",
+      "brand": "PARACAS",
+      "presentation": "Empaque 4 Und",
       "unit": "UN",
       "price": 7.9,
       "normalPrice": null,
       "cmrPrice": null,
       "seller": "Tottus",
       "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/131844540/papel-toalla-elite-triple-absorcion-empaque-2-und",
-      "image": "https://media.tottus.com.pe/tottusPE/43337030_1/public",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129729777/papel-higienico-paracas-black-empaque-4-und",
+      "image": "https://media.tottus.com.pe/tottusPE/43288916_1/public",
       "query": "papel higienico 4 rollos"
     },
     {
@@ -14555,6 +14675,21 @@
       "query": "papel higienico 4 rollos"
     },
     {
+      "productId": "137278204",
+      "name": "Papel Higiénico Tottus Esencial Empaque 24 Und",
+      "brand": "TOTTUS",
+      "presentation": "Empaque 24 Und",
+      "unit": "UN",
+      "price": 14.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/137278204/papel-higienico-tottus-esencial-pack-24-und",
+      "image": "https://media.tottus.com.pe/tottusPE/43409835_1/public",
+      "query": "papel higienico 4 rollos"
+    },
+    {
       "productId": "131844559",
       "name": "Papel Toalla Elite Triple Absorción Empaque 4 Und",
       "brand": "ELITE",
@@ -14612,6 +14747,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/155008503/papel-higienico-elite-premium-soft-pack-12-und",
       "image": "https://media.tottus.com.pe/tottusPE/43705461_1/public",
+      "query": "papel higienico 4 rollos"
+    },
+    {
+      "productId": "155340070",
+      "name": "Papel Higiénico Paracas Doble Hoja Empaque 12 Und",
+      "brand": "PARACAS",
+      "presentation": "Empaque 12 Und",
+      "unit": "UN",
+      "price": 18.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/155340070/papel-higienico-paracas-doble-hoja-empaque-12-und",
+      "image": "https://media.tottus.com.pe/tottusPE/43707970_1/public",
       "query": "papel higienico 4 rollos"
     },
     {
@@ -14807,21 +14957,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/139337634/papel-higienico-doble-hoja-elite-ultra-suave-empaque-8-und",
       "image": "https://media.tottus.com.pe/tottusPE/43451505_1/public",
-      "query": "papel higienico 4 rollos"
-    },
-    {
-      "productId": "155008481",
-      "name": "Papel Higiénico Elite Premium Soft Pack 18 Und",
-      "brand": "ELITE",
-      "presentation": "Pack 18 Und",
-      "unit": "UN",
-      "price": 27.5,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/155008481/papel-higienico-elite-premium-soft-pack-18-und",
-      "image": "https://media.tottus.com.pe/tottusPE/43705460_1/public",
       "query": "papel higienico 4 rollos"
     },
     {
@@ -15095,21 +15230,6 @@
       "query": "platano de seda"
     },
     {
-      "productId": "113706670",
-      "name": "Chifles Norteños Milys con Canchita Bolsa 160 g",
-      "brand": "GELCE",
-      "presentation": "Bolsa 160 g",
-      "unit": "UN",
-      "price": 4.9,
-      "normalPrice": 7.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706670/chifles-nortenos-milys-con-canchita-bolsa-160-g",
-      "image": "https://media.tottus.com.pe/tottusPE/40371315_1/public",
-      "query": "platano de seda"
-    },
-    {
       "productId": "113713938",
       "name": "Tostones Inka Chips Sal de Mar Bolsa 100 g",
       "brand": "INKA CHIPS",
@@ -15122,21 +15242,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113713938/tostones-inka-chips-sal-de-mar-bolsa-100-g",
       "image": "https://media.tottus.com.pe/tottusPE/42202971_01/public",
-      "query": "platano de seda"
-    },
-    {
-      "productId": "114022666",
-      "name": "Plato Tendido Semicuadrado Blanco 10.5 cm",
-      "brand": "PRECIO UNO",
-      "presentation": "Platos",
-      "unit": "UN",
-      "price": 5.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/114022666/plato-tendido-semicuadrado-blanco-10.5-cm",
-      "image": "https://media.tottus.com.pe/tottusPE/41414397_1/public",
       "query": "platano de seda"
     },
     {
@@ -15242,6 +15347,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/133871843/plato-6pulg-biodegradables-x-25-und",
       "image": "https://media.tottus.com.pe/tottusPE/43380596_1/public",
+      "query": "platano de seda"
+    },
+    {
+      "productId": "143360990",
+      "name": "Chifles Crickets Salado Bolsa 250 g",
+      "brand": "CRICKETS",
+      "presentation": "Bolsa 250 g",
+      "unit": "UN",
+      "price": 9.8,
+      "normalPrice": 11.2,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/143360990/chifles-crickets-salado-bolsa-250-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43526455_1/public",
       "query": "platano de seda"
     },
     {
@@ -15365,6 +15485,21 @@
       "query": "platano de seda"
     },
     {
+      "productId": "123930525",
+      "name": "Chocolate Quma Plátano 80% Cacao Caja 70 g",
+      "brand": "QUMA",
+      "presentation": "Caja 70 g",
+      "unit": "UN",
+      "price": 19.7,
+      "normalPrice": 19.9,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/123930525/chocolate-quma-platano-80-cacao-caja-70-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43150941_1/public",
+      "query": "platano de seda"
+    },
+    {
       "productId": "149455015",
       "name": "Cereal 7 Semillas Chocolate Plátano Naturandes Bolsa 200 g",
       "brand": "NATURANDES",
@@ -15395,21 +15530,6 @@
       "query": "platano de seda"
     },
     {
-      "productId": "152848572",
-      "name": "Sandalias Pillow Banda Mujer",
-      "brand": "REDWOOD",
-      "presentation": "",
-      "unit": "",
-      "price": 19.9,
-      "normalPrice": 24.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/152848572/sandalias-pillow-banda-mujer",
-      "image": "https://media.tottus.com.pe/tottusPE/43645919_1/public",
-      "query": "platano de seda"
-    },
-    {
       "productId": "113709858",
       "name": "Premezcla para Keke de Plátano Katzel Sin Gluten Caja 466 g",
       "brand": "KATZEL",
@@ -15422,6 +15542,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113709858/premezcla-para-keke-de-platano-katzel-sin-gluten-caja-466-g",
       "image": "https://media.tottus.com.pe/tottusPE/41436294_1/public",
+      "query": "platano de seda"
+    },
+    {
+      "productId": "152904379",
+      "name": "Sandalias Flat Paja Mujer",
+      "brand": "REDWOOD",
+      "presentation": "",
+      "unit": "",
+      "price": 24.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/152904379/sandalias-flat-paja-mujer",
+      "image": "https://media.tottus.com.pe/tottusPE/43649849_1/public",
       "query": "platano de seda"
     },
     {
@@ -15530,21 +15665,6 @@
       "query": "platano de seda"
     },
     {
-      "productId": "153548626",
-      "name": "Pantalón Lino Mujer",
-      "brand": "REDWOOD",
-      "presentation": "",
-      "unit": "",
-      "price": 44.9,
-      "normalPrice": 49.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/153548626/pantalon-lino-mujer",
-      "image": "https://media.tottus.com.pe/Tottus/defaultImage/public",
-      "query": "platano de seda"
-    },
-    {
       "productId": "153592933",
       "name": "Salida De Playa Tejido Mujer",
       "brand": "REDWOOD",
@@ -15556,7 +15676,7 @@
       "seller": "Tottus",
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/153592933/salida-de-playa-tejido-mujer",
-      "image": "https://media.tottus.com.pe/tottusPE/43677713_1/public",
+      "image": "https://media.tottus.com.pe/tottusPE/43677715_1/public",
       "query": "platano de seda"
     },
     {
@@ -15602,21 +15722,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115806789/pack-ahorrador-patitas-de-pollo",
       "image": "https://media.tottus.com.pe/tottusPE/40344724_22/public",
-      "query": "pollo entero"
-    },
-    {
-      "productId": "115808242",
-      "name": "Pack Ahorrador Hígado De Pollo",
-      "brand": "TOTTUS",
-      "presentation": "1.05 Kg Aprox",
-      "unit": "KG",
-      "price": 8.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808242/pack-ahorrador-higado-de-pollo",
-      "image": "https://media.tottus.com.pe/tottusPE/40344721_22/public",
       "query": "pollo entero"
     },
     {
@@ -16175,6 +16280,21 @@
       "query": "pollo entero"
     },
     {
+      "productId": "116247856",
+      "name": "Pollo Rostizado + Porción de Papas + Coca Cola Sin Azúcar 1.5 L",
+      "brand": "TOTTUS",
+      "presentation": "Combo 3 Und",
+      "unit": "UN",
+      "price": 28.9,
+      "normalPrice": 37.7,
+      "cmrPrice": 26.9,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116247856/pollo-rostizado-porcion-de-papas-coca-cola-sin-azucar-1-5-l",
+      "image": "https://media.tottus.com.pe/tottusPE/42682284_2/public",
+      "query": "pollo entero"
+    },
+    {
       "productId": "147696481",
       "name": "Pollo Rostizado + Porción De Papas + Arroz Oriental 400 g + 1 Ají",
       "brand": "TOTTUS",
@@ -16520,6 +16640,21 @@
       "query": "queso fresco"
     },
     {
+      "productId": "113708045",
+      "name": "Queso Mozzarella Tottus en Bola Empaque 240 g",
+      "brand": "TOTTUS",
+      "presentation": "Bolsa",
+      "unit": "UN",
+      "price": 12.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113708045/queso-mozzarella-tottus-en-bola-empaque-240-g",
+      "image": "https://media.tottus.com.pe/tottusPE/41702600_1/public",
+      "query": "queso fresco"
+    },
+    {
       "productId": "129087893",
       "name": "Queso Cabaña Bajo en Grasa Piamonte Empaque 250 g",
       "brand": "PIAMONTE",
@@ -16547,21 +16682,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/151052024/mozzarella-rallada-delice-x-200-gr",
       "image": "https://media.tottus.com.pe/tottusPE/43625633_1/public",
-      "query": "queso fresco"
-    },
-    {
-      "productId": "118934899",
-      "name": "Tuna Mix x Kg",
-      "brand": "TOTTUS FRUTAS",
-      "presentation": "500 g = 4 Un Aprox",
-      "unit": "KG",
-      "price": 13.99,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/118934899/tuna-mix-x-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/42734871_1/public",
       "query": "queso fresco"
     },
     {
@@ -16607,6 +16727,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113935783/queso-novoandino-delice-sauco-empaque-150-g",
       "image": "https://media.tottus.com.pe/tottusPE/20022679_1/public",
+      "query": "queso fresco"
+    },
+    {
+      "productId": "122329289",
+      "name": "Queso Andino Del Establo Empaque 250 g",
+      "brand": "DEL ESTABLO",
+      "presentation": "Empaque 250 g",
+      "unit": "UN",
+      "price": 16.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/122329289/queso-andino-del-establo-empaque-250-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43120243_01/public",
       "query": "queso fresco"
     },
     {
@@ -16700,21 +16835,6 @@
       "query": "queso fresco"
     },
     {
-      "productId": "116971589",
-      "name": "Queso Fresco Bonlé x Kg",
-      "brand": "BONLE",
-      "presentation": "Empaque 400 g Aprox.",
-      "unit": "KG",
-      "price": 35.2,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116971589/queso-fresco-bonle-x-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/40650931_1/public",
-      "query": "queso fresco"
-    },
-    {
       "productId": "115845013",
       "name": "Queso Fresco Laive Sbelt x Kg",
       "brand": "LAIVE",
@@ -16742,21 +16862,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115845011/queso-fresco-laive-x-kg",
       "image": "https://media.tottus.com.pe/tottusPE/42410279_1/public",
-      "query": "queso fresco"
-    },
-    {
-      "productId": "117694904",
-      "name": "Queso Fresco Sin Lactosa Gloria Molde x Kg",
-      "brand": "GLORIA",
-      "presentation": "Empaque 400 g Aprox.",
-      "unit": "KG",
-      "price": 37.5,
-      "normalPrice": 37.9,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/117694904/queso-fresco-sin-lactosa-gloria-molde-x-kg",
-      "image": "https://media.tottus.com.pe/tottusPE/41011108_1/public",
       "query": "queso fresco"
     },
     {
@@ -16925,6 +17030,21 @@
       "query": "queso fresco"
     },
     {
+      "productId": "149163262",
+      "name": "Queso Parmesano Bellido x Kg",
+      "brand": "BELLIDO",
+      "presentation": "Empaque 400 g Aprox.",
+      "unit": "KG",
+      "price": 79,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/149163262/queso-parmesano-bellido-x-kg",
+      "image": "https://media.tottus.com.pe/tottusPE/43596707_1/public",
+      "query": "queso fresco"
+    },
+    {
       "productId": "115808256",
       "name": "Queso Fresco de Cabra Duman x Kg",
       "brand": "DUMAN",
@@ -17027,6 +17147,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/142707077/tornillo-bolsa-don-vittorio-bolsa-250-g",
       "image": "https://media.tottus.com.pe/tottusPE/43503727_1/public",
+      "query": "spaghetti don vittorio"
+    },
+    {
+      "productId": "142707040",
+      "name": "Corbata Grande Don Vittorio Bolsa 250 g",
+      "brand": "DON VITTORIO",
+      "presentation": "Bolsa 250 g",
+      "unit": "UN",
+      "price": 1.8,
+      "normalPrice": 2,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/142707040/corbata-grande-don-vittorio-bolsa-250-g",
+      "image": "https://media.tottus.com.pe/tottusPE/43503729_1/public",
       "query": "spaghetti don vittorio"
     },
     {
@@ -17207,6 +17342,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115267761/fideos-spaghetti-molitalia-empaque-450-g",
       "image": "https://media.tottus.com.pe/tottusPE/42907443_1/public",
+      "query": "spaghetti don vittorio"
+    },
+    {
+      "productId": "119849775",
+      "name": "Fideo Linguine Molitalia Bolsa 450 g",
+      "brand": "MOLITALIA",
+      "presentation": "Bolsa 450 g  ",
+      "unit": "UN",
+      "price": 3.39,
+      "normalPrice": 4,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/119849775/fideo-molitalia-linguine-bolsa-450g",
+      "image": "https://media.tottus.com.pe/tottusPE/43075022_1/public",
       "query": "spaghetti don vittorio"
     },
     {
@@ -17465,21 +17615,6 @@
       "query": "spaghetti don vittorio"
     },
     {
-      "productId": "119706348",
-      "name": "Fideo Spaguetti Barilla Caja 500 g",
-      "brand": "BARILLA",
-      "presentation": "Caja 500 g",
-      "unit": "UN",
-      "price": 6.9,
-      "normalPrice": 14,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/119706348/fideo-spaguetti-barilla-500-g",
-      "image": "https://media.tottus.com.pe/tottusPE/10173842_1/public",
-      "query": "spaghetti don vittorio"
-    },
-    {
       "productId": "119644180",
       "name": "Fideo Spaguettini n3 Barilla Empaque 500 g",
       "brand": "BARILLA",
@@ -17507,21 +17642,6 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/119706309/fideo-spaguettoni-barilla-500-g",
       "image": "https://media.tottus.com.pe/tottusPE/10173889_1/public",
-      "query": "spaghetti don vittorio"
-    },
-    {
-      "productId": "113709593",
-      "name": "Fideo Tagliatelle de Huevo Montanara Bolsa 500 g",
-      "brand": "MONTANARA",
-      "presentation": "Bolsa 500 g",
-      "unit": "UN",
-      "price": 7.8,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113709593/fideo-tagliatelle-de-huevo-montanara-bolsa-500-g",
-      "image": "https://media.tottus.com.pe/tottusPE/10203845_2/public",
       "query": "spaghetti don vittorio"
     },
     {
@@ -17870,6 +17990,21 @@
       "query": "tomate italiano"
     },
     {
+      "productId": "115894677",
+      "name": "Tomate Italiano Tottus",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "500 g = 3 Un Aprox",
+      "unit": "KG",
+      "price": 7.79,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115894677/tomate-italiano-tottus",
+      "image": "https://media.tottus.com.pe/tottusPE/10162958_1/public",
+      "query": "tomate italiano"
+    },
+    {
       "productId": "128148633",
       "name": "Choclo Americano Congelado en Granos Tottus Bolsa 400 g",
       "brand": "TOTTUS",
@@ -17897,6 +18032,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113708076/salsita-picante-tottus-250g",
       "image": "https://media.tottus.com.pe/tottusPE/42684230_1/public",
+      "query": "tomate italiano"
+    },
+    {
+      "productId": "115915998",
+      "name": "Salame Tottus Nápoli Empaque 50 g",
+      "brand": "TOTTUS",
+      "presentation": "Empaque 50 g",
+      "unit": "UN",
+      "price": 8.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115915998/salame-napoli-tottus-50-g",
+      "image": "https://media.tottus.com.pe/tottusPE/42907366_1/public",
       "query": "tomate italiano"
     },
     {
@@ -18260,21 +18410,6 @@
       "query": "yogurt gloria 1 l"
     },
     {
-      "productId": "158299232",
-      "name": "Yogurt Gloria Match Tentación Chocolate Envase 132 g",
-      "brand": "GLORIA",
-      "presentation": "Envase 132 g",
-      "unit": "UN",
-      "price": 5.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/158299232/yogurt-gloria-match-tentacion-chocolate-envase-132-g",
-      "image": "https://media.tottus.com.pe/tottusPE/43741021_1/public",
-      "query": "yogurt gloria 1 l"
-    },
-    {
       "productId": "149722828",
       "name": "Yogurt Gloria Slim Frutos Rojos Botella 946 g",
       "brand": "GLORIA",
@@ -18392,6 +18527,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/146239179/yogurt-gloria-vainilla-botella-946-g",
       "image": "https://media.tottus.com.pe/tottusPE/43556923_1/public",
+      "query": "yogurt gloria 1 l"
+    },
+    {
+      "productId": "145813793",
+      "name": "Yogurt Gloria Guanábana Botella 946 g",
+      "brand": "GLORIA",
+      "presentation": "Botella 946 g",
+      "unit": "UN",
+      "price": 6.1,
+      "normalPrice": 6.3,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/145813793/Yogurt%20Gloria%20Guan%C3%A1bana%20Botella%20946%20g",
+      "image": "https://media.tottus.com.pe/tottusPE/43555329_1/public",
       "query": "yogurt gloria 1 l"
     },
     {
@@ -19100,21 +19250,6 @@
       "query": "zanahoria"
     },
     {
-      "productId": "118772612",
-      "name": "Rabanito Baby Tottus",
-      "brand": "TOTTUS VERDURAS",
-      "presentation": "200 g",
-      "unit": "UN",
-      "price": 7.9,
-      "normalPrice": null,
-      "cmrPrice": null,
-      "seller": "Tottus",
-      "ownBrand": true,
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/118772612/rabanito-baby-tottus-",
-      "image": "https://media.tottus.com.pe/tottusPE/42468839_1/public",
-      "query": "zanahoria"
-    },
-    {
       "productId": "116967808",
       "name": "Galletas de Maíz Sanissimo Salmas Camote Zanahoria Caja 126 g",
       "brand": "SANISSIMO",
@@ -19127,6 +19262,21 @@
       "ownBrand": true,
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/116967808/galletas-de-maiz-sanissimo-salmas-camote-zanahoria-caja-126-g",
       "image": "https://media.tottus.com.pe/tottusPE/42968061_1/public",
+      "query": "zanahoria"
+    },
+    {
+      "productId": "118772612",
+      "name": "Rabanito Baby Tottus",
+      "brand": "TOTTUS VERDURAS",
+      "presentation": "200 g",
+      "unit": "UN",
+      "price": 7.9,
+      "normalPrice": null,
+      "cmrPrice": null,
+      "seller": "Tottus",
+      "ownBrand": true,
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/118772612/rabanito-baby-tottus-",
+      "image": "https://media.tottus.com.pe/tottusPE/42468839_1/public",
       "query": "zanahoria"
     },
     {
