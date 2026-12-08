@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-06T19:18:28.629Z",
+  "updatedAt": "2026-12-08T00:33:03.312Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -15,15 +15,15 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/arroz-coste-o-a-ejo-extra-750g-1000183/p"
     },
     "2": {
-      "price": 8.9,
-      "normalPrice": null,
+      "price": 6.9,
+      "normalPrice": 8.9,
       "name": "Pollo Entero con Menudencia Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/pollo-entero-con-menudencia-metro-x-kg-26334-2/p"
     },
     "3": {
-      "price": 15.9,
-      "normalPrice": 17.7,
+      "price": 17.7,
+      "normalPrice": null,
       "name": "Huevos Pardos Metro 30un",
       "presentation": "30un",
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
@@ -36,7 +36,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/papa-canchan-procesada-x-kg-2/p"
     },
     "5": {
-      "price": 5.99,
+      "price": 5.49,
       "normalPrice": 6.69,
       "name": "Tomate Italiano Metro x kg",
       "presentation": "x kg",
@@ -57,22 +57,22 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 3.89,
-      "normalPrice": null,
-      "name": "Plátano de Seda Metro x kg",
+      "price": 3.69,
+      "normalPrice": 3.99,
+      "name": "Platano de Seda x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/platano-de-seda-metro-x-kg-2-2/p"
+      "url": "https://www.metro.pe/platano-de-seda-x-kg-2/p"
     },
     "9": {
-      "price": 4.99,
+      "price": 5.89,
       "normalPrice": null,
       "name": "Cebolla Roja Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/cebolla-roja-metro-x-kg-3/p"
     },
     "10": {
-      "price": 8.9,
-      "normalPrice": 10.1,
+      "price": 10.1,
+      "normalPrice": null,
       "name": "Aceite Vegetal Primor Clásico Botella 900ml",
       "presentation": "900ml",
       "url": "https://www.metro.pe/aceite-vegetal-primor-cl-sico-botella-900ml-3201-2/p"
@@ -106,11 +106,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/carne-molida-economica-congelada-los-hierros-x-500-g/p"
     },
     "15": {
-      "price": 43.9,
-      "normalPrice": null,
-      "name": "Bisteck de Tapa Nacional x kg",
+      "price": 38.9,
+      "normalPrice": 43.9,
+      "name": "Bisteck Bola de Lomo Nacional x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/bisteck-de-tapa-nacional-en-bandeja-x-kg-390616-2/p"
+      "url": "https://www.metro.pe/bisteck-bola-de-lomo-nacional-en-bandeja-x-kg-390617-2/p"
     },
     "16": {
       "price": 19.9,
@@ -127,15 +127,15 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
     },
     "18": {
-      "price": 3.19,
-      "normalPrice": null,
-      "name": "Lechuga Crespa Cuisine & Co",
+      "price": 3.49,
+      "normalPrice": 4.99,
+      "name": "Lechuga Americana Metro x unid",
       "presentation": "",
-      "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
+      "url": "https://www.metro.pe/lechuga-americana-metro-x-unid-3/p"
     },
     "19": {
-      "price": 5.99,
-      "normalPrice": null,
+      "price": 3.99,
+      "normalPrice": 5.99,
       "name": "Manzana Israel Añawi Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p"
@@ -148,22 +148,22 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
     },
     "21": {
-      "price": 11.9,
+      "price": 13.89,
       "normalPrice": null,
       "name": "Palta Fuerte Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/palta-fuerte-metro-x-kg-71554-2/p"
     },
     "22": {
-      "price": 5.2,
-      "normalPrice": 6.8,
+      "price": 6.8,
+      "normalPrice": null,
       "name": "Yogurt Parcialmente Descremado Piña Gloria Botella 1 kg",
       "presentation": "1 kg",
       "url": "https://www.metro.pe/yogurt-parcialmente-descremado-pina-gloria-botella-1-kg-2-2/p"
     },
     "23": {
-      "price": 28.9,
-      "normalPrice": 35.9,
+      "price": 35.9,
+      "normalPrice": null,
       "name": "Queso Fresco Cuisine & Co x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/queso-fresco-cuisine-co-x-kg-3/p"
