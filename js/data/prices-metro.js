@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-08T00:33:03.312Z",
+  "updatedAt": "2026-12-08T22:25:34.291Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -43,11 +43,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/tomate-italiano-metro-x-kg-2-2/p"
     },
     "6": {
-      "price": 9.9,
-      "normalPrice": null,
-      "name": "Avena Precocida 3 Ositos 900g",
+      "price": 11.9,
+      "normalPrice": 14.5,
+      "name": "Avena Tradicional Quaker 900g",
       "presentation": "900g",
-      "url": "https://www.metro.pe/avena-premium-clasica-bolsa-1-kg-518456-2/p"
+      "url": "https://www.metro.pe/avena-tradicional-quaker-900g-509768/p"
     },
     "7": {
       "price": 4.2,
@@ -57,14 +57,14 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 3.69,
+      "price": 3.29,
       "normalPrice": 3.99,
       "name": "Platano de Seda x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/platano-de-seda-x-kg-2/p"
     },
     "9": {
-      "price": 5.89,
+      "price": 4.89,
       "normalPrice": null,
       "name": "Cebolla Roja Metro x kg",
       "presentation": "x kg",
@@ -85,8 +85,8 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/spaghetti-don-vittorio-500g-962239/p"
     },
     "12": {
-      "price": 8.2,
-      "normalPrice": 8.9,
+      "price": 8.9,
+      "normalPrice": null,
       "name": "Sólido de Atún en Aceite de Girasol Florida 170g",
       "presentation": "170g",
       "url": "https://www.metro.pe/s-lido-de-at-n-en-aceite-de-girasol-florida-170g-1069317/p"
@@ -127,11 +127,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
     },
     "18": {
-      "price": 3.49,
-      "normalPrice": 4.99,
-      "name": "Lechuga Americana Metro x unid",
+      "price": 3.3,
+      "normalPrice": null,
+      "name": "Lechuga Crespa Cuisine & Co",
       "presentation": "",
-      "url": "https://www.metro.pe/lechuga-americana-metro-x-unid-3/p"
+      "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
     },
     "19": {
       "price": 3.99,
@@ -148,14 +148,14 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
     },
     "21": {
-      "price": 13.89,
+      "price": 11.9,
       "normalPrice": null,
       "name": "Palta Fuerte Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/palta-fuerte-metro-x-kg-71554-2/p"
     },
     "22": {
-      "price": 6.8,
+      "price": 5.3,
       "normalPrice": null,
       "name": "Yogurt Parcialmente Descremado Piña Gloria Botella 1 kg",
       "presentation": "1 kg",

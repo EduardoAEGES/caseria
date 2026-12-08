@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-08T00:32:01.378Z",
+  "updatedAt": "2026-12-08T22:24:42.121Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -28,7 +28,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/130751327/huevos-pardos-la-calera-bandeja-30-und"
     },
     "4": {
-      "price": 5.89,
+      "price": 7.29,
       "normalPrice": null,
       "name": "Papa Canchan Procesada x Kg",
       "presentation": "1 Kg = 6 Un Aprox",
@@ -119,7 +119,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115897208/chuleta-de-pierna-de-cerdo-tottus"
     },
     "17": {
-      "price": 8.39,
+      "price": 9.49,
       "normalPrice": null,
       "name": "Zanahoria Tottus",
       "presentation": "1 Kg = 5 Un Aprox",
@@ -133,11 +133,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113705800/lechuga-romana-hidroponica-tottus"
     },
     "19": {
-      "price": 6.1,
+      "price": 5.9,
       "normalPrice": null,
-      "name": "Manzana Israel Tottus",
-      "presentation": "1 Kg = 6 Un Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115805738/manzana-israel-tottus"
+      "name": "Manzana Delicia Tottus",
+      "presentation": "1 Kg Aprox",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115809331/manzana-delicia-tottus"
     },
     "20": {
       "price": 2.99,
@@ -210,11 +210,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/123541837/lejia-tradicional-clorox-botella-1-kg"
     },
     "30": {
-      "price": 4.49,
+      "price": 7.9,
       "normalPrice": null,
-      "name": "Papel Higiénico Suave Cuidado Completo Empaque 4 Und",
+      "name": "Papel Higiénico Paracas Black Empaque 4 Und",
       "presentation": "Empaque 4 Und",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113709043/papel-higienico-suave-cuidado-completo-empaque-4-rollos"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129729777/papel-higienico-paracas-black-empaque-4-und"
     }
   }
 };
