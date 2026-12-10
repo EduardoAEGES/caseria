@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-08T22:24:42.121Z",
+  "updatedAt": "2026-12-10T01:31:01.241Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -35,8 +35,8 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/129605787/papa-canchan-procesada-x-kg"
     },
     "5": {
-      "price": 6.39,
-      "normalPrice": 7.79,
+      "price": 7.99,
+      "normalPrice": null,
       "name": "Tomate Italiano Tottus",
       "presentation": "500 g = 3 Un Aprox",
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115894677/tomate-italiano-tottus"
@@ -196,11 +196,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113368387/bebida-frugos-naranja-botella-1-l"
     },
     "28": {
-      "price": 9.4,
-      "normalPrice": 9.5,
-      "name": "Detergente en Polvo Bolívar Cuidado Total Bolsa 730 g",
+      "price": 9.5,
+      "normalPrice": null,
+      "name": "Detergente en Polvo Bolivar Cuidado Suavidad Bolsa 730 g",
       "presentation": "Bolsa 730 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519777/detergente-en-polvo-bolivar-cuidado-total-bolsa-730-g"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519787/detergente-bolivar-cuidado-suavidad-730g"
     },
     "29": {
       "price": 4.6,
@@ -210,11 +210,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/123541837/lejia-tradicional-clorox-botella-1-kg"
     },
     "30": {
-      "price": 7.9,
+      "price": 4.49,
       "normalPrice": null,
-      "name": "Papel Higiénico Paracas Black Empaque 4 Und",
+      "name": "Papel Higiénico Suave Cuidado Completo Empaque 4 Und",
       "presentation": "Empaque 4 Und",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129729777/papel-higienico-paracas-black-empaque-4-und"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113709043/papel-higienico-suave-cuidado-completo-empaque-4-rollos"
     }
   }
 };

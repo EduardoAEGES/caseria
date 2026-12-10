@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-08T22:25:34.291Z",
+  "updatedAt": "2026-12-10T01:32:00.224Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -29,7 +29,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
     },
     "4": {
-      "price": 7.7,
+      "price": 12.29,
       "normalPrice": null,
       "name": "Papa Canchán Procesada x kg",
       "presentation": "x kg",
@@ -141,7 +141,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p"
     },
     "20": {
-      "price": 3.3,
+      "price": 3.39,
       "normalPrice": null,
       "name": "Naranja para Jugo Chanchamayo x kg",
       "presentation": "x kg",
