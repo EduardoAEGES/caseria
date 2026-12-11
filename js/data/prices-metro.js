@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-10T01:32:00.224Z",
+  "updatedAt": "2026-12-11T04:25:35.610Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -15,8 +15,8 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/arroz-coste-o-a-ejo-extra-750g-1000183/p"
     },
     "2": {
-      "price": 6.9,
-      "normalPrice": 8.9,
+      "price": 8.9,
+      "normalPrice": null,
       "name": "Pollo Entero con Menudencia Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/pollo-entero-con-menudencia-metro-x-kg-26334-2/p"
@@ -29,11 +29,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
     },
     "4": {
-      "price": 12.29,
-      "normalPrice": null,
-      "name": "Papa Canchán Procesada x kg",
+      "price": 9.99,
+      "normalPrice": 12.29,
+      "name": "Papa Canchán Procesada Especial x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/papa-canchan-procesada-x-kg-2/p"
+      "url": "https://www.metro.pe/papa-canchan-procesada-especial-x-kg-2-2/p"
     },
     "5": {
       "price": 5.49,
@@ -43,11 +43,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/tomate-italiano-metro-x-kg-2-2/p"
     },
     "6": {
-      "price": 11.9,
-      "normalPrice": 14.5,
-      "name": "Avena Tradicional Quaker 900g",
+      "price": 10.7,
+      "normalPrice": 11.9,
+      "name": "Avena Precocida 3 Ositos 900g",
       "presentation": "900g",
-      "url": "https://www.metro.pe/avena-tradicional-quaker-900g-509768/p"
+      "url": "https://www.metro.pe/avena-premium-clasica-bolsa-1-kg-518456-2/p"
     },
     "7": {
       "price": 4.2,
@@ -71,15 +71,15 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/cebolla-roja-metro-x-kg-3/p"
     },
     "10": {
-      "price": 10.1,
-      "normalPrice": null,
+      "price": 9,
+      "normalPrice": 10.1,
       "name": "Aceite Vegetal Primor Clásico Botella 900ml",
       "presentation": "900ml",
       "url": "https://www.metro.pe/aceite-vegetal-primor-cl-sico-botella-900ml-3201-2/p"
     },
     "11": {
-      "price": 3.4,
-      "normalPrice": 3.8,
+      "price": 3.8,
+      "normalPrice": null,
       "name": "Spaghetti Don Vittorio 500g",
       "presentation": "500g",
       "url": "https://www.metro.pe/spaghetti-don-vittorio-500g-962239/p"
@@ -106,11 +106,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/carne-molida-economica-congelada-los-hierros-x-500-g/p"
     },
     "15": {
-      "price": 38.9,
+      "price": 40.2,
       "normalPrice": 43.9,
-      "name": "Bisteck Bola de Lomo Nacional x kg",
+      "name": "Bisteck de Tapa Nacional x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/bisteck-bola-de-lomo-nacional-en-bandeja-x-kg-390617-2/p"
+      "url": "https://www.metro.pe/bisteck-de-tapa-nacional-en-bandeja-x-kg-390616-2/p"
     },
     "16": {
       "price": 19.9,
@@ -127,15 +127,15 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
     },
     "18": {
-      "price": 3.3,
-      "normalPrice": null,
+      "price": 2.79,
+      "normalPrice": 3.3,
       "name": "Lechuga Crespa Cuisine & Co",
       "presentation": "",
       "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
     },
     "19": {
-      "price": 3.99,
-      "normalPrice": 5.99,
+      "price": 5.99,
+      "normalPrice": null,
       "name": "Manzana Israel Añawi Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p"
