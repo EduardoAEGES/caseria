@@ -1,9 +1,9 @@
 {
   "store": "metro",
-  "updatedAt": "2026-12-12T04:12:49.295Z",
+  "updatedAt": "2026-12-13T02:54:33.010Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
-  "count": 704,
+  "count": 703,
   "products": [
     {
       "productId": "961667",
@@ -648,6 +648,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/pack-x6-filete-de-atun-florida-en-aceite-vegetal-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/396519/Pack-x6-Filete-de-At-n-Florida-en-Aceite-Vegetal-1-349154811.jpg?v=638180790752770000",
+      "query": "aceite vegetal primor"
+    },
+    {
+      "productId": "964918",
+      "name": "Pack x6 Trozos de Atún Florida en Aceite Vegetal",
+      "brand": "Florida",
+      "presentation": "x6",
+      "unit": "UN",
+      "price": 35.9,
+      "normalPrice": 38.9,
+      "ean": "7751158011846",
+      "category": "/Abarrotes/Alimentos en Conserva/Pescado en Conserva/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/pack-x6-trozos-de-atun-florida-en-aceite-vegetal/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/391901/Pack-x6-Trozos-de-At-n-Florida-en-Aceite-Vegetal-1-349154813.jpg?v=638180607262770000",
       "query": "aceite vegetal primor"
     },
     {
@@ -2061,21 +2076,6 @@
       "query": "atun florida 170 g"
     },
     {
-      "productId": "15840",
-      "name": "Tripack Filete de Atún en Aceite Vegetal Florida 80g",
-      "brand": "Florida",
-      "presentation": "80g",
-      "unit": "UN",
-      "price": 12.9,
-      "normalPrice": null,
-      "ean": "7751158007511",
-      "category": "/Abarrotes/Alimentos en Conserva/Pescado en Conserva/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/tripack-filete-de-at-n-en-aceite-vegetal-florida-80g-531407/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/509184/Tripack-Filete-de-At-n-en-Aceite-Vegetal-Florida-80g-1-51524.jpg?v=638415093742070000",
-      "query": "atun florida 170 g"
-    },
-    {
       "productId": "1062338",
       "name": "Tripack Filete de Atún en Agua Florida 80g",
       "brand": "Florida",
@@ -2106,21 +2106,6 @@
       "query": "atun florida 170 g"
     },
     {
-      "productId": "1102136",
-      "name": "Fourpack Filete de Atún en Agua Florida 140g",
-      "brand": "Florida",
-      "presentation": "140g",
-      "unit": "UN",
-      "price": 23.6,
-      "normalPrice": null,
-      "ean": "7751158015004",
-      "category": "/Abarrotes/Alimentos en Conserva/Pescado en Conserva/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/fourpack-filete-de-at-n-en-agua-florida-140g-1069314/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/654127/Fourpack-Filete-de-At-n-en-Agua-Florida-140g-1-368838.jpg?v=639186322052970000",
-      "query": "atun florida 170 g"
-    },
-    {
       "productId": "1102137",
       "name": "Fourpack Filete de Atún en Aceite Florida 140g",
       "brand": "Florida",
@@ -2133,6 +2118,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/fourpack-filete-de-at-n-en-aceite-florida-140g-1069315/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/654128/Fourpack-Filete-de-At-n-en-Aceite-Florida-140g-1-368839.jpg?v=639186322056400000",
+      "query": "atun florida 170 g"
+    },
+    {
+      "productId": "1102136",
+      "name": "Fourpack Filete de Atún en Agua Florida 140g",
+      "brand": "Florida",
+      "presentation": "140g",
+      "unit": "UN",
+      "price": 23.6,
+      "normalPrice": null,
+      "ean": "7751158015004",
+      "category": "/Abarrotes/Alimentos en Conserva/Pescado en Conserva/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/fourpack-filete-de-at-n-en-agua-florida-140g-1069314/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/654127/Fourpack-Filete-de-At-n-en-Agua-Florida-140g-1-368838.jpg?v=639186322052970000",
       "query": "atun florida 170 g"
     },
     {
@@ -2301,21 +2301,6 @@
       "query": "avena 900 g"
     },
     {
-      "productId": "1686",
-      "name": "Quinua Avena 3 Ositos 270g",
-      "brand": "3 Ositos",
-      "presentation": "270g",
-      "unit": "UN",
-      "price": 5.3,
-      "normalPrice": 6.4,
-      "ean": "7750885006484",
-      "category": "/Desayuno/Cereales y Avenas/Avenas Instantáneas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/quinua-avena-3-ositos-270g-131702/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/520538/131702-01-62479.jpg?v=638483890051700000",
-      "query": "avena 900 g"
-    },
-    {
       "productId": "1687",
       "name": "Maca Avena Bolsa 270 g",
       "brand": "3 Ositos",
@@ -2328,6 +2313,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/maca-avena-bolsa-270-g/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/519870/131716-01-62478.jpg?v=638479569975530000",
+      "query": "avena 900 g"
+    },
+    {
+      "productId": "1686",
+      "name": "Quinua Avena 3 Ositos 270g",
+      "brand": "3 Ositos",
+      "presentation": "270g",
+      "unit": "UN",
+      "price": 5.3,
+      "normalPrice": 6.4,
+      "ean": "7750885006484",
+      "category": "/Desayuno/Cereales y Avenas/Avenas Instantáneas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/quinua-avena-3-ositos-270g-131702/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/520538/131702-01-62479.jpg?v=638483890051700000",
       "query": "avena 900 g"
     },
     {
@@ -2373,6 +2373,21 @@
       "ownBrand": true,
       "url": "https://www.metro.pe/avena-instantanea-cuisine-co-frutos-rojos-45g-990126/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/464497/Avena-Instant-nea-Cuisine-Co-Frutos-Rojos-45g-1-351648424.jpg?v=638300141589070000",
+      "query": "avena 900 g"
+    },
+    {
+      "productId": "1017177",
+      "name": "Avena Instantánea Cuisine & Co Manzana y Canela 45g",
+      "brand": "Cuisine & Co",
+      "presentation": "45g",
+      "unit": "UN",
+      "price": 5.9,
+      "normalPrice": null,
+      "ean": "2050044229293",
+      "category": "/Desayuno/Cereales y Avenas/Avenas Instantáneas/",
+      "ownBrand": true,
+      "url": "https://www.metro.pe/avena-instantanea-cuisine-co-manzana-y-canela-45g-990124/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/464495/Avena-Instant-nea-Cuisine-Co-Manzana-y-Canela-45g-1-351648422.jpg?v=638300141520700000",
       "query": "avena 900 g"
     },
     {
@@ -2616,6 +2631,21 @@
       "query": "avena 900 g"
     },
     {
+      "productId": "8089",
+      "name": "Tripack Jabón en Barra Protex Avena 110g",
+      "brand": "Protex",
+      "presentation": "110g",
+      "unit": "UN",
+      "price": 10.9,
+      "normalPrice": 12.9,
+      "ean": "7702010920615",
+      "category": "/Higiene, Salud y Belleza/Cuidado Personal/Jabón en barra/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/tripack-jabon-en-barra-protex-avena-110g-390472002-2/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/598895/390472002-01-18770.jpg?v=638901959908870000",
+      "query": "avena 900 g"
+    },
+    {
       "productId": "1707",
       "name": "Avena Tradicional Quaker 900g",
       "brand": "Quaker",
@@ -2643,36 +2673,6 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/hojuelas-de-avena-precocida-santa-catalina-900g-738932/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/663241/7389321-47758.jpg?v=639244209968530000",
-      "query": "avena 900 g"
-    },
-    {
-      "productId": "13017",
-      "name": "Pan de Molde Unión Multisemillas con Avena 540g",
-      "brand": "Unión",
-      "presentation": "540g",
-      "unit": "UN",
-      "price": 12.9,
-      "normalPrice": null,
-      "ean": "7752056001922",
-      "category": "/Desayuno/Panes y Tortillas Empacadas/Panes Embolsados/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/pan-de-molde-union-multisemillas-con-avena-540g/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/251411/521882-01-71038.jpg?v=638173958651430000",
-      "query": "avena 900 g"
-    },
-    {
-      "productId": "1015040",
-      "name": "Galletas de Avena con Castaña Nancy Natur 110g",
-      "brand": "Nancy Natur",
-      "presentation": "110g",
-      "unit": "UN",
-      "price": 13.5,
-      "normalPrice": null,
-      "ean": "7755211000341",
-      "category": "/Panadería y Pastelería/La Panadería/Bocaditos Dulces y Bollería/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/galletas-de-avena-con-castana-nancy-natur-110g-784460/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/502723/784460-1-91737.jpg?v=638375783558700000",
       "query": "avena 900 g"
     },
     {
@@ -2721,21 +2721,6 @@
       "query": "avena 900 g"
     },
     {
-      "productId": "1062090",
-      "name": "Bebida Instantánea +Nutri Smuti Avena Chocolate 200g",
-      "brand": "Nutri Co",
-      "presentation": "200g",
-      "unit": "UN",
-      "price": 15.5,
-      "normalPrice": null,
-      "ean": "7750477720293",
-      "category": "/Desayuno/Suplementos Nutricionales para Adultos/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/bebida-instant-nea-nutri-smuti-avena-chocolate-200g-1025868/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/558933/Bebida-Instant-nea-Nutri-Smuti-Avena-Chocolate-200g-1-282354.jpg?v=638688657712000000",
-      "query": "avena 900 g"
-    },
-    {
       "productId": "1072944",
       "name": "Pan de Molde con Avena Orno 600g",
       "brand": "Orno",
@@ -2778,6 +2763,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/salvado-de-avena-salvavena-frasco-800-g/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/374279/Salvado-de-Avena-Salvavena-Frasco-800-g-1-237780670.jpg?v=638180589151300000",
+      "query": "avena 900 g"
+    },
+    {
+      "productId": "575963",
+      "name": "Tripack Jabón para Bebé Johnson's Avena 110g",
+      "brand": "Johnson's",
+      "presentation": "110g",
+      "unit": "UN",
+      "price": 17.4,
+      "normalPrice": null,
+      "ean": "7702031407287",
+      "category": "/Niños y Bebés/Aseo y Cuidado del Bebé/Jabones para Bebés/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/tripack-jab-n-para-beb-johnson-s-avena-110g-772429002/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/543448/772429002-01-68077.jpg?v=638611762964130000",
       "query": "avena 900 g"
     },
     {
@@ -3201,21 +3201,6 @@
       "query": "bistec de res"
     },
     {
-      "productId": "1614",
-      "name": "Bisteck de Tapa Nacional x kg",
-      "brand": "Genérico",
-      "presentation": "x kg",
-      "unit": "KG",
-      "price": 43.9,
-      "normalPrice": null,
-      "ean": "2510240000008",
-      "category": "/Carnes, Aves y Pescados/Res y Otras Carnes/Bistecks y Churrascos/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/bisteck-de-tapa-nacional-x-kg-109113/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/239314/109113-01-7267.jpg?v=638173822246700000",
-      "query": "bistec de res"
-    },
-    {
       "productId": "33578",
       "name": "Bisteck de Paleta Nacional x kg",
       "brand": "Genérico",
@@ -3471,21 +3456,6 @@
       "query": "carne molida de res"
     },
     {
-      "productId": "1618",
-      "name": "Carne para Guiso Nacional x kg",
-      "brand": "Genérico",
-      "presentation": "x kg",
-      "unit": "KG",
-      "price": 36.9,
-      "normalPrice": null,
-      "ean": "2510900000003",
-      "category": "/Carnes, Aves y Pescados/Res y Otras Carnes/Res para Guiso/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/carne-para-guiso-nacional-x-kg-2-2/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/239330/109134-01-7308.jpg?v=638173822327730000",
-      "query": "carne molida de res"
-    },
-    {
       "productId": "1093327",
       "name": "Carne para Guiso Nacional x kg",
       "brand": "Genérico",
@@ -3498,6 +3468,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/carne-para-guiso-nacional-x-kg-1052980/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/627493/CARNE-PARA-GUISO-NACIONAL-TERMOFORMADO-1-360217.jpg?v=639039657818570000",
+      "query": "carne molida de res"
+    },
+    {
+      "productId": "1618",
+      "name": "Carne para Guiso Nacional x kg",
+      "brand": "Genérico",
+      "presentation": "x kg",
+      "unit": "KG",
+      "price": 36.9,
+      "normalPrice": null,
+      "ean": "2510900000003",
+      "category": "/Carnes, Aves y Pescados/Res y Otras Carnes/Res para Guiso/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/carne-para-guiso-nacional-x-kg-2-2/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/239330/109134-01-7308.jpg?v=638173822327730000",
       "query": "carne molida de res"
     },
     {
@@ -3666,6 +3651,21 @@
       "query": "chuleta de cerdo"
     },
     {
+      "productId": "36155",
+      "name": "Chuleta de Brazuelo de Cerdo Con Piel Metro x kg",
+      "brand": "Genérico",
+      "presentation": "x kg",
+      "unit": "KG",
+      "price": 19.5,
+      "normalPrice": 21.9,
+      "ean": "2519070000004",
+      "category": "/Carnes, Aves y Pescados/Cerdo/Pierna y Brazuelo/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/chuleta-de-brazuelo-de-cerdo-con-piel-metro-x-kg-521171/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/293643/Chuleta-de-Brazuelo-de-Cerdo-Con-Piel-Metro-x-kg-1-116872.jpg?v=638179319975400000",
+      "query": "chuleta de cerdo"
+    },
+    {
       "productId": "40864",
       "name": "Chuleta de Pierna de Cerdo con Piel Nacional del Sur Metro x kg",
       "brand": "Metro",
@@ -3693,21 +3693,6 @@
       "ownBrand": true,
       "url": "https://www.metro.pe/chuleta-de-brazuelo-de-cerdo-con-piel-nacional-del-sur-x-kg-386203/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/283838/Chuleta-de-Brazuelo-de-Cerdo-con-Piel-Nacional-del-Sur-x-kg-1-16518789.jpg?v=638179310373630000",
-      "query": "chuleta de cerdo"
-    },
-    {
-      "productId": "36155",
-      "name": "Chuleta de Brazuelo de Cerdo Con Piel Metro x kg",
-      "brand": "Genérico",
-      "presentation": "x kg",
-      "unit": "KG",
-      "price": 21.9,
-      "normalPrice": null,
-      "ean": "2519070000004",
-      "category": "/Carnes, Aves y Pescados/Cerdo/Pierna y Brazuelo/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/chuleta-de-brazuelo-de-cerdo-con-piel-metro-x-kg-521171/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/293643/Chuleta-de-Brazuelo-de-Cerdo-Con-Piel-Metro-x-kg-1-116872.jpg?v=638179319975400000",
       "query": "chuleta de cerdo"
     },
     {
@@ -3831,21 +3816,6 @@
       "query": "detergente bolivar 750 g"
     },
     {
-      "productId": "1035529",
-      "name": "Detergente en Polvo Bolívar Cuidado Total Floral 730g",
-      "brand": "Bolívar",
-      "presentation": "730g",
-      "unit": "UN",
-      "price": 9.5,
-      "normalPrice": null,
-      "ean": "7750243079051",
-      "category": "/Limpieza/Cuidado de Ropa/Detergente en Polvo/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/detergente-en-polvo-bolivar-cuidado-total-floral-730g-1016182/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/573270/Detergente-en-Polvo-Bol-var-Cuidado-Total-Floral-730g-1-263028.jpg?v=638754321951600000",
-      "query": "detergente bolivar 750 g"
-    },
-    {
       "productId": "1037467",
       "name": "Detergente en Polvo Bolívar Cuidado y Suavidad 730g",
       "brand": "Bolívar",
@@ -3858,6 +3828,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/detergente-en-polvo-bolivar-cuidado-y-suavidad-730g-1016184/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/576007/Detergente-en-Polvo-Bol-var-Cuidado-y-Suavidad-730g-1-263829.jpg?v=638768146350330000",
+      "query": "detergente bolivar 750 g"
+    },
+    {
+      "productId": "1035529",
+      "name": "Detergente en Polvo Bolívar Cuidado Total Floral 730g",
+      "brand": "Bolívar",
+      "presentation": "730g",
+      "unit": "UN",
+      "price": 9.5,
+      "normalPrice": null,
+      "ean": "7750243079051",
+      "category": "/Limpieza/Cuidado de Ropa/Detergente en Polvo/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/detergente-en-polvo-bolivar-cuidado-total-floral-730g-1016182/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/573270/Detergente-en-Polvo-Bol-var-Cuidado-Total-Floral-730g-1-263028.jpg?v=638754321951600000",
       "query": "detergente bolivar 750 g"
     },
     {
@@ -3936,6 +3921,21 @@
       "query": "frugos 1 l"
     },
     {
+      "productId": "187",
+      "name": "Bebida de Manzana Frugos del Valle Caja 1.45L",
+      "brand": "Frugos",
+      "presentation": "1.45L",
+      "unit": "UN",
+      "price": 5,
+      "normalPrice": 6,
+      "ean": "7750236000208",
+      "category": "/Aguas y Bebidas/Jugos y otras bebidas/Jugos Naturales/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/bebida-de-manzana-frugos-del-valle-caja-1-45l-451828/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/586630/451828-01-38511.jpg?v=638826682004530000",
+      "query": "frugos 1 l"
+    },
+    {
       "productId": "63",
       "name": "Bebida de Durazno Frugos del Valle Caja 1.45L",
       "brand": "Frugos",
@@ -3963,21 +3963,6 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/bebida-de-naranja-frugos-del-valle-caja-1-45l-458235/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/586646/458235-01-38222.jpg?v=638826682069200000",
-      "query": "frugos 1 l"
-    },
-    {
-      "productId": "187",
-      "name": "Bebida de Manzana Frugos del Valle Caja 1.45L",
-      "brand": "Frugos",
-      "presentation": "1.45L",
-      "unit": "UN",
-      "price": 5,
-      "normalPrice": 6,
-      "ean": "7750236000208",
-      "category": "/Aguas y Bebidas/Jugos y otras bebidas/Jugos Naturales/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/bebida-de-manzana-frugos-del-valle-caja-1-45l-451828/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/586630/451828-01-38511.jpg?v=638826682004530000",
       "query": "frugos 1 l"
     },
     {
@@ -4056,21 +4041,6 @@
       "query": "frugos 1 l"
     },
     {
-      "productId": "1058495",
-      "name": "Twopack Bebida de Manzana Frugos del Valle Caja 1.45L",
-      "brand": "Frugos",
-      "presentation": "1.45L",
-      "unit": "UN",
-      "price": 11.4,
-      "normalPrice": null,
-      "ean": "2050044358917",
-      "category": "/Aguas y Bebidas/Jugos y otras bebidas/Jugos Naturales/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/twopack-bebida-de-manzana-frugos-del-valle-caja-1-45l-1024803/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/655136/Twopack-Bebida-de-Manzana-Frugos-del-Valle-Caja-1-45L-1-279436.jpg?v=639195826261430000",
-      "query": "frugos 1 l"
-    },
-    {
       "productId": "1058506",
       "name": "Twopack Bebida de Durazno Frugos del Valle Caja 1.45L",
       "brand": "Frugos",
@@ -4098,6 +4068,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/twopack-bebida-de-naranja-frugos-del-valle-caja-1-45l-1024802/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/653324/1024802-1.jpg?v=639179369410900000",
+      "query": "frugos 1 l"
+    },
+    {
+      "productId": "1058495",
+      "name": "Twopack Bebida de Manzana Frugos del Valle Caja 1.45L",
+      "brand": "Frugos",
+      "presentation": "1.45L",
+      "unit": "UN",
+      "price": 11.4,
+      "normalPrice": null,
+      "ean": "2050044358917",
+      "category": "/Aguas y Bebidas/Jugos y otras bebidas/Jugos Naturales/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/twopack-bebida-de-manzana-frugos-del-valle-caja-1-45l-1024803/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/655136/Twopack-Bebida-de-Manzana-Frugos-del-Valle-Caja-1-45L-1-279436.jpg?v=639195826261430000",
       "query": "frugos 1 l"
     },
     {
@@ -4536,18 +4521,18 @@
       "query": "frugos 1 l"
     },
     {
-      "productId": "1110570",
-      "name": "Refrigeradora LG VT26WPY 1 Puerta 5 Bandejas Plateada 262L",
-      "brand": "LG",
-      "presentation": "262L",
+      "productId": "1076560",
+      "name": "Visi-Cooler Ventus 1 Puerta 360L",
+      "brand": "Ventus",
+      "presentation": "360L",
       "unit": "UN",
-      "price": 1049,
-      "normalPrice": 1599,
-      "ean": "8806096547571",
+      "price": 1999,
+      "normalPrice": 2199,
+      "ean": "7756544000428",
       "category": "/Electrohogar/Refrigeración/Refrigeradoras/",
       "ownBrand": false,
-      "url": "https://www.metro.pe/refrigeradora-lg-vt26wpy-1-puerta-5-bandejas-plateada-262l-1078718/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/672510/Refrigeradora-LG-VT26WPY-1-Puerta-5-Bandejas-Plateada-262L-1-377163.jpg?v=639325993257400000",
+      "url": "https://www.metro.pe/visi-cooler-ventus-1-puerta-360l-1041787/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/597597/Visi-Cooler-Ventus-1-Puerta-360L-1-294708.jpg?v=638888889699670000",
       "query": "frugos 1 l"
     },
     {
@@ -4586,8 +4571,8 @@
       "brand": "Metro",
       "presentation": "10 Unid",
       "unit": "UN",
-      "price": 9.9,
-      "normalPrice": 11.8,
+      "price": 11.8,
+      "normalPrice": null,
       "ean": "7754470000437",
       "category": "/Carnes, Aves y Pescados/Aves y Huevos/Huevos/",
       "ownBrand": true,
@@ -4661,29 +4646,14 @@
       "brand": "Metro",
       "presentation": "90 Unid",
       "unit": "UN",
-      "price": 39.9,
-      "normalPrice": null,
+      "price": 33.9,
+      "normalPrice": 38.9,
       "ean": "7754470000512",
       "category": "/Carnes, Aves y Pescados/Aves y Huevos/Huevos/",
       "ownBrand": true,
       "url": "https://www.metro.pe/huevos-pardos-metro-bandeja-90-unid-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/279009/Huevos-Pardos-Metro-Bandeja-90-Unid-1-183526.jpg?v=638179305993970000",
       "query": "huevos pardos"
-    },
-    {
-      "productId": "44887",
-      "name": "Gaseosa Inca Kola Sin Azúcar Botella 1L",
-      "brand": "Inca Kola",
-      "presentation": "1L",
-      "unit": "UN",
-      "price": 5.2,
-      "normalPrice": null,
-      "ean": "7750182005463",
-      "category": "/Aguas y Bebidas/Gaseosas/Gaseosas Light y Zero/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/gaseosa-inca-kola-sin-azucar-botella-1l-2/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/300170/Gaseosa-Inca-Kola-Sin-Az-car-Botella-1L-1-219874.jpg?v=638179471643570000",
-      "query": "inca kola 1.5 l"
     },
     {
       "productId": "10803",
@@ -4698,6 +4668,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/gaseosa-inca-kola-sabor-original-botella-1l-534755/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/503957/534755-01-79058.jpg?v=638381183570400000",
+      "query": "inca kola 1.5 l"
+    },
+    {
+      "productId": "44887",
+      "name": "Gaseosa Inca Kola Sin Azúcar Botella 1L",
+      "brand": "Inca Kola",
+      "presentation": "1L",
+      "unit": "UN",
+      "price": 5.2,
+      "normalPrice": null,
+      "ean": "7750182005463",
+      "category": "/Aguas y Bebidas/Gaseosas/Gaseosas Light y Zero/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/gaseosa-inca-kola-sin-azucar-botella-1l-2/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/300170/Gaseosa-Inca-Kola-Sin-Az-car-Botella-1L-1-219874.jpg?v=638179471643570000",
       "query": "inca kola 1.5 l"
     },
     {
@@ -4836,21 +4821,6 @@
       "query": "inca kola 1.5 l"
     },
     {
-      "productId": "1108179",
-      "name": "Pack Gaseosa: Coca Cola Original 1.5L + Inca Kola Zero Azúcar 1.5L",
-      "brand": "Coca Cola",
-      "presentation": "1.5L",
-      "unit": "UN",
-      "price": 14.2,
-      "normalPrice": null,
-      "ean": "7750182009430",
-      "category": "/Aguas y Bebidas/Gaseosas/Gaseosas Regulares/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/pack-gaseosa-coca-cola-original-1-5l-inca-kola-zero-az-car-1-5l-1076023/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/669124/Pack-Gaseosa-Coca-Cola-Original-1-5L-Inca-Kola-Zero-Az-car-1-5L-1-374833.jpg?v=639275962694500000",
-      "query": "inca kola 1.5 l"
-    },
-    {
       "productId": "1105834",
       "name": "Pack Gaseosa 1.5L: Coca Cola Zero Azúcar + Inca Kola",
       "brand": "Coca Cola",
@@ -4863,6 +4833,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/pack-gaseosa-1-5l-coca-cola-zero-az-car-inca-kola-1073225/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/661999/Pack-Gaseosa-1-5L-Coca-Cola-Zero-Az-car-Inca-Kola-Pack-Gaseosa-1-5L-Coca-Cola-Zero-Az-car-Inca-Kola-1-372460.jpg?v=639238269935600000",
+      "query": "inca kola 1.5 l"
+    },
+    {
+      "productId": "1108179",
+      "name": "Pack Gaseosa: Coca Cola Original 1.5L + Inca Kola Zero Azúcar 1.5L",
+      "brand": "Coca Cola",
+      "presentation": "1.5L",
+      "unit": "UN",
+      "price": 14.2,
+      "normalPrice": null,
+      "ean": "7750182009430",
+      "category": "/Aguas y Bebidas/Gaseosas/Gaseosas Regulares/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/pack-gaseosa-coca-cola-original-1-5l-inca-kola-zero-az-car-1-5l-1076023/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/669124/Pack-Gaseosa-Coca-Cola-Original-1-5L-Inca-Kola-Zero-Az-car-1-5L-1-374833.jpg?v=639275962694500000",
       "query": "inca kola 1.5 l"
     },
     {
@@ -5811,36 +5796,6 @@
       "query": "lechuga"
     },
     {
-      "productId": "2888",
-      "name": "Lechuga La Caserita",
-      "brand": "La Caserita",
-      "presentation": "",
-      "unit": "UN",
-      "price": 3.2,
-      "normalPrice": 4.3,
-      "ean": "7750697342664",
-      "category": "/Frutas y Verduras/Verduras/Lechugas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/lechuga-la-caserita-23027/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/517444/23027-01-30147.jpg?v=638466831738030000",
-      "query": "lechuga"
-    },
-    {
-      "productId": "1110067",
-      "name": "Lechuga Crespa Deshojada Manantiales 180g",
-      "brand": "Manantiales",
-      "presentation": "180g",
-      "unit": "UN",
-      "price": 3.2,
-      "normalPrice": 5.3,
-      "ean": "7756866000502",
-      "category": "/Frutas y Verduras/Verduras/Lechugas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/lechuga-crespa-deshojada-manantiales-180g-1068337/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/672295/Lechuga-Crespa-Deshojada-Manantiales-180g-1-376699.jpg?v=639288274143930000",
-      "query": "lechuga"
-    },
-    {
       "productId": "2933",
       "name": "Lechuga Hidropónica x un",
       "brand": "Genérico",
@@ -5886,18 +5841,18 @@
       "query": "lechuga"
     },
     {
-      "productId": "56092",
-      "name": "Lechuga de Seda Hidropónica de Invernadero Ecologic x unid",
-      "brand": "Ecologic",
-      "presentation": "",
+      "productId": "1080062",
+      "name": "Lechuga Crespa Línea Verde 300g",
+      "brand": "Hidroplant",
+      "presentation": "300g",
       "unit": "UN",
       "price": 3.8,
-      "normalPrice": 4.8,
-      "ean": "7757110000040",
+      "normalPrice": null,
+      "ean": "7751509723633",
       "category": "/Frutas y Verduras/Verduras/Lechugas/",
       "ownBrand": false,
-      "url": "https://www.metro.pe/lechuga-de-seda-hidroponica-de-invernadero-ecologic-x-unid-2/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/416666/Lechuga-de-Seda-Hidroponica-de-Invernadero-Ecologic-x-Unid-1-44544263.jpg?v=638279314980000000",
+      "url": "https://www.metro.pe/lechuga-crespa-l-nea-verde-300g-1045569/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/598559/LECHUGA-CRESPA-X-300-GR-LINEA-VERDE-1-298226.jpg?v=638896666047500000",
       "query": "lechuga"
     },
     {
@@ -5931,6 +5886,21 @@
       "query": "lechuga"
     },
     {
+      "productId": "2888",
+      "name": "Lechuga La Caserita",
+      "brand": "La Caserita",
+      "presentation": "",
+      "unit": "UN",
+      "price": 4.3,
+      "normalPrice": null,
+      "ean": "7750697342664",
+      "category": "/Frutas y Verduras/Verduras/Lechugas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/lechuga-la-caserita-23027/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/517444/23027-01-30147.jpg?v=638466831738030000",
+      "query": "lechuga"
+    },
+    {
       "productId": "1062552",
       "name": "Lechuga Morada Manantiales 200g",
       "brand": "Manantiales",
@@ -5961,21 +5931,6 @@
       "query": "lechuga"
     },
     {
-      "productId": "575259",
-      "name": "Lechuga Crespa Hidropónica Manantiales x unid",
-      "brand": "Manantiales",
-      "presentation": "",
-      "unit": "UN",
-      "price": 4.4,
-      "normalPrice": null,
-      "ean": "7756866000106",
-      "category": "/Frutas y Verduras/Verduras/Lechugas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/lechuga-crespa-hidroponica-manantiales-x-unid/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/348442/Lechuga-Crespa-Hidrop-nica-Manantiales-x-Unid-1-88850.jpg?v=638180577959000000",
-      "query": "lechuga"
-    },
-    {
       "productId": "32402",
       "name": "Lechuga de Seda Hidropónica Manantiales x unid",
       "brand": "Manantiales",
@@ -5991,18 +5946,18 @@
       "query": "lechuga"
     },
     {
-      "productId": "56098",
-      "name": "Lechuga Romana Hidropónica de Invernadero Ecologic x unid",
-      "brand": "Ecologic",
+      "productId": "575259",
+      "name": "Lechuga Crespa Hidropónica Manantiales x unid",
+      "brand": "Manantiales",
       "presentation": "",
       "unit": "UN",
-      "price": 4.5,
-      "normalPrice": 5.5,
-      "ean": "7757110000019",
+      "price": 4.4,
+      "normalPrice": null,
+      "ean": "7756866000106",
       "category": "/Frutas y Verduras/Verduras/Lechugas/",
       "ownBrand": false,
-      "url": "https://www.metro.pe/lechuga-romana-hidroponica-de-invernadero-ecologic-x-unid/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/416670/Lechuga-Romana-Hidroponica-de-Invernadero-Ecologic-x-Unid-1-44544267.jpg?v=638279315048500000",
+      "url": "https://www.metro.pe/lechuga-crespa-hidroponica-manantiales-x-unid/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/348442/Lechuga-Crespa-Hidrop-nica-Manantiales-x-Unid-1-88850.jpg?v=638180577959000000",
       "query": "lechuga"
     },
     {
@@ -6033,6 +5988,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/lechuga-hidroponica-don-miguel-x-unid-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/240159/4142-01-3104.jpg?v=638173826702070000",
+      "query": "lechuga"
+    },
+    {
+      "productId": "56092",
+      "name": "Lechuga de Seda Hidropónica de Invernadero Ecologic x unid",
+      "brand": "Ecologic",
+      "presentation": "",
+      "unit": "UN",
+      "price": 4.8,
+      "normalPrice": null,
+      "ean": "7757110000040",
+      "category": "/Frutas y Verduras/Verduras/Lechugas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/lechuga-de-seda-hidroponica-de-invernadero-ecologic-x-unid-2/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/416666/Lechuga-de-Seda-Hidroponica-de-Invernadero-Ecologic-x-Unid-1-44544263.jpg?v=638279314980000000",
       "query": "lechuga"
     },
     {
@@ -6096,6 +6066,21 @@
       "query": "lechuga"
     },
     {
+      "productId": "1110067",
+      "name": "Lechuga Crespa Deshojada Manantiales 180g",
+      "brand": "Manantiales",
+      "presentation": "180g",
+      "unit": "UN",
+      "price": 5.3,
+      "normalPrice": null,
+      "ean": "7756866000502",
+      "category": "/Frutas y Verduras/Verduras/Lechugas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/lechuga-crespa-deshojada-manantiales-180g-1068337/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/672295/Lechuga-Crespa-Deshojada-Manantiales-180g-1-376699.jpg?v=639288274143930000",
+      "query": "lechuga"
+    },
+    {
       "productId": "1110069",
       "name": "Lechuga Americana Deshojada Manantiales 180g",
       "brand": "Manantiales",
@@ -6108,6 +6093,36 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/lechuga-americana-deshojada-manantiales-180g-1068339/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/672297/Lechuga-Americana-Deshojada-Manantiales-180g-1-376701.jpg?v=639288274153500000",
+      "query": "lechuga"
+    },
+    {
+      "productId": "56098",
+      "name": "Lechuga Romana Hidropónica de Invernadero Ecologic x unid",
+      "brand": "Ecologic",
+      "presentation": "",
+      "unit": "UN",
+      "price": 5.5,
+      "normalPrice": null,
+      "ean": "7757110000019",
+      "category": "/Frutas y Verduras/Verduras/Lechugas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/lechuga-romana-hidroponica-de-invernadero-ecologic-x-unid/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/416670/Lechuga-Romana-Hidroponica-de-Invernadero-Ecologic-x-Unid-1-44544267.jpg?v=638279315048500000",
+      "query": "lechuga"
+    },
+    {
+      "productId": "33573",
+      "name": "Lechuga Americana Metro x unid",
+      "brand": "Metro",
+      "presentation": "",
+      "unit": "UN",
+      "price": 5.7,
+      "normalPrice": 6.7,
+      "ean": "7751368000050",
+      "category": "/Frutas y Verduras/Verduras/Lechugas/",
+      "ownBrand": true,
+      "url": "https://www.metro.pe/lechuga-americana-metro-x-unid-3/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/275823/4027-1.jpg?v=638179302575670000",
       "query": "lechuga"
     },
     {
@@ -6126,21 +6141,6 @@
       "query": "lechuga"
     },
     {
-      "productId": "988797",
-      "name": "Lechuga Crespa Roja Viva",
-      "brand": "Viva",
-      "presentation": "",
-      "unit": "UN",
-      "price": 5.8,
-      "normalPrice": null,
-      "ean": "7751021000427",
-      "category": "/Frutas y Verduras/Verduras/Lechugas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/lechuga-crespa-roja-viva-536250/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/542279/Lechuga-Crespa-Roja-Viva-1-92607.jpg?v=638605821988400000",
-      "query": "lechuga"
-    },
-    {
       "productId": "32823",
       "name": "Lechuga Crespa Viva x un",
       "brand": "Viva",
@@ -6153,6 +6153,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/lechuga-crespa-viva-x-un-527913/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/626716/527913-01-70696.jpg?v=639032421765470000",
+      "query": "lechuga"
+    },
+    {
+      "productId": "2941",
+      "name": "Lechuga Hidropónica Verde Puro x un.",
+      "brand": "Verde puro",
+      "presentation": "",
+      "unit": "UN",
+      "price": 6.1,
+      "normalPrice": 8.4,
+      "ean": "7758010755290",
+      "category": "/Frutas y Verduras/Verduras/Lechugas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/lechuga-hidroponica-verde-puro-x-un/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/240263/314227-01-7349.jpg?v=638173827211170000",
       "query": "lechuga"
     },
     {
@@ -6183,36 +6198,6 @@
       "ownBrand": true,
       "url": "https://www.metro.pe/mix-de-lechuga-cuisine-co-200g-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/450123/Mix-de-Lechuga-Cuisine-Co-200g-1-283394708.jpg?v=638285064408070000",
-      "query": "lechuga"
-    },
-    {
-      "productId": "33573",
-      "name": "Lechuga Americana Metro x unid",
-      "brand": "Metro",
-      "presentation": "",
-      "unit": "UN",
-      "price": 6.7,
-      "normalPrice": null,
-      "ean": "7751368000050",
-      "category": "/Frutas y Verduras/Verduras/Lechugas/",
-      "ownBrand": true,
-      "url": "https://www.metro.pe/lechuga-americana-metro-x-unid-3/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/275823/4027-1.jpg?v=638179302575670000",
-      "query": "lechuga"
-    },
-    {
-      "productId": "2941",
-      "name": "Lechuga Hidropónica Verde Puro x un.",
-      "brand": "Verde puro",
-      "presentation": "",
-      "unit": "UN",
-      "price": 6.9,
-      "normalPrice": 8.4,
-      "ean": "7758010755290",
-      "category": "/Frutas y Verduras/Verduras/Lechugas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/lechuga-hidroponica-verde-puro-x-un/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/240263/314227-01-7349.jpg?v=638173827211170000",
       "query": "lechuga"
     },
     {
@@ -6516,21 +6501,6 @@
       "query": "lejia clorox"
     },
     {
-      "productId": "14652",
-      "name": "Azúcar Impalpable Universal 200 g",
-      "brand": "Universal",
-      "presentation": "200 g",
-      "unit": "UN",
-      "price": 3.5,
-      "normalPrice": null,
-      "ean": "7752230119757",
-      "category": "/Abarrotes/Repostería/Ingredientes y Complementos de Decoración/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/azucar-impalpable-universal-200-g/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/531851/4750-01-57582.jpg?v=638538106044370000",
-      "query": "mantequilla 200 g"
-    },
-    {
       "productId": "1039771",
       "name": "Mantequilla con Sal Gloria 50g",
       "brand": "Gloria",
@@ -6633,6 +6603,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/mortadela-paquete-200-g-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/404497/Mortadela-Paquete-200-g-1-144330815.jpg?v=638181135884330000",
+      "query": "mantequilla 200 g"
+    },
+    {
+      "productId": "10245",
+      "name": "Harina de Linaza Bolsa 200 g",
+      "brand": "Marimiel",
+      "presentation": "200 g",
+      "unit": "UN",
+      "price": 7.9,
+      "normalPrice": null,
+      "ean": "7754141000070",
+      "category": "/Desayuno/Suplementos Nutricionales para Adultos/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/harina-de-linaza-bolsa-200-g-2/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/246147/485925-01-31043.jpg?v=638173941846800000",
       "query": "mantequilla 200 g"
     },
     {
@@ -7071,21 +7056,6 @@
       "query": "mantequilla 200 g"
     },
     {
-      "productId": "1039711",
-      "name": "Mantequilla de Maní Spread 410g",
-      "brand": "Spread",
-      "presentation": "410g",
-      "unit": "UN",
-      "price": 21.9,
-      "normalPrice": null,
-      "ean": "7757388000032",
-      "category": "/Desayuno/Mermeladas y Mieles/Mantequilla de Maní y Crema Avellanas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/mantequilla-de-mani-spread-410g-1013131/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/532463/CREMA-DE-MANI-SPREAD-410GR-1-260760.jpg?v=638539834129970000",
-      "query": "mantequilla 200 g"
-    },
-    {
       "productId": "4244",
       "name": "Mantequilla con Sal Président Barra 200 gr",
       "brand": "Président",
@@ -7098,6 +7068,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/mantequilla-con-sal-president-barra-200-gr/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/241551/48275001-1.jpg?v=638173833928500000",
+      "query": "mantequilla 200 g"
+    },
+    {
+      "productId": "1039711",
+      "name": "Mantequilla de Maní Spread 410g",
+      "brand": "Spread",
+      "presentation": "410g",
+      "unit": "UN",
+      "price": 21.9,
+      "normalPrice": null,
+      "ean": "7757388000032",
+      "category": "/Desayuno/Mermeladas y Mieles/Mantequilla de Maní y Crema Avellanas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/mantequilla-de-mani-spread-410g-1013131/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/532463/CREMA-DE-MANI-SPREAD-410GR-1-260760.jpg?v=638539834129970000",
       "query": "mantequilla 200 g"
     },
     {
@@ -7731,21 +7716,6 @@
       "query": "manzana"
     },
     {
-      "productId": "2776",
-      "name": "Manzana Roja x kg",
-      "brand": "Genérico",
-      "presentation": "x kg",
-      "unit": "KG",
-      "price": 10.99,
-      "normalPrice": null,
-      "ean": "2540160000000",
-      "category": "/Frutas y Verduras/Frutas/Manzanas, Peras y Membrillo/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/manzana-roja-x-kg-3/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/240086/frontal-14.jpg?v=638173826366200000",
-      "query": "manzana"
-    },
-    {
       "productId": "1036626",
       "name": "Manzana Americana Sugar Bee x kg",
       "brand": "Genérico",
@@ -8376,6 +8346,21 @@
       "query": "naranja"
     },
     {
+      "productId": "1096780",
+      "name": "Bolsas de Papel Multiusos Cuadros Naranja Mecasa",
+      "brand": "Krea",
+      "presentation": "",
+      "unit": "UN",
+      "price": 6.99,
+      "normalPrice": null,
+      "ean": "2050044470763",
+      "category": "/Hogar y Bazar/Menaje de Mesa/Menaje Descartable/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/bolsas-de-papel-multiusos-cuadros-naranja-mecasa-1063178/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/637347/BOLSA-DE-PAPEL-6-CON-IMP-NARANJA-X10-Bolsas-de-Papel-Multiusos-Cuadros-Naranja-Mecasa-2-363604.jpg?v=639093765755130000",
+      "query": "naranja"
+    },
+    {
       "productId": "1016061",
       "name": "Stabilo Boss Naranja Retro",
       "brand": "Stabilo",
@@ -8463,21 +8448,6 @@
       "ownBrand": true,
       "url": "https://www.metro.pe/keke-de-naranja-rectangular-2-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/417254/Cake-de-Naranja-Rectangular-Metro-x-Unid-1-55804946.jpg?v=638279347869300000",
-      "query": "naranja"
-    },
-    {
-      "productId": "12241",
-      "name": "Corazón de Naranja La Panadería x un",
-      "brand": "La Panadería",
-      "presentation": "",
-      "unit": "UN",
-      "price": 8.9,
-      "normalPrice": null,
-      "ean": "29734931",
-      "category": "/Panadería y Pastelería/La Panadería/Panes Especiales/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/coraz-n-de-naranja-la-panader-a-x-un-424853/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/679123/424853-01-38391.jpg?v=639316569859130000",
       "query": "naranja"
     },
     {
@@ -8601,21 +8571,6 @@
       "query": "naranja"
     },
     {
-      "productId": "1088078",
-      "name": "Queque de Arándanos y Naranja Momenti 500g",
-      "brand": "Momenti",
-      "presentation": "500g",
-      "unit": "UN",
-      "price": 14.9,
-      "normalPrice": 29.9,
-      "ean": "7759934000992",
-      "category": "/Panadería y Pastelería/Pastelería/Chifones y Kekes/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/queque-de-ar-ndanos-y-naranja-momenti-500g-1054100/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/622102/Queque-de-Ar-ndanos-y-Naranja-Momenti-500g-1-355022.jpg?v=639004989743500000",
-      "query": "naranja"
-    },
-    {
       "productId": "12722",
       "name": "Jugo de Naranja Natural Wong Botella 1L",
       "brand": "Genérico",
@@ -8703,6 +8658,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/jugo-de-naranja-natural-ecofresh-botella-1-8l-2-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/412544/Jugo-Natural-de-Naranja-Ecofresh-1-8L-1-56711.jpg?v=638279044512970000",
+      "query": "naranja"
+    },
+    {
+      "productId": "1088078",
+      "name": "Queque de Arándanos y Naranja Momenti 500g",
+      "brand": "Momenti",
+      "presentation": "500g",
+      "unit": "UN",
+      "price": 29.9,
+      "normalPrice": null,
+      "ean": "7759934000992",
+      "category": "/Panadería y Pastelería/Pastelería/Chifones y Kekes/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/queque-de-ar-ndanos-y-naranja-momenti-500g-1054100/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/622102/Queque-de-Ar-ndanos-y-Naranja-Momenti-500g-1-355022.jpg?v=639004989743500000",
       "query": "naranja"
     },
     {
@@ -8801,7 +8771,7 @@
       "brand": "4M",
       "presentation": "x kg",
       "unit": "KG",
-      "price": 9.99,
+      "price": 9.89,
       "normalPrice": null,
       "ean": "2544510000000",
       "category": "/Frutas y Verduras/Verduras/Tubérculos y Raíces/",
@@ -8991,21 +8961,6 @@
       "query": "pollo entero"
     },
     {
-      "productId": "1035159",
-      "name": "Pollo Entero Sin Menudencia Redondos x kg",
-      "brand": "Redondos",
-      "presentation": "x kg",
-      "unit": "KG",
-      "price": 11.7,
-      "normalPrice": null,
-      "ean": "2560450000008",
-      "category": "/Carnes, Aves y Pescados/Aves y Huevos/Pollo Entero/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/pollo-entero-sin-menudencia-redondos-x-kg-1016040/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/529695/Pollo-Entero-Sin-Menudencia-Redondos-x-kg-1-262885.jpg?v=638520178171670000",
-      "query": "pollo entero"
-    },
-    {
       "productId": "3846",
       "name": "Pollo Entero Light  x kg",
       "brand": "Genérico",
@@ -9018,6 +8973,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/pollo-entero-light-x-kg/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/241156/227878-02-7126.jpg?v=638173831919430000",
+      "query": "pollo entero"
+    },
+    {
+      "productId": "573800",
+      "name": "Pollo Fresco Sin Menudencia Artisan Libre de Antibióticos x kg",
+      "brand": "Artisan",
+      "presentation": "x kg",
+      "unit": "KG",
+      "price": 19.5,
+      "normalPrice": null,
+      "ean": "2050043845739",
+      "category": "/Carnes, Aves y Pescados/Aves y Huevos/Pollo Entero/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/pollo-fresco-sin-menudencia-artisan-libre-de-antibioticos-x-kg/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/660689/903179-01-59554.jpg?v=639227794034400000",
       "query": "pollo entero"
     },
     {
@@ -9201,21 +9171,6 @@
       "query": "queso fresco"
     },
     {
-      "productId": "1063487",
-      "name": "Queso Fresco Sin Lactosa Gloria Zero Lacto x kg (250g aprox)",
-      "brand": "Gloria",
-      "presentation": "x kg",
-      "unit": "KG",
-      "price": 36.2,
-      "normalPrice": 42.5,
-      "ean": "7751271035262",
-      "category": "/Lácteos/La Quesería/Quesos Frescos/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/queso-fresco-sin-lactosa-gloria-zero-lacto-x-kg-250g-aprox-1028759/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/607591/Queso-Fresco-Sin-Lactosa-Gloria-Zero-Lacto-x-kg-250g-aprox-1-283565.jpg?v=638988138680230000",
-      "query": "queso fresco"
-    },
-    {
       "productId": "990153",
       "name": "Queso Fresco Cuisine & Co x kg",
       "brand": "Cuisine & Co",
@@ -9351,6 +9306,21 @@
       "query": "queso fresco"
     },
     {
+      "productId": "1063487",
+      "name": "Queso Fresco Sin Lactosa Gloria Zero Lacto x kg (250g aprox)",
+      "brand": "Gloria",
+      "presentation": "x kg",
+      "unit": "KG",
+      "price": 42.5,
+      "normalPrice": null,
+      "ean": "7751271035262",
+      "category": "/Lácteos/La Quesería/Quesos Frescos/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/queso-fresco-sin-lactosa-gloria-zero-lacto-x-kg-250g-aprox-1028759/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/607591/Queso-Fresco-Sin-Lactosa-Gloria-Zero-Lacto-x-kg-250g-aprox-1-283565.jpg?v=638988138680230000",
+      "query": "queso fresco"
+    },
+    {
       "productId": "944690",
       "name": "Queso Fresco Laive Sbelt Laive x kg",
       "brand": "Laive",
@@ -9456,6 +9426,21 @@
       "query": "queso fresco"
     },
     {
+      "productId": "573802",
+      "name": "Queso Fresco de Vaca Sin Gluten Duman x Kg / Paquete 400 g aprox",
+      "brand": "Duman",
+      "presentation": "x kg",
+      "unit": "KG",
+      "price": 61.9,
+      "normalPrice": null,
+      "ean": "2583500000001",
+      "category": "/Lácteos/La Quesería/Quesos Frescos/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/queso-fresco-de-vaca-sin-gluten-duman-x-kg-paquete-400-g-aprox-2/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/542492/929982-01-69708.jpg?v=638609277979630000",
+      "query": "queso fresco"
+    },
+    {
       "productId": "1035552",
       "name": "Queso Fresco Artichay x kg",
       "brand": "Artichay",
@@ -9516,21 +9501,6 @@
       "query": "spaghetti don vittorio"
     },
     {
-      "productId": "51394",
-      "name": "Pastina Corbata Chica Don Vittorio 250g",
-      "brand": "Don Vittorio",
-      "presentation": "250g",
-      "unit": "UN",
-      "price": 1.8,
-      "normalPrice": null,
-      "ean": "7750243690249",
-      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Cortos y Pastinas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/pastina-corbata-chica-don-vittorio-250g-49124003/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/642510/49124003-01-18704.jpg?v=639123898054000000",
-      "query": "spaghetti don vittorio"
-    },
-    {
       "productId": "2662",
       "name": "Pastina Caracol Chico Don Vittorio 235g",
       "brand": "Don Vittorio",
@@ -9576,6 +9546,21 @@
       "query": "spaghetti don vittorio"
     },
     {
+      "productId": "51394",
+      "name": "Pastina Corbata Chica Don Vittorio 250g",
+      "brand": "Don Vittorio",
+      "presentation": "250g",
+      "unit": "UN",
+      "price": 1.8,
+      "normalPrice": null,
+      "ean": "7750243690249",
+      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Cortos y Pastinas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/pastina-corbata-chica-don-vittorio-250g-49124003/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/642510/49124003-01-18704.jpg?v=639123898054000000",
+      "query": "spaghetti don vittorio"
+    },
+    {
       "productId": "999303",
       "name": "Pastina Tornillo Don Vittorio 250g",
       "brand": "Don Vittorio",
@@ -9591,21 +9576,6 @@
       "query": "spaghetti don vittorio"
     },
     {
-      "productId": "999327",
-      "name": "Pastina Rigatoni Don Vittorio 250g",
-      "brand": "Don Vittorio",
-      "presentation": "250g",
-      "unit": "UN",
-      "price": 2.1,
-      "normalPrice": null,
-      "ean": "7750243073783",
-      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Cortos y Pastinas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/pastina-rigatoni-don-vittorio-250g-977903/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/641249/977903-01-148016.jpg?v=639116985872170000",
-      "query": "spaghetti don vittorio"
-    },
-    {
       "productId": "2631",
       "name": "Cabello de Ángel Don Vittorio 250g",
       "brand": "Don Vittorio",
@@ -9618,6 +9588,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/cabello-de-angel-don-vittorio-250g-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/239844/25755-01-7516.jpg?v=638173825033070000",
+      "query": "spaghetti don vittorio"
+    },
+    {
+      "productId": "999327",
+      "name": "Pastina Rigatoni Don Vittorio 250g",
+      "brand": "Don Vittorio",
+      "presentation": "250g",
+      "unit": "UN",
+      "price": 2.1,
+      "normalPrice": null,
+      "ean": "7750243073783",
+      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Cortos y Pastinas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/pastina-rigatoni-don-vittorio-250g-977903/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/641249/977903-01-148016.jpg?v=639116985872170000",
       "query": "spaghetti don vittorio"
     },
     {
@@ -9876,21 +9861,6 @@
       "query": "spaghetti don vittorio"
     },
     {
-      "productId": "1082398",
-      "name": "Twopack Fideo Linguini Grosso Don Vittorio 500g",
-      "brand": "Don Vittorio",
-      "presentation": "500g",
-      "unit": "UN",
-      "price": 5.9,
-      "normalPrice": 7.6,
-      "ean": "2050044424889",
-      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Largos/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/twopack-fideo-linguini-grosso-don-vittorio-500g-1047950/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/603034/X2-LINGUINI-GROSSO-DON-VITTORIO-X-500-GR-1-300558.jpg?v=638912433659600000",
-      "query": "spaghetti don vittorio"
-    },
-    {
       "productId": "1074300",
       "name": "Twopack Pastina Don Vittorio Codo Rayado 500g",
       "brand": "Don Vittorio",
@@ -9903,6 +9873,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/twopack-pastina-don-vittorio-codo-rayado-500g-1039750/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/583023/Twopack-Pastina-Don-Vittorio-Codo-Rayado-500g-1-292734.jpg?v=638804325777070000",
+      "query": "spaghetti don vittorio"
+    },
+    {
+      "productId": "1082398",
+      "name": "Twopack Fideo Linguini Grosso Don Vittorio 500g",
+      "brand": "Don Vittorio",
+      "presentation": "500g",
+      "unit": "UN",
+      "price": 5.9,
+      "normalPrice": 7.6,
+      "ean": "2050044424889",
+      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Largos/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/twopack-fideo-linguini-grosso-don-vittorio-500g-1047950/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/603034/X2-LINGUINI-GROSSO-DON-VITTORIO-X-500-GR-1-300558.jpg?v=638912433659600000",
       "query": "spaghetti don vittorio"
     },
     {
@@ -9951,21 +9936,6 @@
       "query": "spaghetti don vittorio"
     },
     {
-      "productId": "1099768",
-      "name": "Tripack Pastina Codo Chico Don Vittorio 250g",
-      "brand": "Don Vittorio",
-      "presentation": "250g",
-      "unit": "UN",
-      "price": 6,
-      "normalPrice": null,
-      "ean": "2050044478578",
-      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Cortos y Pastinas/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/tripack-pastina-codo-chico-don-vittorio-250g-1066397/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/641284/Tripack-Pastina-Codo-Chico-Don-Vittorio-250g-1-366548.jpg?v=639117093804170000",
-      "query": "spaghetti don vittorio"
-    },
-    {
       "productId": "1099773",
       "name": "Tripack Pastina Canuto Rayado Don Vittorio 250g",
       "brand": "Don Vittorio",
@@ -9993,6 +9963,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/tripack-pastina-canuto-chico-don-vittorio-250g-1066392/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/661777/Tripack-Pastina-Canuto-Chico-Don-Vittorio-250g-1-366549.jpg?v=639234597687000000",
+      "query": "spaghetti don vittorio"
+    },
+    {
+      "productId": "1099768",
+      "name": "Tripack Pastina Codo Chico Don Vittorio 250g",
+      "brand": "Don Vittorio",
+      "presentation": "250g",
+      "unit": "UN",
+      "price": 6,
+      "normalPrice": null,
+      "ean": "2050044478578",
+      "category": "/Abarrotes/Fideos, Pastas y Salsas/Fideos Cortos y Pastinas/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/tripack-pastina-codo-chico-don-vittorio-250g-1066397/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/641284/Tripack-Pastina-Codo-Chico-Don-Vittorio-250g-1-366548.jpg?v=639117093804170000",
       "query": "spaghetti don vittorio"
     },
     {
@@ -10371,21 +10356,6 @@
       "query": "zanahoria"
     },
     {
-      "productId": "33607",
-      "name": "Zanahoria Especial x kg",
-      "brand": "Genérico",
-      "presentation": "x kg",
-      "unit": "KG",
-      "price": 7.99,
-      "normalPrice": 9.79,
-      "ean": "2544010000004",
-      "category": "/Frutas y Verduras/Verduras/Zanahorias y Granos Verdes/",
-      "ownBrand": false,
-      "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p",
-      "image": "https://metroio.vteximg.com.br/arquivos/ids/543998/72469-1.jpg?v=638620987309200000",
-      "query": "zanahoria"
-    },
-    {
       "productId": "939591",
       "name": "Mix Col Zanahoria Ecologic 250g",
       "brand": "Ecologics",
@@ -10398,6 +10368,21 @@
       "ownBrand": false,
       "url": "https://www.metro.pe/mix-col-zanahoria-ecologic-250g-946451-2/p",
       "image": "https://metroio.vteximg.com.br/arquivos/ids/573263/946451-01-24039.jpg?v=638754321932870000",
+      "query": "zanahoria"
+    },
+    {
+      "productId": "33607",
+      "name": "Zanahoria Especial x kg",
+      "brand": "Genérico",
+      "presentation": "x kg",
+      "unit": "KG",
+      "price": 9.79,
+      "normalPrice": null,
+      "ean": "2544010000004",
+      "category": "/Frutas y Verduras/Verduras/Zanahorias y Granos Verdes/",
+      "ownBrand": false,
+      "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p",
+      "image": "https://metroio.vteximg.com.br/arquivos/ids/543998/72469-1.jpg?v=638620987309200000",
       "query": "zanahoria"
     },
     {

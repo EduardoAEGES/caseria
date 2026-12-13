@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-12T04:11:57.073Z",
+  "updatedAt": "2026-12-13T02:53:42.655Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -43,10 +43,10 @@ window.SCRAPED_PRICES["tottus"] = {
     },
     "6": {
       "price": 8.9,
-      "normalPrice": 10.9,
-      "name": "Avena Clásica 3 Ositos Precocida Bolsa 900 g",
+      "normalPrice": null,
+      "name": "Avena Tottus Bolsa 900 g",
       "presentation": "Bolsa 900 g  ",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113708350/avena-clasica-3-ositos-precocida-bolsa-900-g"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/135553932/avena-tottus-bolsa-900-g"
     },
     "7": {
       "price": 4.2,
@@ -198,9 +198,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "28": {
       "price": 9.3,
       "normalPrice": 9.5,
-      "name": "Detergente en Polvo Bolivar Cuidado Suavidad Bolsa 730 g",
+      "name": "Detergente en Polvo Bolívar Cuidado Total Bolsa 730 g",
       "presentation": "Bolsa 730 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519787/detergente-bolivar-cuidado-suavidad-730g"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519777/detergente-en-polvo-bolivar-cuidado-total-bolsa-730-g"
     },
     "29": {
       "price": 4.6,
