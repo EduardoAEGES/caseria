@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-16T05:02:48.157Z",
+  "updatedAt": "2026-12-16T20:17:37.874Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -35,8 +35,8 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/129605787/papa-canchan-procesada-x-kg"
     },
     "5": {
-      "price": 6.49,
-      "normalPrice": 7.79,
+      "price": 7.79,
+      "normalPrice": null,
       "name": "Tomate Italiano Tottus",
       "presentation": "500 g = 3 Un Aprox",
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115894677/tomate-italiano-tottus"
@@ -56,8 +56,8 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087921/leche-gloria-reconstituida-entera-lata-390-g"
     },
     "8": {
-      "price": 3.89,
-      "normalPrice": 3.99,
+      "price": 3.99,
+      "normalPrice": null,
       "name": "Plátano De Seda Extra Tottus x Kg",
       "presentation": "1 Kg = 5 Un Aprox",
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115847468/platano-de-seda-extra-tottus-x-kg"
@@ -175,11 +175,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/159533603/mantequilla-braedt-con-sal-empaque-200-g"
     },
     "25": {
-      "price": 1.7,
+      "price": 2.7,
       "normalPrice": null,
-      "name": "Agua San Luis Sin Gas Botella 750 mL",
-      "presentation": "Botella 750 mL",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115806693/agua-mesa-san-luis-sin-gas-botella-x-750ml"
+      "name": "Agua San Luis Sin Gas Botella 1 L",
+      "presentation": "Botella 1 L",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116977785/agua-mineralsin-gas-san-luis-1-l"
     },
     "26": {
       "price": 7.6,
@@ -198,9 +198,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "28": {
       "price": 9.5,
       "normalPrice": null,
-      "name": "Detergente en Polvo Bolivar Cuidado Suavidad Bolsa 730 g",
+      "name": "Detergente en Polvo Bolívar Cuidado Total Bolsa 730 g",
       "presentation": "Bolsa 730 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519787/detergente-bolivar-cuidado-suavidad-730g"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519777/detergente-en-polvo-bolivar-cuidado-total-bolsa-730-g"
     },
     "29": {
       "price": 4.6,

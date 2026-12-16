@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-16T05:03:47.426Z",
+  "updatedAt": "2026-12-16T20:18:31.669Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -29,21 +29,21 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
     },
     "4": {
-      "price": 8.89,
+      "price": 10.29,
       "normalPrice": null,
       "name": "Papa Canchán Procesada x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/papa-canchan-procesada-x-kg-2/p"
     },
     "5": {
-      "price": 5.49,
-      "normalPrice": 6.69,
+      "price": 6.69,
+      "normalPrice": null,
       "name": "Tomate Italiano Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/tomate-italiano-metro-x-kg-2-2/p"
     },
     "6": {
-      "price": 9.9,
+      "price": 8.9,
       "normalPrice": 11.9,
       "name": "Avena Precocida 3 Ositos 900g",
       "presentation": "900g",
@@ -57,7 +57,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 1.49,
+      "price": 0.99,
       "normalPrice": 3.59,
       "name": "Platano de Seda x kg",
       "presentation": "x kg",
@@ -142,14 +142,14 @@ window.SCRAPED_PRICES["metro"] = {
     },
     "20": {
       "price": 3.99,
-      "normalPrice": null,
+      "normalPrice": 4.49,
       "name": "Naranja para Jugo Chanchamayo x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
     },
     "21": {
-      "price": 12.9,
-      "normalPrice": null,
+      "price": 9.99,
+      "normalPrice": 12.9,
       "name": "Palta Fuerte Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/palta-fuerte-metro-x-kg-71554-2/p"
@@ -211,7 +211,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/lej-a-clorox-tradicional-1kg-49127001/p"
     },
     "30": {
-      "price": 7.9,
+      "price": 7.2,
       "normalPrice": null,
       "name": "Papel Higiénico Doble Hoja Paracas Paquete 4 unid",
       "presentation": "4 unid",
