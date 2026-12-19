@@ -3,29 +3,29 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-18T16:47:18.659Z",
+  "updatedAt": "2026-12-19T15:55:15.342Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
-      "price": 4.49,
-      "normalPrice": 4.5,
-      "name": "Arroz Extra Costeño Bolsa 750 g",
+      "price": 4.29,
+      "normalPrice": 4.3,
+      "name": "Arroz Costeño Extra Añejo Bolsa 750 g",
       "presentation": "Bolsa 750 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707117/arroz-extra-costeno-bolsa-750-g"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/124763718/arroz-costeno-extra-anejo-bolsa-750-g"
     },
     "2": {
       "price": 11.5,
       "normalPrice": null,
-      "name": "Pollo Entero Trozado Redondos x Kg",
-      "presentation": "2.15 kg Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808216/pollo-entero-trozado-redondos-x-kg"
+      "name": "Pollo Entero Sin Menudencia Redondos x Kg",
+      "presentation": "2 kg Aprox",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808410/pollo-entero-sin-menudencia-redondos-x-kg"
     },
     "3": {
-      "price": 17.5,
-      "normalPrice": 19.5,
-      "name": "Huevos Pardos La Calera Bandeja 30 Und",
+      "price": 16.5,
+      "normalPrice": 17.9,
+      "name": "Huevos Pardos Tottus Bandeja 30 Und",
       "presentation": "Bandeja 30 Und",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130751327/huevos-pardos-la-calera-bandeja-30-und"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/114518367/huevos-pardos-tottus-bandeja-30-und"
     },
     "4": {
       "price": 6.99,
@@ -35,11 +35,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/129605787/papa-canchan-procesada-x-kg"
     },
     "5": {
-      "price": 1.99,
-      "normalPrice": 7.79,
-      "name": "Tomate Italiano Tottus",
-      "presentation": "500 g = 3 Un Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115894677/tomate-italiano-tottus"
+      "price": 9.28,
+      "normalPrice": null,
+      "name": "Tomate Redondo Tottus",
+      "presentation": "500 g Aprox",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115847466/tomate-redondo-tottus"
     },
     "6": {
       "price": 8.9,
@@ -51,9 +51,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "7": {
       "price": 4.09,
       "normalPrice": 4.2,
-      "name": "Leche Gloria Evaporada Entera 390 g",
-      "presentation": "Envase x 390 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087939/leche-gloria-evaporada-entera-390-g"
+      "name": "Leche Gloria Reconstituida Entera Lata 390 g",
+      "presentation": "Lata 390 g  ",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087921/leche-gloria-reconstituida-entera-lata-390-g"
     },
     "8": {
       "price": 3.89,
@@ -70,7 +70,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115805615/cebolla-roja-tottus"
     },
     "10": {
-      "price": 8.85,
+      "price": 8.9,
       "normalPrice": 10.1,
       "name": "Aceite Vegetal Primor Clásico Botella 900 mL",
       "presentation": "Botella 900 mL",
@@ -126,11 +126,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115810260/zanahoria-tottus"
     },
     "18": {
-      "price": 0.79,
-      "normalPrice": 3.29,
-      "name": "Lechuga Americana Tottus",
-      "presentation": "Unidad",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707320/lechuga-americana-tottus"
+      "price": 2.9,
+      "normalPrice": null,
+      "name": "Lechuga Seda",
+      "presentation": "Bolsa 200 g",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707740/lechuga-seda"
     },
     "19": {
       "price": 4.49,
@@ -182,7 +182,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/116977785/agua-mineralsin-gas-san-luis-1-l"
     },
     "26": {
-      "price": 7.8,
+      "price": 7.5,
       "normalPrice": 7.9,
       "name": "Gaseosa Inca Kola Botella 1.5 L",
       "presentation": "Botella 1.5 L",
@@ -196,7 +196,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/113379569/bebida-frugos-durazno-botella-1-l"
     },
     "28": {
-      "price": 9.4,
+      "price": 9.1,
       "normalPrice": 9.5,
       "name": "Detergente en Polvo Bolivar Cuidado Suavidad Bolsa 730 g",
       "presentation": "Bolsa 730 g",
