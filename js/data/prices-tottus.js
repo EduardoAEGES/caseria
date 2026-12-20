@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-19T15:55:15.342Z",
+  "updatedAt": "2026-12-20T16:09:52.002Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -16,9 +16,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "2": {
       "price": 11.5,
       "normalPrice": null,
-      "name": "Pollo Entero Sin Menudencia Redondos x Kg",
-      "presentation": "2 kg Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808410/pollo-entero-sin-menudencia-redondos-x-kg"
+      "name": "Pollo Entero Trozado Redondos x Kg",
+      "presentation": "2.15 kg Aprox",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808216/pollo-entero-trozado-redondos-x-kg"
     },
     "3": {
       "price": 16.5,
@@ -126,11 +126,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115810260/zanahoria-tottus"
     },
     "18": {
-      "price": 2.9,
+      "price": 2.69,
       "normalPrice": null,
-      "name": "Lechuga Seda",
-      "presentation": "Bolsa 200 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707740/lechuga-seda"
+      "name": "Lechuga Romana Hidropónica Tottus",
+      "presentation": "Empaque 150 g",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113705800/lechuga-romana-hidroponica-tottus"
     },
     "19": {
       "price": 4.49,
@@ -175,11 +175,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/159533603/mantequilla-braedt-con-sal-empaque-200-g"
     },
     "25": {
-      "price": 2.7,
-      "normalPrice": null,
-      "name": "Agua San Luis Sin Gas Botella 1 L",
-      "presentation": "Botella 1 L",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/116977785/agua-mineralsin-gas-san-luis-1-l"
+      "price": 1.69,
+      "normalPrice": 1.7,
+      "name": "Agua San Luis Sin Gas Botella 750 mL",
+      "presentation": "Botella 750 mL",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115806693/agua-mesa-san-luis-sin-gas-botella-x-750ml"
     },
     "26": {
       "price": 7.5,
@@ -191,9 +191,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "27": {
       "price": 4.5,
       "normalPrice": 5.5,
-      "name": "Bebida Frugos Durazno Botella 1 L",
+      "name": "Bebida Frugos Naranja Botella 1 L",
       "presentation": "Botella 1 L",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113379569/bebida-frugos-durazno-botella-1-l"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113368387/bebida-frugos-naranja-botella-1-l"
     },
     "28": {
       "price": 9.1,

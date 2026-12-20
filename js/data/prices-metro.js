@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-19T15:56:15.131Z",
+  "updatedAt": "2026-12-20T16:10:46.400Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -57,11 +57,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 3.39,
-      "normalPrice": 3.99,
-      "name": "Platano de Seda x kg",
+      "price": 2.89,
+      "normalPrice": 3.89,
+      "name": "Plátano de Seda Metro x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/platano-de-seda-x-kg-2/p"
+      "url": "https://www.metro.pe/platano-de-seda-metro-x-kg-2-2/p"
     },
     "9": {
       "price": 5.99,
@@ -127,22 +127,22 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
     },
     "18": {
-      "price": 3.99,
-      "normalPrice": null,
+      "price": 1.9,
+      "normalPrice": 3.99,
       "name": "Lechuga Crespa Cuisine & Co",
       "presentation": "",
       "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
     },
     "19": {
-      "price": 5.99,
-      "normalPrice": null,
+      "price": 5.49,
+      "normalPrice": 5.99,
       "name": "Manzana Israel Añawi Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p"
     },
     "20": {
-      "price": 4.2,
-      "normalPrice": null,
+      "price": 3.49,
+      "normalPrice": 4.2,
       "name": "Naranja para Jugo Chanchamayo x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
