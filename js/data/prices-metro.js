@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-21T20:16:29.034Z",
+  "updatedAt": "2026-12-22T18:00:17.041Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -64,7 +64,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/platano-de-seda-metro-x-kg-2-2/p"
     },
     "9": {
-      "price": 6.79,
+      "price": 5.99,
       "normalPrice": null,
       "name": "Cebolla Roja Metro x kg",
       "presentation": "x kg",
@@ -162,11 +162,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/yogurt-parcialmente-descremado-pina-gloria-botella-1-kg-2-2/p"
     },
     "23": {
-      "price": 35.9,
-      "normalPrice": null,
-      "name": "Queso Fresco Cuisine & Co x kg",
+      "price": 34.5,
+      "normalPrice": 37.5,
+      "name": "Queso Fresco Light Cuisine & Co x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/queso-fresco-cuisine-co-x-kg-3/p"
+      "url": "https://www.metro.pe/queso-fresco-light-cuisine-co-x-kg/p"
     },
     "24": {
       "price": 15.9,

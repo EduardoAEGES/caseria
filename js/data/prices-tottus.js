@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-21T20:15:34.594Z",
+  "updatedAt": "2026-12-22T17:59:24.059Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -33,6 +33,13 @@ window.SCRAPED_PRICES["tottus"] = {
       "name": "Papa Canchan Procesada x Kg",
       "presentation": "1 Kg = 6 Un Aprox",
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/129605787/papa-canchan-procesada-x-kg"
+    },
+    "5": {
+      "price": 6.49,
+      "normalPrice": 7.79,
+      "name": "Tomate Italiano Tottus",
+      "presentation": "500 g = 3 Un Aprox",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115894677/tomate-italiano-tottus"
     },
     "6": {
       "price": 8.9,
@@ -107,9 +114,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "16": {
       "price": 18.9,
       "normalPrice": null,
-      "name": "Chuleta De Pierna De Cerdo Tottus",
+      "name": "Chuleta De Brazuelo De Cerdo x Kg",
       "presentation": "1 Kg Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115897208/chuleta-de-pierna-de-cerdo-tottus"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115817331/chuleta-de-brazuelo-de-cerdo-x-kg"
     },
     "17": {
       "price": 8.69,
@@ -175,7 +182,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115806693/agua-mesa-san-luis-sin-gas-botella-x-750ml"
     },
     "26": {
-      "price": 7.5,
+      "price": 7.8,
       "normalPrice": 7.9,
       "name": "Gaseosa Inca Kola Botella 1.5 L",
       "presentation": "Botella 1.5 L",
@@ -191,9 +198,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "28": {
       "price": 9.1,
       "normalPrice": 9.5,
-      "name": "Detergente en Polvo Bolívar Cuidado Micelar Bolsa 730 g",
+      "name": "Detergente en Polvo Bolívar Cuidado Total Bolsa 730 g",
       "presentation": "Bolsa 730 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519797/detergente-bolivar-cuidado-micelar-730g"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/130519777/detergente-en-polvo-bolivar-cuidado-total-bolsa-730-g"
     },
     "29": {
       "price": 4.6,
