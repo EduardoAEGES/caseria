@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-22T18:00:17.041Z",
+  "updatedAt": "2026-12-23T17:56:51.581Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -22,32 +22,18 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/pollo-entero-con-menudencia-metro-x-kg-26334-2/p"
     },
     "3": {
-      "price": 17.9,
+      "price": 16.9,
       "normalPrice": null,
       "name": "Huevos Pardos Metro 30un",
       "presentation": "30un",
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
     },
     "4": {
-      "price": 10.29,
+      "price": 11.29,
       "normalPrice": null,
       "name": "Papa Canchán Procesada x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/papa-canchan-procesada-x-kg-2/p"
-    },
-    "5": {
-      "price": 7.19,
-      "normalPrice": null,
-      "name": "Tomate Italiano Metro x kg",
-      "presentation": "x kg",
-      "url": "https://www.metro.pe/tomate-italiano-metro-x-kg-2-2/p"
-    },
-    "6": {
-      "price": 10.7,
-      "normalPrice": 11.9,
-      "name": "Avena Precocida 3 Ositos 900g",
-      "presentation": "900g",
-      "url": "https://www.metro.pe/avena-premium-clasica-bolsa-1-kg-518456-2/p"
     },
     "7": {
       "price": 4.2,
@@ -57,32 +43,18 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 3.89,
-      "normalPrice": null,
+      "price": 3.39,
+      "normalPrice": 3.89,
       "name": "Plátano de Seda Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/platano-de-seda-metro-x-kg-2-2/p"
     },
     "9": {
-      "price": 5.99,
+      "price": 5.79,
       "normalPrice": null,
       "name": "Cebolla Roja Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/cebolla-roja-metro-x-kg-3/p"
-    },
-    "10": {
-      "price": 9,
-      "normalPrice": 10.1,
-      "name": "Aceite Vegetal Primor Clásico Botella 900ml",
-      "presentation": "900ml",
-      "url": "https://www.metro.pe/aceite-vegetal-primor-cl-sico-botella-900ml-3201-2/p"
-    },
-    "11": {
-      "price": 3.4,
-      "normalPrice": null,
-      "name": "Spaghetti Don Vittorio 500g",
-      "presentation": "500g",
-      "url": "https://www.metro.pe/spaghetti-don-vittorio-500g-962239/p"
     },
     "12": {
       "price": 8.9,
@@ -98,26 +70,12 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "1kg",
       "url": "https://www.metro.pe/azucar-rubia-metro-1kg-116642/p"
     },
-    "14": {
-      "price": 15.5,
-      "normalPrice": null,
-      "name": "Carne Molida Económica Congelada Los Hierros x 500 g",
-      "presentation": "x 500 g",
-      "url": "https://www.metro.pe/carne-molida-economica-congelada-los-hierros-x-500-g/p"
-    },
     "15": {
       "price": 43.9,
       "normalPrice": null,
       "name": "Bisteck de Tapa Nacional x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/bisteck-de-tapa-nacional-en-bandeja-x-kg-390616-2/p"
-    },
-    "16": {
-      "price": 19.9,
-      "normalPrice": null,
-      "name": "Chuleta de Pierna de Cerdo con Piel Nacional del Sur Metro x kg",
-      "presentation": "x kg",
-      "url": "https://www.metro.pe/chuleta-de-pierna-de-cerdo-con-piel-nacional-del-sur-x-kg-386202/p"
     },
     "17": {
       "price": 9.79,
@@ -133,22 +91,8 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "",
       "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
     },
-    "19": {
-      "price": 6.49,
-      "normalPrice": null,
-      "name": "Manzana Israel Añawi Metro x kg",
-      "presentation": "x kg",
-      "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p"
-    },
-    "20": {
-      "price": 4.2,
-      "normalPrice": null,
-      "name": "Naranja para Jugo Chanchamayo x kg",
-      "presentation": "x kg",
-      "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
-    },
     "21": {
-      "price": 10.9,
+      "price": 11.49,
       "normalPrice": null,
       "name": "Palta Fuerte Metro x kg",
       "presentation": "x kg",
@@ -168,33 +112,12 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "x kg",
       "url": "https://www.metro.pe/queso-fresco-light-cuisine-co-x-kg/p"
     },
-    "24": {
-      "price": 15.9,
-      "normalPrice": null,
-      "name": "Mantequilla Plusa Con Sal Barra 200 g",
-      "presentation": "200 g",
-      "url": "https://www.metro.pe/mantequilla-plusa-con-sal-barra-200-g/p"
-    },
     "25": {
       "price": 3,
       "normalPrice": null,
       "name": "Agua de Mesa Sin Gas San Luis Botella 3L",
       "presentation": "3L",
       "url": "https://www.metro.pe/agua-de-mesa-sin-gas-san-luis-botella-3l-59545002/p"
-    },
-    "26": {
-      "price": 7.9,
-      "normalPrice": null,
-      "name": "Gaseosa Inca Kola Botella 1.5L",
-      "presentation": "1.5L",
-      "url": "https://www.metro.pe/gaseosa-inca-kola-botella-1-5l-2-2/p"
-    },
-    "27": {
-      "price": 4.2,
-      "normalPrice": null,
-      "name": "Bebida Frugos Fresh Citrus Botella 1.5L",
-      "presentation": "1.5L",
-      "url": "https://www.metro.pe/bebida-frugos-fresh-citrus-botella-1-5l-771250/p"
     },
     "28": {
       "price": 9.5,
@@ -203,15 +126,8 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "730g",
       "url": "https://www.metro.pe/detergente-en-polvo-bolivar-cuidado-micelar-730g-1016186/p"
     },
-    "29": {
-      "price": 4.6,
-      "normalPrice": null,
-      "name": "Lejía Clorox Tradicional 1kg",
-      "presentation": "1kg",
-      "url": "https://www.metro.pe/lej-a-clorox-tradicional-1kg-49127001/p"
-    },
     "30": {
-      "price": 7.2,
+      "price": 7.3,
       "normalPrice": null,
       "name": "Papel Higiénico Doble Hoja Paracas Paquete 4 unid",
       "presentation": "4 unid",

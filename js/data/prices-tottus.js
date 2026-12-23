@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-22T17:59:24.059Z",
+  "updatedAt": "2026-12-23T17:55:22.855Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -14,11 +14,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/124763718/arroz-costeno-extra-anejo-bolsa-750-g"
     },
     "2": {
-      "price": 11.5,
-      "normalPrice": null,
-      "name": "Pollo Entero Sin Menudencia Redondos x Kg",
-      "presentation": "2 kg Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808410/pollo-entero-sin-menudencia-redondos-x-kg"
+      "price": 9.9,
+      "normalPrice": 11.5,
+      "name": "Pollo Entero Trozado Redondos x Kg",
+      "presentation": "2.15 kg Aprox",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115808216/pollo-entero-trozado-redondos-x-kg"
     },
     "3": {
       "price": 17.5,
@@ -91,11 +91,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/157271211/solido-de-atun-florida-en-aceite-de-girasol-caja-170-g"
     },
     "13": {
-      "price": 4.2,
+      "price": 4.8,
       "normalPrice": null,
-      "name": "Azúcar Rubia Tottus Bolsa 1 Kg",
+      "name": "Azúcar Rubia Dulfina Bolsa 1 Kg",
       "presentation": "Bolsa 1 Kg",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113705634/azucar-rubia-tottus-bolsa-1-kg"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113706892/azucar-rubia-dulfina-bolsa-1-kg"
     },
     "14": {
       "price": 12.9,
@@ -119,7 +119,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115817331/chuleta-de-brazuelo-de-cerdo-x-kg"
     },
     "17": {
-      "price": 8.69,
+      "price": 9.2,
       "normalPrice": null,
       "name": "Zanahoria Tottus",
       "presentation": "1 Kg = 5 Un Aprox",
@@ -140,7 +140,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115805738/manzana-israel-tottus"
     },
     "20": {
-      "price": 3.49,
+      "price": 3.69,
       "normalPrice": null,
       "name": "Naranja De Jugo Premium x Kg",
       "presentation": "1 Kg = 6 Un Aprox",
@@ -175,14 +175,14 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/159533603/mantequilla-braedt-con-sal-empaque-200-g"
     },
     "25": {
-      "price": 1.69,
-      "normalPrice": 1.7,
-      "name": "Agua San Luis Sin Gas Botella 750 mL",
-      "presentation": "Botella 750 mL",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115806693/agua-mesa-san-luis-sin-gas-botella-x-750ml"
+      "price": 3.2,
+      "normalPrice": null,
+      "name": "Agua San Luis Sin Gas Botella 3 L",
+      "presentation": "Botella 3 L",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/152010566/agua-san-luis-sin-gas-botella-3-l"
     },
     "26": {
-      "price": 7.8,
+      "price": 7.4,
       "normalPrice": 7.9,
       "name": "Gaseosa Inca Kola Botella 1.5 L",
       "presentation": "Botella 1.5 L",
@@ -191,12 +191,12 @@ window.SCRAPED_PRICES["tottus"] = {
     "27": {
       "price": 4.5,
       "normalPrice": 5.5,
-      "name": "Bebida Frugos Naranja Botella 1 L",
+      "name": "Bebida Frugos Durazno Botella 1 L",
       "presentation": "Botella 1 L",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113368387/bebida-frugos-naranja-botella-1-l"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113379569/bebida-frugos-durazno-botella-1-l"
     },
     "28": {
-      "price": 9.1,
+      "price": 9.4,
       "normalPrice": 9.5,
       "name": "Detergente en Polvo Bolívar Cuidado Total Bolsa 730 g",
       "presentation": "Bolsa 730 g",
