@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-23T17:56:51.581Z",
+  "updatedAt": "2026-12-24T17:45:42.629Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -35,6 +35,20 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "x kg",
       "url": "https://www.metro.pe/papa-canchan-procesada-x-kg-2/p"
     },
+    "5": {
+      "price": 6.9,
+      "normalPrice": null,
+      "name": "Tomate Italiano Metro x kg",
+      "presentation": "x kg",
+      "url": "https://www.metro.pe/tomate-italiano-metro-x-kg-2-2/p"
+    },
+    "6": {
+      "price": 9.8,
+      "normalPrice": 11.9,
+      "name": "Avena Precocida 3 Ositos 900g",
+      "presentation": "900g",
+      "url": "https://www.metro.pe/avena-premium-clasica-bolsa-1-kg-518456-2/p"
+    },
     "7": {
       "price": 4.2,
       "normalPrice": null,
@@ -43,7 +57,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 3.39,
+      "price": 2.99,
       "normalPrice": 3.89,
       "name": "Plátano de Seda Metro x kg",
       "presentation": "x kg",
@@ -55,6 +69,20 @@ window.SCRAPED_PRICES["metro"] = {
       "name": "Cebolla Roja Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/cebolla-roja-metro-x-kg-3/p"
+    },
+    "10": {
+      "price": 9,
+      "normalPrice": 10.1,
+      "name": "Aceite Vegetal Primor Clásico Botella 900ml",
+      "presentation": "900ml",
+      "url": "https://www.metro.pe/aceite-vegetal-primor-cl-sico-botella-900ml-3201-2/p"
+    },
+    "11": {
+      "price": 3.4,
+      "normalPrice": null,
+      "name": "Spaghetti Don Vittorio 500g",
+      "presentation": "500g",
+      "url": "https://www.metro.pe/spaghetti-don-vittorio-500g-962239/p"
     },
     "12": {
       "price": 8.9,
@@ -70,6 +98,13 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "1kg",
       "url": "https://www.metro.pe/azucar-rubia-metro-1kg-116642/p"
     },
+    "14": {
+      "price": 15.5,
+      "normalPrice": null,
+      "name": "Carne Molida Económica Congelada Los Hierros x 500 g",
+      "presentation": "x 500 g",
+      "url": "https://www.metro.pe/carne-molida-economica-congelada-los-hierros-x-500-g/p"
+    },
     "15": {
       "price": 43.9,
       "normalPrice": null,
@@ -77,19 +112,40 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "x kg",
       "url": "https://www.metro.pe/bisteck-de-tapa-nacional-en-bandeja-x-kg-390616-2/p"
     },
-    "17": {
-      "price": 9.79,
+    "16": {
+      "price": 19.9,
       "normalPrice": null,
+      "name": "Chuleta de Pierna de Cerdo con Piel Nacional del Sur Metro x kg",
+      "presentation": "x kg",
+      "url": "https://www.metro.pe/chuleta-de-pierna-de-cerdo-con-piel-nacional-del-sur-x-kg-386202/p"
+    },
+    "17": {
+      "price": 6.99,
+      "normalPrice": 9.79,
       "name": "Zanahoria Especial x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
     },
     "18": {
-      "price": 4,
-      "normalPrice": null,
+      "price": 2.7,
+      "normalPrice": 4,
       "name": "Lechuga Crespa Cuisine & Co",
       "presentation": "",
       "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
+    },
+    "19": {
+      "price": 5.59,
+      "normalPrice": 6.49,
+      "name": "Manzana Israel Añawi Metro x kg",
+      "presentation": "x kg",
+      "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p"
+    },
+    "20": {
+      "price": 3.59,
+      "normalPrice": 3.99,
+      "name": "Naranja para Jugo Chanchamayo x kg",
+      "presentation": "x kg",
+      "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
     },
     "21": {
       "price": 11.49,
@@ -100,17 +156,24 @@ window.SCRAPED_PRICES["metro"] = {
     },
     "22": {
       "price": 6,
-      "normalPrice": 6.8,
+      "normalPrice": 6.1,
       "name": "Yogurt Parcialmente Descremado Piña Gloria Botella 1 kg",
       "presentation": "1 kg",
       "url": "https://www.metro.pe/yogurt-parcialmente-descremado-pina-gloria-botella-1-kg-2-2/p"
     },
     "23": {
-      "price": 34.5,
-      "normalPrice": 37.5,
-      "name": "Queso Fresco Light Cuisine & Co x kg",
+      "price": 35.9,
+      "normalPrice": null,
+      "name": "Queso Fresco Cuisine & Co x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/queso-fresco-light-cuisine-co-x-kg/p"
+      "url": "https://www.metro.pe/queso-fresco-cuisine-co-x-kg-3/p"
+    },
+    "24": {
+      "price": 15.9,
+      "normalPrice": null,
+      "name": "Mantequilla Plusa Con Sal Barra 200 g",
+      "presentation": "200 g",
+      "url": "https://www.metro.pe/mantequilla-plusa-con-sal-barra-200-g/p"
     },
     "25": {
       "price": 3,
@@ -119,12 +182,33 @@ window.SCRAPED_PRICES["metro"] = {
       "presentation": "3L",
       "url": "https://www.metro.pe/agua-de-mesa-sin-gas-san-luis-botella-3l-59545002/p"
     },
+    "26": {
+      "price": 7.9,
+      "normalPrice": null,
+      "name": "Gaseosa Inca Kola Botella 1.5L",
+      "presentation": "1.5L",
+      "url": "https://www.metro.pe/gaseosa-inca-kola-botella-1-5l-2-2/p"
+    },
+    "27": {
+      "price": 4.2,
+      "normalPrice": null,
+      "name": "Bebida Frugos Fresh Citrus Botella 1.5L",
+      "presentation": "1.5L",
+      "url": "https://www.metro.pe/bebida-frugos-fresh-citrus-botella-1-5l-771250/p"
+    },
     "28": {
       "price": 9.5,
       "normalPrice": null,
       "name": "Detergente en Polvo Bolívar Cuidado Micelar 730g",
       "presentation": "730g",
       "url": "https://www.metro.pe/detergente-en-polvo-bolivar-cuidado-micelar-730g-1016186/p"
+    },
+    "29": {
+      "price": 4.6,
+      "normalPrice": null,
+      "name": "Lejía Clorox Tradicional 1kg",
+      "presentation": "1kg",
+      "url": "https://www.metro.pe/lej-a-clorox-tradicional-1kg-49127001/p"
     },
     "30": {
       "price": 7.3,
