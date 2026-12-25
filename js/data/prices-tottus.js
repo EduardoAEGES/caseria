@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-24T17:44:42.851Z",
+  "updatedAt": "2026-12-25T17:45:23.506Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -112,11 +112,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115842749/bisteck-de-res"
     },
     "16": {
-      "price": 18.9,
-      "normalPrice": null,
-      "name": "Chuleta De Pierna De Cerdo Tottus",
+      "price": 16.57,
+      "normalPrice": 18.9,
+      "name": "Chuleta De Brazuelo De Cerdo x Kg",
       "presentation": "1 Kg Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115897208/chuleta-de-pierna-de-cerdo-tottus"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115817331/chuleta-de-brazuelo-de-cerdo-x-kg"
     },
     "17": {
       "price": 9.2,
@@ -156,9 +156,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "22": {
       "price": 1.95,
       "normalPrice": null,
-      "name": "Yogurt Gloria Vainilla Botella 180 g",
+      "name": "Yogurt Gloria Fresa Botella 180 g",
       "presentation": "Botella 180 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/119331881/gloria-yog-par-desc-vainilla-x180g"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/119493054/yogurt-gloria-fresa-botella-180-g"
     },
     "23": {
       "price": 16.9,
