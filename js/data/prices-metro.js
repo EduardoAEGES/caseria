@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-25T17:46:22.525Z",
+  "updatedAt": "2026-12-26T16:53:25.279Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -29,25 +29,18 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
     },
     "4": {
-      "price": 11.29,
-      "normalPrice": null,
-      "name": "Papa Canchán Procesada x kg",
+      "price": 9.29,
+      "normalPrice": 11.29,
+      "name": "Papa Canchán Procesada Especial x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/papa-canchan-procesada-x-kg-2/p"
+      "url": "https://www.metro.pe/papa-canchan-procesada-especial-x-kg-2-2/p"
     },
     "5": {
-      "price": 7.19,
-      "normalPrice": null,
+      "price": 5.69,
+      "normalPrice": 7.19,
       "name": "Tomate Italiano Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/tomate-italiano-metro-x-kg-2-2/p"
-    },
-    "6": {
-      "price": 10.7,
-      "normalPrice": 11.9,
-      "name": "Avena Precocida 3 Ositos 900g",
-      "presentation": "900g",
-      "url": "https://www.metro.pe/avena-premium-clasica-bolsa-1-kg-518456-2/p"
     },
     "7": {
       "price": 4.2,
@@ -57,15 +50,15 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 3.89,
-      "normalPrice": null,
+      "price": 2.89,
+      "normalPrice": 3.89,
       "name": "Plátano de Seda Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/platano-de-seda-metro-x-kg-2-2/p"
     },
     "9": {
-      "price": 6.79,
-      "normalPrice": null,
+      "price": 5.59,
+      "normalPrice": 6.79,
       "name": "Cebolla Roja Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/cebolla-roja-metro-x-kg-3/p"
@@ -120,8 +113,8 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/chuleta-de-pierna-de-cerdo-con-piel-nacional-del-sur-x-kg-386202/p"
     },
     "17": {
-      "price": 9.79,
-      "normalPrice": null,
+      "price": 8.29,
+      "normalPrice": 9.79,
       "name": "Zanahoria Especial x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
@@ -148,8 +141,8 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
     },
     "21": {
-      "price": 13.89,
-      "normalPrice": null,
+      "price": 10.99,
+      "normalPrice": 13.89,
       "name": "Palta Fuerte Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/palta-fuerte-metro-x-kg-71554-2/p"
