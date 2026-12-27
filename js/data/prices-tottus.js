@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2026-12-26T16:52:21.525Z",
+  "updatedAt": "2026-12-27T17:23:47.957Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -126,11 +126,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115810260/zanahoria-tottus"
     },
     "18": {
-      "price": 2.69,
+      "price": 2.9,
       "normalPrice": null,
-      "name": "Lechuga Romana Hidropónica Tottus",
-      "presentation": "Empaque 150 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113705800/lechuga-romana-hidroponica-tottus"
+      "name": "Lechuga Seda",
+      "presentation": "Bolsa 200 g",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113707740/lechuga-seda"
     },
     "19": {
       "price": 4.49,
@@ -161,18 +161,18 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/119493054/yogurt-gloria-fresa-botella-180-g"
     },
     "23": {
-      "price": 16.9,
+      "price": 10.6,
       "normalPrice": null,
-      "name": "Queso Fresco Serrano Del Establo Empaque 250 g",
-      "presentation": "Empaque 250 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/122585242/queso-fresco-serrano-del-establo-empaque-250-g"
+      "name": "Queso Fresco Piamonte Empaque 200 g",
+      "presentation": "Empaque 200g",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/129087791/queso-fresco-piamonte-empaque-200-g"
     },
     "24": {
-      "price": 13.5,
+      "price": 11.9,
       "normalPrice": null,
-      "name": "Mantequilla con Sal President Empaque 200 g",
+      "name": "Mantequilla Braedt con Sal Empaque 200 g",
       "presentation": "Empaque 200 g",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113930870/mantequill-con-sal"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/159533603/mantequilla-braedt-con-sal-empaque-200-g"
     },
     "25": {
       "price": 3.2,
@@ -191,9 +191,9 @@ window.SCRAPED_PRICES["tottus"] = {
     "27": {
       "price": 4.5,
       "normalPrice": 5.5,
-      "name": "Bebida Frugos Durazno Botella 1 L",
+      "name": "Bebida Frugos Naranja Botella 1 L",
       "presentation": "Botella 1 L",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113379569/bebida-frugos-durazno-botella-1-l"
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113368387/bebida-frugos-naranja-botella-1-l"
     },
     "28": {
       "price": 9,

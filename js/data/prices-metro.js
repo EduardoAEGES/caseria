@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-26T16:53:25.279Z",
+  "updatedAt": "2026-12-27T17:24:45.663Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -15,15 +15,15 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/arroz-coste-o-a-ejo-extra-750g-1000183/p"
     },
     "2": {
-      "price": 8.9,
-      "normalPrice": null,
+      "price": 7.7,
+      "normalPrice": 8.9,
       "name": "Pollo Entero con Menudencia Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/pollo-entero-con-menudencia-metro-x-kg-26334-2/p"
     },
     "3": {
-      "price": 17.9,
-      "normalPrice": null,
+      "price": 14.9,
+      "normalPrice": 17.9,
       "name": "Huevos Pardos Metro 30un",
       "presentation": "30un",
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
@@ -41,6 +41,13 @@ window.SCRAPED_PRICES["metro"] = {
       "name": "Tomate Italiano Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/tomate-italiano-metro-x-kg-2-2/p"
+    },
+    "6": {
+      "price": 10.7,
+      "normalPrice": 11.9,
+      "name": "Avena Precocida 3 Ositos 900g",
+      "presentation": "900g",
+      "url": "https://www.metro.pe/avena-premium-clasica-bolsa-1-kg-518456-2/p"
     },
     "7": {
       "price": 4.2,
@@ -127,8 +134,8 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
     },
     "19": {
-      "price": 6.49,
-      "normalPrice": null,
+      "price": 4.99,
+      "normalPrice": 6.49,
       "name": "Manzana Israel Añawi Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/manzana-israel-anawi-metro-x-kg-2/p"
@@ -141,7 +148,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
     },
     "21": {
-      "price": 10.99,
+      "price": 7.99,
       "normalPrice": 13.89,
       "name": "Palta Fuerte Metro x kg",
       "presentation": "x kg",
