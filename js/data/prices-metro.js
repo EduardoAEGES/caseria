@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-28T21:31:27.127Z",
+  "updatedAt": "2026-12-29T18:51:31.307Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -36,7 +36,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/papa-canchan-procesada-especial-x-kg-2-2/p"
     },
     "5": {
-      "price": 3.49,
+      "price": 5.99,
       "normalPrice": 7.19,
       "name": "Tomate Italiano Metro x kg",
       "presentation": "x kg",
@@ -120,7 +120,7 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/chuleta-de-pierna-de-cerdo-con-piel-nacional-del-sur-x-kg-386202/p"
     },
     "17": {
-      "price": 9.79,
+      "price": 7.49,
       "normalPrice": null,
       "name": "Zanahoria Especial x kg",
       "presentation": "x kg",
@@ -148,8 +148,8 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/naranja-para-jugo-chanchamayo-x-kg-152606-2/p"
     },
     "21": {
-      "price": 13.89,
-      "normalPrice": null,
+      "price": 11.89,
+      "normalPrice": 13.89,
       "name": "Palta Fuerte Metro x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/palta-fuerte-metro-x-kg-71554-2/p"
