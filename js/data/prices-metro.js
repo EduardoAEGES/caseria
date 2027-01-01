@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2026-12-31T18:46:08.617Z",
+  "updatedAt": "2027-01-01T18:53:30.546Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -113,21 +113,21 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/bisteck-de-paleta-nacional-en-bandeja-x-kg-390618-2/p"
     },
     "16": {
-      "price": 19.9,
+      "price": 20.9,
       "normalPrice": null,
-      "name": "Chuleta de Pierna de Cerdo con Piel Nacional del Sur Metro x kg",
+      "name": "Chuleta de Brazuelo de Cerdo con Piel Nacional del Sur Metro x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/chuleta-de-pierna-de-cerdo-con-piel-nacional-del-sur-x-kg-386202/p"
+      "url": "https://www.metro.pe/chuleta-de-brazuelo-de-cerdo-con-piel-nacional-del-sur-x-kg-386203/p"
     },
     "17": {
-      "price": 9.79,
-      "normalPrice": null,
+      "price": 6.99,
+      "normalPrice": 9.79,
       "name": "Zanahoria Especial x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
     },
     "18": {
-      "price": 2.9,
+      "price": 3.6,
       "normalPrice": 4.8,
       "name": "Lechuga Crespa Cuisine & Co",
       "presentation": "",
@@ -162,11 +162,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/yogurt-parcialmente-descremado-pina-gloria-botella-1-kg-2-2/p"
     },
     "23": {
-      "price": 34.9,
-      "normalPrice": 37.5,
-      "name": "Queso Fresco Light Cuisine & Co x kg",
+      "price": 30.5,
+      "normalPrice": 35.9,
+      "name": "Queso Fresco Cuisine & Co x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/queso-fresco-light-cuisine-co-x-kg/p"
+      "url": "https://www.metro.pe/queso-fresco-cuisine-co-x-kg-3/p"
     },
     "24": {
       "price": 15.9,
