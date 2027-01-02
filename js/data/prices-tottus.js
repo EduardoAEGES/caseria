@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["tottus"] = {
   "store": "tottus",
   "source": "https://www.tottus.com.pe/tottus-pe",
-  "updatedAt": "2027-01-01T18:52:36.980Z",
+  "updatedAt": "2027-01-02T17:25:47.138Z",
   "locationId": "25a46912-b7cd-483c-8257-d365c63071d6",
   "items": {
     "1": {
@@ -42,8 +42,8 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115894677/tomate-italiano-tottus"
     },
     "6": {
-      "price": 8.9,
-      "normalPrice": null,
+      "price": 6.9,
+      "normalPrice": 8.9,
       "name": "Avena Tottus Bolsa 900 g",
       "presentation": "Bolsa 900 g  ",
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/135553932/avena-tottus-bolsa-900-g"
@@ -63,7 +63,7 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115847468/platano-de-seda-extra-tottus-x-kg"
     },
     "9": {
-      "price": 5.79,
+      "price": 5.99,
       "normalPrice": null,
       "name": "Cebolla Roja Tottus",
       "presentation": "1 Kg = 8 Un Aprox",
@@ -119,11 +119,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/115869612/chuleta-parrillera-de-cerdo-tottus"
     },
     "17": {
-      "price": 9.79,
+      "price": 4.9,
       "normalPrice": null,
-      "name": "Zanahoria Tottus",
-      "presentation": "1 Kg = 5 Un Aprox",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115810260/zanahoria-tottus"
+      "name": "Zanahoria En Bastones Tottus",
+      "presentation": "Empaque 210 g",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/115806622/zanahoria-en-bastones-tottus"
     },
     "18": {
       "price": 2.69,
@@ -182,11 +182,11 @@ window.SCRAPED_PRICES["tottus"] = {
       "url": "https://www.tottus.com.pe/tottus-pe/articulo/116222008/gaseosa-inca-kola-botella-1-5-l"
     },
     "27": {
-      "price": 1.7,
-      "normalPrice": null,
-      "name": "Bebida Frugos Fresh Naranja Botella 500 mL",
-      "presentation": "Botella 500 mL",
-      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113374989/bebida-frugos-fresh-naranja-botella-500-ml"
+      "price": 4.5,
+      "normalPrice": 5.5,
+      "name": "Bebida Frugos Durazno Botella 1 L",
+      "presentation": "Botella 1 L",
+      "url": "https://www.tottus.com.pe/tottus-pe/articulo/113379569/bebida-frugos-durazno-botella-1-l"
     },
     "28": {
       "price": 9.4,

@@ -3,7 +3,7 @@ window.SCRAPED_PRICES = window.SCRAPED_PRICES || {};
 window.SCRAPED_PRICES["metro"] = {
   "store": "metro",
   "source": "https://www.metro.pe",
-  "updatedAt": "2027-01-01T18:53:30.546Z",
+  "updatedAt": "2027-01-02T17:26:46.750Z",
   "postalCode": "04008",
   "regionId": "v2.7438A81909089B23C1D846969E78E748",
   "items": {
@@ -29,11 +29,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/huevos-pardos-metro-30un-1009776/p"
     },
     "4": {
-      "price": 9.99,
-      "normalPrice": 12.49,
-      "name": "Papa Canchán Procesada Especial x kg",
+      "price": 12.49,
+      "normalPrice": null,
+      "name": "Papa Canchán Procesada x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/papa-canchan-procesada-especial-x-kg-2-2/p"
+      "url": "https://www.metro.pe/papa-canchan-procesada-x-kg-2/p"
     },
     "5": {
       "price": 7.19,
@@ -57,11 +57,11 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/leche-evaporada-entera-gloria-lata-390g-975695-2/p"
     },
     "8": {
-      "price": 2.99,
-      "normalPrice": 3.89,
-      "name": "Plátano de Seda Metro x kg",
+      "price": 3.49,
+      "normalPrice": 3.99,
+      "name": "Platano de Seda x kg",
       "presentation": "x kg",
-      "url": "https://www.metro.pe/platano-de-seda-metro-x-kg-2-2/p"
+      "url": "https://www.metro.pe/platano-de-seda-x-kg-2/p"
     },
     "9": {
       "price": 8.39,
@@ -120,15 +120,15 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/chuleta-de-brazuelo-de-cerdo-con-piel-nacional-del-sur-x-kg-386203/p"
     },
     "17": {
-      "price": 6.99,
-      "normalPrice": 9.79,
+      "price": 9.79,
+      "normalPrice": null,
       "name": "Zanahoria Especial x kg",
       "presentation": "x kg",
       "url": "https://www.metro.pe/zanahoria-especial-x-kg-2-2/p"
     },
     "18": {
-      "price": 3.6,
-      "normalPrice": 4.8,
+      "price": 4.8,
+      "normalPrice": null,
       "name": "Lechuga Crespa Cuisine & Co",
       "presentation": "",
       "url": "https://www.metro.pe/lechuga-crespa-cuisine-co-959972-2/p"
@@ -155,8 +155,8 @@ window.SCRAPED_PRICES["metro"] = {
       "url": "https://www.metro.pe/palta-fuerte-metro-x-kg-71554-2/p"
     },
     "22": {
-      "price": 6.8,
-      "normalPrice": null,
+      "price": 6.5,
+      "normalPrice": 6.8,
       "name": "Yogurt Parcialmente Descremado Piña Gloria Botella 1 kg",
       "presentation": "1 kg",
       "url": "https://www.metro.pe/yogurt-parcialmente-descremado-pina-gloria-botella-1-kg-2-2/p"
